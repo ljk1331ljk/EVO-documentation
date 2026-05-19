@@ -1,67 +1,85 @@
 Board Pins
 ==========
 
-Both boards freeze a module named ``pins`` from their board directory:
+Both ``EVOX1P`` and ``EVOX1E`` freeze a module named ``pins``:
 
 .. code-block:: python
 
    import pins
 
-The ``pins`` module defines the physical pin, I2C bus, PWM channel and
-motor-port mapping used by the shared MicroPython modules.
+The module defines physical pins, I2C buses, PCA9685 channels and motor-port
+mappings used by the MicroPython firmware.
 
 Common Constants
 ----------------
 
-Both ``EVOX1P`` and ``EVOX1E`` provide:
+``M1``, ``M2``, ``M3`` and ``M4``
+   Logical motor port numbers.
 
-``M1``, ``M2``, ``M3``, ``M4``, ``MOTOR_PORTS``, ``TACH11``, ``TACH12``,
-``TACH21``, ``TACH22``, ``TACH31``, ``TACH32``, ``TACH41``, ``TACH42``,
-``MOTOR11``, ``MOTOR12``, ``MOTOR21``, ``MOTOR22``, ``MOTOR31``,
-``MOTOR32``, ``MOTOR41``, ``MOTOR42``, ``I2C1``, ``I2C2``, ``I2C3``,
-``I2C4``, ``I2C5``, ``I2C6``, ``I2C7``, ``I2C8``, ``SDA0_PIN``,
-``SCL0_PIN``, ``SDA1_PIN``, ``SCL1_PIN``, ``TCA9548A_ADDR``,
-``SSD1309_ADDR``, ``SSD1309_CHANNEL``, ``BATTERY_CHARGER_ADDRESS``,
-``PCA9685PW_ADDRESS``, ``I2CA`` and ``I2CB``.
+``MOTOR_PORTS``
+   Dictionary mapping each logical motor port to its PCA9685 PWM channels and
+   encoder GPIO pins. Used internally by ``evo.EvoMotor``.
 
-``MOTOR_PORTS`` maps each logical motor port to the board-specific PCA9685 PWM
-channels and encoder GPIOs used by ``evo.EvoMotor``.
+``TACH11`` through ``TACH42``
+   Encoder input GPIO numbers for the four motor ports.
+
+``MOTOR11`` through ``MOTOR42``
+   PCA9685 PWM channel numbers for the four motor ports.
+
+``I2C1`` through ``I2C8``
+   TCA9548A multiplexer channel constants.
+
+``SDA0_PIN``, ``SCL0_PIN``, ``SDA1_PIN`` and ``SCL1_PIN``
+   ESP32-S3 GPIO numbers used by the two I2C buses.
+
+``TCA9548A_ADDR``, ``SSD1309_ADDR``, ``SSD1309_CHANNEL``, ``BATTERY_CHARGER_ADDRESS`` and ``PCA9685PW_ADDRESS``
+   Default onboard I2C device addresses and OLED channel.
+
+``I2CA`` and ``I2CB``
+   Pre-created ``machine.I2C`` bus objects.
 
 ``EVOX1P`` Constants
 --------------------
 
-``GPIO1A``, ``GPIO1B``, ``GPIO2A``, ``GPIO2B``, ``SERVO1``, ``SERVO2``,
-``SERVO3``, ``SERVO4``, ``BUZZER_PIN``, ``BUTTON_L_PIN``, ``BUTTON_C_PIN``,
-``BUTTON_R_PIN``, ``NSLEEP_PIN``, ``BOOT_LED_PIN`` and ``SHUTDOWN_PIN``.
+``GPIO1A``, ``GPIO1B``, ``GPIO2A`` and ``GPIO2B``
+   General-purpose external GPIO pins.
+
+``SERVO1`` through ``SERVO4``
+   Servo output pins.
+
+``BUZZER_PIN``
+   Buzzer GPIO pin.
+
+``BUTTON_L_PIN``, ``BUTTON_C_PIN`` and ``BUTTON_R_PIN``
+   Left, centre and right button GPIO pins.
+
+``NSLEEP_PIN``
+   Shared motor-driver sleep control pin, used by ``enableAllMotors()`` and
+   ``disableAllMotors()`` when present.
+
+``BOOT_LED_PIN`` and ``SHUTDOWN_PIN``
+   Boot LED and shutdown-control GPIO pins.
 
 ``EVOX1E`` Constants
 --------------------
 
-``S11``, ``S12``, ``S21``, ``S22``, ``S31``, ``S32``, ``S41``, ``S42``,
-``S1``, ``S2``, ``S3``, ``S4``, ``GPIO1``, ``GPIO2``, ``GPIO3``, ``GPIO4``,
-``GPIO5``, ``GPIO6``, ``GPIO7``, ``GPIO8``, ``SERVO1``, ``SERVO2``,
-``SERVO3``, ``SERVO4``, ``SERVO5``, ``SERVO6``, ``SERVO7``, ``SERVO8``,
-``BUZZER_PIN``, ``BUTTON_PIN`` and ``NEOPIXEL_PIN``.
+``S11`` through ``S42``
+   LEGO sensor-port GPIO pins.
 
-``I2CDevice``
--------------
+``S1`` through ``S4``
+   Convenience aliases for the first pin of each LEGO sensor port.
 
-.. py:class:: I2CDevice.I2CDevice(name)
+``GPIO1`` through ``GPIO8``
+   General-purpose external GPIO aliases.
 
-   Shared TCA9548A I2C multiplexer helper. ``name`` is normally ``"I2CA"`` or
-   ``"I2CB"``.
+``SERVO1`` through ``SERVO8``
+   Servo port constants.
 
-   .. py:method:: switch_channel(channel)
-                  scan()
-                  scan_channel(channel)
-                  writeto(channel, address, data)
-                  readfrom(channel, address, nbytes)
-                  readfrom_mem(channel, address, memaddr, nbytes)
-                  writeto_mem(channel, address, memaddr, data)
+``BUZZER_PIN``
+   Buzzer GPIO pin.
 
-      Select I2C multiplexer channels and proxy I2C bus operations.
+``BUTTON_PIN``
+   Main button GPIO pin.
 
-.. py:data:: I2CDevice.I2CA
-             I2CDevice.I2CB
-
-   Shared I2C bus helper instances.
+``NEOPIXEL_PIN``
+   Neopixel status LED GPIO pin.
