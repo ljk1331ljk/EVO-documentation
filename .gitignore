@@ -1,0 +1,4 @@
+docs/build/
+docs/source/_build/
+__pycache__/
+*.pyc
