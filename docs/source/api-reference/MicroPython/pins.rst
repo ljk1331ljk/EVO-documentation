@@ -1,7 +1,7 @@
 Board Pins
 ==========
 
-Both ``EVOX1P`` and ``EVOX1E`` freeze a module named ``pins``:
+Every board freezes a module named ``pins``:
 
 .. code-block:: python
 
@@ -12,6 +12,8 @@ mappings used by the MicroPython firmware.
 
 Common Constants
 ----------------
+
+These apply to the ``EVOX1P`` and ``EVOX1E``. See below for the V4.0.
 
 ``M1``, ``M2``, ``M3`` and ``M4``
    Logical motor port numbers.
@@ -83,3 +85,24 @@ Common Constants
 
 ``NEOPIXEL_PIN``
    Neopixel status LED GPIO pin.
+
+EvolutionX1E V4.0 Constants
+---------------------------
+
+Motors ``M1`` to ``M6`` are driven by the RP2354B motor controller, so they have
+no ``MOTOR`` or ``TACH`` pins.
+
+``GPIO1`` to ``GPIO4``
+   Sensor port signal pins (GPIO 5, 7, 4, 6).
+
+``SERVO1`` to ``SERVO4``, ``SERVO_GPIOS`` and ``SERVO_ENABLE_PIN``
+   Servo ports, on GPIO 16, 15, 9 and 8. The output enable is GPIO 21.
+
+``BUTTON_L_PIN``, ``BUTTON_C_PIN`` and ``BUTTON_R_PIN``
+   Buttons on GPIO 11, 10 and 46. They read low while pressed.
+
+``BUZZER_PIN``, ``NEOPIXEL_PIN`` and ``NEOPIXEL_COUNT``
+   Buzzer on GPIO 14, and four RGB lights on GPIO 3.
+
+``I2C1`` to ``I2C8``, ``I2CA`` and ``I2CB``
+   Multiplexer channels and the two I2C buses (GPIO 1/2 and 12/13).

@@ -1,134 +1,131 @@
 MicroPython ``EvoMotor``
 ========================
 
-.. py:class:: evo.EvoMotor(port=evo.M1, type=evo.GENERICWITHENCODER, flip=False)
+.. py:class:: evo.EvoMotor(port, positive_direction=Direction.CLOCKWISE, gears=None, type=None, flip=False, profile=None)
 
-   Native single DC motor class. ``port`` selects ``evo.M1`` to ``evo.M4``.
-   ``type`` selects a motor preset and encoder counts-per-rotation. ``flip``
-   reverses the effective wiring and encoder direction. Constructor returns a
-   new motor object.
+   One DC motor. Angles are in degrees and speeds in deg/s.
 
-.. rubric:: Power Control
+   ``port`` is ``Port.M1`` to ``Port.M4``, or up to ``Port.M6`` on the
+   EvolutionX1E V4.0. ``positive_direction`` chooses which way is positive.
+   ``gears`` is the gear ratio (motor turns per output turn) or a Pybricks-style
+   gear train such as ``[12, 36]``. ``type`` is a motor type constant. The
+   default is ``EVOMotor300`` on the V4.0 and ``GENERICWITHENCODER`` on the
+   EVOX1P and EVOX1E. ``profile`` is available on the V4.0 only, see
+   :py:meth:`EvoMotor.set_profile`.
+
+   The older form ``EvoMotor(port, type, flip)`` still works.
+
+.. code-block:: python
+
+   from evo import *
+
+   motor = EvoMotor(Port.M1)
+   motor.run(2000)               # power mode
+   wait(1000)
+   motor.run_angle(360, 720)     # 360 deg/s, two turns
+   motor.stop()
+
+.. note::
+
+   ``run()`` differs from Pybricks. It sets motor **power**. The
+   speed-controlled Pybricks ``run()`` is called ``run_speed()`` here.
+
+.. rubric:: Power mode
 
 .. py:method:: EvoMotor.run(power)
-               EvoMotor.runPower(power)
 
-   Drive the motor with raw PWM power. Positive and negative values select
-   direction. ``run()`` is an alias of ``runPower()``. Returns ``None``.
+   Drive with raw power, -4095 to 4095, without speed control.
 
-.. py:method:: EvoMotor.runSpeed(target_dps)
+.. py:method:: EvoMotor.dc(duty)
 
-   Run closed-loop speed control toward ``target_dps`` degrees per second.
-   Returns ``None``.
+   Drive with power in percent, -100 to 100.
 
-.. py:method:: EvoMotor.runTime(dps, seconds)
+.. rubric:: Moving
 
-   Run at ``dps`` degrees per second for ``seconds``, then stop. Raises
-   ``ValueError`` if ``seconds`` is negative. Returns ``None``.
+``then`` is what the motor does at the end: ``Stop.COAST``, ``Stop.BRAKE`` or
+``Stop.HOLD``. With ``wait=False`` the method returns at once and the move
+carries on while the program does other things.
 
-.. py:method:: EvoMotor.runAngle(dps, angle)
+.. py:method:: EvoMotor.run_speed(speed)
 
-   Run until the encoder has moved ``angle`` degrees. The sign of ``angle``
-   selects direction; ``dps`` is treated as a speed magnitude. Returns
-   ``None``.
+   Keep turning at ``speed`` until the next command.
 
-.. rubric:: Stop Behaviour
+.. py:method:: EvoMotor.run_time(speed, time, then=Stop.HOLD, wait=True)
 
-.. py:method:: EvoMotor.brake()
+   Run for ``time`` milliseconds.
 
-   Electrically brake the motor. Returns ``None``.
+.. py:method:: EvoMotor.run_angle(speed, rotation_angle, then=Stop.HOLD, wait=True)
 
-.. py:method:: EvoMotor.coast()
+   Turn by ``rotation_angle``.
 
-   Let the motor coast freely. Returns ``None``.
+.. py:method:: EvoMotor.run_target(speed, target_angle, then=Stop.HOLD, wait=True)
 
-.. py:method:: EvoMotor.hold()
+   Turn to ``target_angle``.
 
-   Hold the current motor position using the configured hold behaviour.
-   Returns ``None``.
+.. py:method:: EvoMotor.run_until_stalled(speed, then=Stop.COAST, duty_limit=100)
 
-.. py:method:: EvoMotor.setStopBehaviour(behaviour)
-               EvoMotor.setStopBehavior(behaviour)
+   Run until the motor is blocked and return the angle there. ``duty_limit`` is
+   the highest power in percent.
 
-   Set the default stop behaviour to ``evo.COAST``, ``evo.BRAKE`` or
-   ``evo.HOLD``. Raises ``ValueError`` for invalid values. Returns ``None``.
+.. py:method:: EvoMotor.track_target(target_angle)
 
-.. rubric:: Encoder Position
+   Follow a target that you keep changing, without smooth acceleration.
 
-.. py:method:: EvoMotor.getPosition()
+.. py:method:: EvoMotor.stop()
+               EvoMotor.coast()
+               EvoMotor.brake()
+               EvoMotor.hold()
 
-   Return the raw encoder count as an integer.
+   ``stop()`` and ``coast()`` let the motor spin freely.
 
-.. py:method:: EvoMotor.resetPosition()
+.. rubric:: Measuring
 
-   Reset the raw encoder count to zero. Returns ``None``.
+.. py:method:: EvoMotor.angle()
 
-.. py:method:: EvoMotor.getAngle()
+   The angle in degrees.
 
-   Return the encoder position converted to degrees as an integer.
+.. py:method:: EvoMotor.reset_angle(angle=0)
 
-.. py:method:: EvoMotor.resetAngle()
+   Set the current angle.
 
-   Reset the angle reference to zero. Returns ``None``.
+.. py:method:: EvoMotor.speed(window=50)
 
-.. py:method:: EvoMotor.setCountsPerRotation(counts)
+   The speed in deg/s.
 
-   Set encoder counts per full shaft rotation. ``counts`` must be greater than
-   zero or ``ValueError`` is raised. Returns ``None``.
+.. py:method:: EvoMotor.stalled()
 
-.. py:method:: EvoMotor.flipEncoderDirection()
+   ``True`` when the motor is blocked.
 
-   Invert the encoder direction used by angle and speed calculations. Returns
-   ``None``.
+.. py:method:: EvoMotor.done()
 
-.. rubric:: Speed Feedback
+   ``True`` when the last move has finished.
 
-.. py:method:: EvoMotor.updateSpeed()
+.. rubric:: Settings
 
-   Refresh cached encoder speed measurements. Returns ``None``.
+.. py:method:: EvoMotor.limits(speed=None, acceleration=None)
 
-.. py:method:: EvoMotor.getSpeed()
-               EvoMotor.getSpeedDPS()
+   Set the top speed and, on the V4.0, the acceleration in deg/s². The
+   acceleration is one number or ``(acceleration, deceleration)``. With no
+   arguments it returns ``(speed, acceleration)``.
 
-   Return the most recent speed estimate in degrees per second as a float.
+.. py:method:: EvoMotor.set_profile(offset, per_rpm, per_accel)
 
-.. py:method:: EvoMotor.getSpeedCPS()
+   V4.0 only. Describe a motor type that the firmware has no profile for:
+   ``power = offset + per_rpm * rpm + per_accel * rpm/s``. ``EVOMotor300`` has a
+   built-in profile.
 
-   Return the most recent speed estimate in encoder counts per second as a
-   float.
+.. rubric:: Older names
 
-.. py:method:: EvoMotor.getPower()
+``runPower()``, ``runSpeed()``, ``runTime()``, ``runAngle()``,
+``setStopBehaviour()``, ``getAngle()``, ``resetAngle()``, ``getPosition()``,
+``resetPosition()``, ``getSpeed()`` and ``getStalled()`` keep working. On the
+EVOX1P and EVOX1E every other method of the native motor, such as
+``setSpeedPID()``, is passed through as well.
 
-   Return the last PWM power output generated by closed-loop speed control.
+.. rubric:: EvolutionX1E V4.0 notes
 
-.. py:method:: EvoMotor.setSpeedPID(kp, ki, kd)
-
-   Set closed-loop speed PID gains. Returns ``None``.
-
-.. py:method:: EvoMotor.setSpeedLimits(min_power, max_power)
-
-   Set the feed-forward minimum power and absolute maximum output power used by
-   speed control. Returns ``None``.
-
-.. py:method:: EvoMotor.resetSpeedControl()
-
-   Clear speed-control integrator and cached speed state. Returns ``None``.
-
-.. rubric:: Driver Enable
-
-.. py:method:: EvoMotor.enableAllMotors()
-               EvoMotor.enableAll()
-
-   Enable the shared motor driver sleep line when the board defines
-   ``NSLEEP_PIN``. Returns ``None``.
-
-.. py:method:: EvoMotor.disableAllMotors()
-               EvoMotor.disableAll()
-
-   Disable the shared motor driver sleep line when the board defines
-   ``NSLEEP_PIN``. Returns ``None``.
-
-.. py:method:: EvoMotor.deinit()
-
-   Stop the motor according to its stop behaviour and detach encoder interrupt
-   resources. Returns ``None``.
+* The motors need RP2354B firmware 1.3 or newer.
+* Motors keep running when a program ends without stopping them. A soft reset
+  stops them.
+* ``machine.SPI(2)`` is in use once a motor has been created.
+* Up to 16 motor objects can exist until the next soft reset.

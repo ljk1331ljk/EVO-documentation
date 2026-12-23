@@ -6,6 +6,12 @@ MicroPython ``EvoServo``
    Frozen Python servo helper. ``port`` selects a servo port constant or GPIO.
    Constructor returns a new servo object.
 
+.. note::
+
+   The EvolutionX1E V4.0 has four servo ports, ``SERVO1`` to ``SERVO4``,
+   driven directly from the ESP32. It has no PCA9685, so ``setPWM()`` applies to
+   the EVOX1P and EVOX1E only.
+
 .. py:method:: EvoServo.setPulse(min_pulse, max_pulse)
 
    Set the pulse-width range in microseconds. Returns ``None``.

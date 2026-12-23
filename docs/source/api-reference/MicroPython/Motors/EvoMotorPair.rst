@@ -1,112 +1,119 @@
 MicroPython ``EvoMotorPair``
 ============================
 
-.. py:class:: evo.EvoMotorPair(m1, m2)
+.. py:class:: evo.EvoMotorPair(left_motor, right_motor, wheel_diameter=None, axle_track=None, trim=0, imu=None)
 
-   Native synchronized two-motor drive helper. ``m1`` and ``m2`` must be
-   ``evo.EvoMotor`` instances. Constructor returns a new pair object.
+   Two motors that drive a robot. This is the Evo version of the Pybricks
+   ``DriveBase``. Distances are in mm, angles in degrees. Forward and clockwise
+   are positive.
 
-.. rubric:: Motion Profile
+   Give ``wheel_diameter`` and ``axle_track`` (the distance between the wheels)
+   here or with :py:meth:`EvoMotorPair.set_robot`.
 
-.. py:method:: EvoMotorPair.setStartSpeed(speed)
+.. code-block:: python
 
-   Set the starting ramp speed. Negative values are stored as their absolute
-   value. Returns ``None``.
+   from evo import *
 
-.. py:method:: EvoMotorPair.setEndSpeed(speed)
+   left = EvoMotor(Port.M2, Direction.COUNTERCLOCKWISE)
+   right = EvoMotor(Port.M1)
+   robot = EvoMotorPair(left, right, wheel_diameter=64, axle_track=124)
 
-   Set the ending ramp speed. Negative values are stored as their absolute
-   value. Returns ``None``.
+   robot.straight(500)
+   robot.turn(90)
+   robot.arc(150, angle=90)
 
-.. py:method:: EvoMotorPair.setAcceleration(acceleration)
+Check your own motor ports and directions with a short test first.
 
-   Set acceleration in degrees-per-second style units used by profiled moves.
-   Negative values are stored as their absolute value. Returns ``None``.
+.. rubric:: Setup
 
-.. py:method:: EvoMotorPair.getAcceleration()
+.. py:method:: EvoMotorPair.set_robot(wheel_diameter, axle_track, trim=0)
 
-   Return the configured acceleration as an integer.
+   Set the robot size. ``trim`` is V4.0 only: raise it if the robot drifts
+   right going forward.
 
-.. py:method:: EvoMotorPair.setDeceleration(deceleration)
+.. py:method:: EvoMotorPair.settings(straight_speed=None, straight_acceleration=None, turn_rate=None, turn_acceleration=None)
 
-   Set deceleration for profiled moves. Negative values are stored as their
-   absolute value. Returns ``None``.
+   **EvolutionX1E V4.0.** Speeds in mm/s and deg/s. Without turn values, turns
+   follow at 60 % of the wheel speed. With no arguments it returns the current
+   values.
 
-.. py:method:: EvoMotorPair.getDeceleration()
+.. py:method:: EvoMotorPair.settings(straight_power=None, turn_power=None)
+   :no-index:
 
-   Return the configured deceleration as an integer.
+   **EVOX1P and EVOX1E.** Motor power of straight moves and turns, 1 to 4095.
+   These boards have no speed profile.
 
-.. py:method:: EvoMotorPair.setAccelerationProfile(profile)
+.. rubric:: Moving
 
-   Select ``evo.ACCEL_NONE``, ``evo.ACCEL_TRAPEZOID`` or ``evo.ACCEL_SCURVE``.
-   Returns ``None``.
+.. py:method:: EvoMotorPair.straight(distance, then=Stop.HOLD, wait=True)
 
-.. py:method:: EvoMotorPair.getAccelerationProfile()
+.. py:method:: EvoMotorPair.turn(angle, then=Stop.HOLD, wait=True, absolute=False)
 
-   Return the current acceleration profile constant.
+   Turn in place by ``angle``, or to a heading when ``absolute`` is true.
 
-.. rubric:: Synchronisation
+.. py:method:: EvoMotorPair.arc(radius, angle=None, distance=None, then=Stop.HOLD, wait=True)
 
-.. py:method:: EvoMotorPair.setStopBehaviour(behaviour)
-               EvoMotorPair.setStopBehavior(behaviour)
+   Drive along a circle, to the right for a positive ``radius``. Give either
+   ``angle`` or ``distance``.
 
-   Set the default stop behaviour to ``evo.COAST``, ``evo.BRAKE`` or
-   ``evo.HOLD``. Returns ``None``.
+.. py:method:: EvoMotorPair.arc_distance(radius, distance, then=Stop.HOLD, wait=True)
 
-.. py:method:: EvoMotorPair.setSyncPID(kp, ki, kd)
+.. py:method:: EvoMotorPair.drive(speed, turn_rate)
 
-   Set integer PID gains used to keep both motors synchronized during profiled
-   moves. Returns ``None``.
+   Keep driving until the next command, in mm/s and deg/s.
 
-.. py:method:: EvoMotorPair.getSyncPID()
+.. py:method:: EvoMotorPair.move(left_power, right_power)
+               EvoMotorPair.movePower(left_power, right_power)
 
-   Return ``(kp, ki, kd)`` as a tuple.
+   Power mode, -4095 to 4095 for each motor.
 
-.. rubric:: Movement
-
-.. py:method:: EvoMotorPair.move(left_dps, right_dps)
-               EvoMotorPair.moveSpeed(left_dps, right_dps)
-
-   Start continuous speed-control movement for both motors. ``move()`` is an
-   alias of ``moveSpeed()``. Returns ``None``.
-
-.. py:method:: EvoMotorPair.movePower(left_power, right_power)
-
-   Drive both motors using raw PWM power. Returns ``None``.
-
-.. py:method:: EvoMotorPair.moveDegrees(left_dps, right_dps, degrees, stopBehavior=None)
-               EvoMotorPair.runDegrees(left_dps, right_dps, degrees, stopBehavior=None)
-
-   Run both motors for an encoder distance and stop using ``stopBehavior`` or
-   the pair default. Returns ``None``.
-
-.. py:method:: EvoMotorPair.moveTime(left_dps, right_dps, time_ms, slowdown_ms=200, stopBehavior=None)
-
-   Run both motors for ``time_ms`` milliseconds, optionally slowing during the
-   final ``slowdown_ms`` milliseconds. Raises ``ValueError`` if ``time_ms`` is
-   negative. Returns ``None``.
-
-.. rubric:: State
-
-.. py:method:: EvoMotorPair.hold()
-               EvoMotorPair.brake()
+.. py:method:: EvoMotorPair.stop()
                EvoMotorPair.coast()
+               EvoMotorPair.brake()
+               EvoMotorPair.hold()
 
-   Stop both motors using the named stop mode. Returns ``None``.
+``wait=False`` works on the V4.0 only.
 
-.. py:method:: EvoMotorPair.stop(stopBehavior=evo.BRAKE)
+.. rubric:: Measuring
 
-   Stop both motors immediately using the supplied behaviour. Returns ``None``.
+.. py:method:: EvoMotorPair.distance()
 
-.. py:method:: EvoMotorPair.resetAngle()
+.. py:method:: EvoMotorPair.angle()
 
-   Reset both motor angle references to zero. Returns ``None``.
+.. py:method:: EvoMotorPair.state()
 
-.. py:method:: EvoMotorPair.isBusy()
+   ``(distance, speed, angle, turn_rate)``.
 
-   Return ``True`` while a blocking profiled move is active, otherwise
-   ``False``.
+.. py:method:: EvoMotorPair.reset(distance=0, angle=0)
 
-.. py:method:: EvoMotorPair.deinit()
+   Stop and set the distance and angle.
 
-   Stop the pair with brake behaviour and mark it idle. Returns ``None``.
+.. py:method:: EvoMotorPair.done()
+               EvoMotorPair.stalled()
+
+.. rubric:: Gyro
+
+.. py:method:: EvoMotorPair.use_gyro(gyro)
+
+   ``use_gyro(imu)`` sets an :py:class:`evo.IMU` and turns it on. After that,
+   ``use_gyro(False)`` and ``use_gyro(True)`` switch it off and on. Keep the
+   robot still while it is turned on, with the gyro flat and its top up.
+
+   .. code-block:: python
+
+      imu = IMU(Port.I2C1)
+      while not imu.ready():
+          wait(10)
+      robot.use_gyro(imu)
+      robot.straight(500)
+
+.. rubric:: Upgrading older programs
+
+On the EVOX1P and EVOX1E, ``straight()`` and ``turn()`` now take **mm and
+degrees**. Before, they took a motor power and encoder degrees. The wheel
+diameter and axle track must be set first. Older methods such as
+``moveDegrees()`` and ``moveTime()`` still work on those boards. The unchanged
+native class is also available as ``_evo.EvoMotorPair``.
+
+Speeds and accuracy have not yet been checked on real hardware with this
+firmware.

@@ -1,9 +1,10 @@
 MicroPython API
 ===============
 
-The Evo MicroPython firmware is built for the ESP32-S3 based ``EVOX1P`` and
-``EVOX1E`` boards. It includes the native ``evo`` C module, frozen Python
-drivers, and board-specific ``pins`` constants.
+The Evo MicroPython firmware is built for the ESP32-S3 based ``EVOX1P``,
+``EVOX1E`` and EvolutionX1E V4.0 (``EVOX1EV2``) boards. It includes the ``evo``
+package with Pybricks-style names, frozen Python drivers, and board-specific
+``pins`` constants.
 
 .. grid:: 2 2 3 3
    :gutter: 2
@@ -12,7 +13,25 @@ drivers, and board-specific ``pins`` constants.
       :link: evo
       :link-type: doc
 
-      **Native evo Module**
+      **evo Module**
+
+   .. grid-item-card::
+      :link: EvoHub
+      :link-type: doc
+
+      **EvoHub**
+
+   .. grid-item-card::
+      :link: parameters
+      :link-type: doc
+
+      **Parameters and Tools**
+
+   .. grid-item-card::
+      :link: Sensors/EvoSensors
+      :link-type: doc
+
+      **Pybricks-style Sensors**
 
    .. grid-item-card::
       :link: Motors/EvoMotor
@@ -119,9 +138,11 @@ drivers, and board-specific ``pins`` constants.
 .. toctree::
    :hidden:
    :maxdepth: 2
-   :caption: Native Module
+   :caption: evo Package
 
    evo
+   EvoHub
+   parameters
 
 .. toctree::
    :hidden:
@@ -139,6 +160,7 @@ drivers, and board-specific ``pins`` constants.
    :maxdepth: 2
    :caption: Sensors
 
+   Sensors/EvoSensors
    Sensors/EV3TouchSensor
    Sensors/EvoTriButton
    Sensors/EvoBattery

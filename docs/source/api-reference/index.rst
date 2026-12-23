@@ -5,7 +5,7 @@ Release: |release|
 
 This reference manual is split by programming environment. Use the Arduino API
 reference for EvoLib C++ sketches, or the MicroPython API reference for the
-EVOX1P and EVOX1E MicroPython firmware.
+EVOX1P, EVOX1E and EvolutionX1E V4.0 MicroPython firmware.
 
 .. grid:: 1 1 2 2
    :gutter: 2

@@ -1,14 +1,22 @@
 MicroPython ``evo``
 ===================
 
-Import the native Evo firmware module with:
+Import the Evo package with:
 
 .. code-block:: python
 
-   import evo
+   from evo import *
 
-The ``evo`` module is implemented in C and is available in both ``EVOX1P`` and
-``EVOX1E`` MicroPython firmware builds.
+``evo`` is available in the ``EVOX1P``, ``EVOX1E`` and EvolutionX1E V4.0
+(``EVOX1EV2``) MicroPython firmware builds. It provides
+:doc:`EvoMotor <Motors/EvoMotor>`, :doc:`EvoMotorPair <Motors/EvoMotorPair>`,
+:doc:`EvoHub <EvoHub>`, the :doc:`sensors <Sensors/EvoSensors>` and the
+:doc:`parameters <parameters>`, together with the system functions and constants
+below, which come from the native C module ``_evo``.
+
+The names follow Pybricks with two differences: ``EvoMotorPair`` takes the place
+of ``DriveBase``, and ``run()`` is power mode while ``run_speed()`` is the
+speed-controlled version.
 
 System Functions
 ----------------
@@ -95,13 +103,15 @@ Constants
 
 .. rubric:: Motor Ports
 
-``M1``, ``M2``, ``M3`` and ``M4``.
+``M1``, ``M2``, ``M3`` and ``M4``. The EvolutionX1E V4.0 also has ``M5`` and
+``M6``.
 
 .. rubric:: Motor Types
 
 ``GENERICWITHENCODER``, ``GENERICWITHOUTENCODER``, ``EV3LargeMotor``,
 ``EV3MediumMotor``, ``GeekServoDCMotor``, ``ITERMK495``, ``ITERMK330``,
-``ITERMK195``, ``EVOMotor300`` and ``EVOMotor100``.
+``ITERMK195``, ``EVOMotor300``, ``EVOMotor250``, ``EVOMotor200`` and
+``EVOMotor100``.
 
 .. rubric:: Stop Behaviour
 
@@ -113,6 +123,8 @@ Constants
 
 PWM Singleton
 -------------
+
+EVOX1P and EVOX1E only. The EvolutionX1E V4.0 has no PCA9685.
 
 .. py:function:: EVOPWMDriver()
 

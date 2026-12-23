@@ -1,6 +1,11 @@
 MicroPython ``EvoMecanum``
 ==========================
 
+.. note::
+
+   Not yet available on the EvolutionX1E V4.0. The arguments are
+   ``evo.EvoMotor`` objects.
+
 .. py:class:: evo.EvoMecanum(frontLeft, frontRight, rearLeft, rearRight)
 
    Native synchronized four-motor mecanum drive helper. All arguments must be
