@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structEvoMotorProfile" kind="struct" language="C++" prot="public">
+    <compoundname>EvoMotorProfile</compoundname>
+    <includes refid="EvoMotorProfile_8h" local="no">EvoMotorProfile.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structEvoMotorProfile_1a54d78409b7b9b7d3b787cda5611dc711" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorProfile::offset</definition>
+        <argsstring></argsstring>
+        <name>offset</name>
+        <qualifiedname>EvoMotorProfile::offset</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Power that overcomes friction </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotorProfile.h" line="20" column="11" bodyfile="src/motors/EvoMotorProfile.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorProfile_1a7ff9334a549d5d1bb5e9970aab3664d2" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorProfile::perRpm</definition>
+        <argsstring></argsstring>
+        <name>perRpm</name>
+        <qualifiedname>EvoMotorProfile::perRpm</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Extra power per rpm </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotorProfile.h" line="21" column="11" bodyfile="src/motors/EvoMotorProfile.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorProfile_1a0b14c917e0c2400d736a62e6336e9c6b" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorProfile::perAccel</definition>
+        <argsstring></argsstring>
+        <name>perAccel</name>
+        <qualifiedname>EvoMotorProfile::perAccel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Extra power per rpm/s of acceleration </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotorProfile.h" line="22" column="11" bodyfile="src/motors/EvoMotorProfile.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>How much power one motor type needs, with <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> braking PWM (slow decay). </para>
+    </briefdescription>
+    <detaileddescription>
+<para>power (0..4095) = offset + perRpm * rpm + perAccel * (rpm per second)</para>
+<para>Measure once per motor type and supply voltage. One profile serves every motor of that type; the speed controller absorbs the spread between motors. </para>
+    </detaileddescription>
+    <location file="src/motors/EvoMotorProfile.h" line="18" column="1" bodyfile="src/motors/EvoMotorProfile.h" bodystart="19" bodyend="23"/>
+    <listofallmembers>
+      <member refid="structEvoMotorProfile_1a54d78409b7b9b7d3b787cda5611dc711" prot="public" virt="non-virtual"><scope>EvoMotorProfile</scope><name>offset</name></member>
+      <member refid="structEvoMotorProfile_1a0b14c917e0c2400d736a62e6336e9c6b" prot="public" virt="non-virtual"><scope>EvoMotorProfile</scope><name>perAccel</name></member>
+      <member refid="structEvoMotorProfile_1a7ff9334a549d5d1bb5e9970aab3664d2" prot="public" virt="non-virtual"><scope>EvoMotorProfile</scope><name>perRpm</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,397 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classOTAHandler" kind="class" language="C++" prot="public">
+    <compoundname>OTAHandler</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classOTAHandler_1aa8848fcf7280a9d2ad1d35c8824bf17c" prot="private" static="no" mutable="no">
+        <type>const char *</type>
+        <definition>const char* OTAHandler::_ssid</definition>
+        <argsstring></argsstring>
+        <name>_ssid</name>
+        <qualifiedname>OTAHandler::_ssid</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="36" column="16" bodyfile="src/helper/OTAHandler.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1a22654ecdfb605de67cc7c0bcb381b804" prot="private" static="no" mutable="no">
+        <type>const char *</type>
+        <definition>const char* OTAHandler::_wifiPassword</definition>
+        <argsstring></argsstring>
+        <name>_wifiPassword</name>
+        <qualifiedname>OTAHandler::_wifiPassword</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="37" column="16" bodyfile="src/helper/OTAHandler.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1ac5020eb721f238150b91e02a67120a9d" prot="private" static="no" mutable="no">
+        <type>const char *</type>
+        <definition>const char* OTAHandler::_otaPassword</definition>
+        <argsstring></argsstring>
+        <name>_otaPassword</name>
+        <qualifiedname>OTAHandler::_otaPassword</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="38" column="16" bodyfile="src/helper/OTAHandler.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1a1316a0db474a6d5e5e20a69349edf38e" prot="private" static="no" mutable="no">
+        <type>const char *</type>
+        <definition>const char* OTAHandler::_hostname</definition>
+        <argsstring></argsstring>
+        <name>_hostname</name>
+        <qualifiedname>OTAHandler::_hostname</qualifiedname>
+        <initializer>= &quot;esp32&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="39" column="16" bodyfile="src/helper/OTAHandler.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1ab46e9dabadd4d030077a432ab444f999" prot="private" static="no" mutable="no">
+        <type>OTAMode</type>
+        <definition>OTAMode OTAHandler::_mode</definition>
+        <argsstring></argsstring>
+        <name>_mode</name>
+        <qualifiedname>OTAHandler::_mode</qualifiedname>
+        <initializer>= STA_MODE</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="40" column="13" bodyfile="src/helper/OTAHandler.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1acf7addb6dc1b9b6a28e1187af4fb49e0" prot="private" static="no" mutable="no">
+        <type>volatile bool</type>
+        <definition>volatile bool OTAHandler::_otaReady</definition>
+        <argsstring></argsstring>
+        <name>_otaReady</name>
+        <qualifiedname>OTAHandler::_otaReady</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="42" column="19" bodyfile="src/helper/OTAHandler.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1a6187e4c8e520686fcc8218ba968780cb" prot="private" static="no" mutable="no">
+        <type>volatile bool</type>
+        <definition>volatile bool OTAHandler::_otaInitAttempted</definition>
+        <argsstring></argsstring>
+        <name>_otaInitAttempted</name>
+        <qualifiedname>OTAHandler::_otaInitAttempted</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="43" column="19" bodyfile="src/helper/OTAHandler.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1ad8e04926e73bcfb080979170ed6da69a" prot="private" static="no" mutable="no">
+        <type>wifi_event_id_t</type>
+        <definition>wifi_event_id_t OTAHandler::_gotIpHandler</definition>
+        <argsstring></argsstring>
+        <name>_gotIpHandler</name>
+        <qualifiedname>OTAHandler::_gotIpHandler</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="45" column="21" bodyfile="src/helper/OTAHandler.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1a8c9d9ea1093c771fb41ea08638d560fe" prot="private" static="no" mutable="no">
+        <type>wifi_event_id_t</type>
+        <definition>wifi_event_id_t OTAHandler::_discHandler</definition>
+        <argsstring></argsstring>
+        <name>_discHandler</name>
+        <qualifiedname>OTAHandler::_discHandler</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="46" column="21" bodyfile="src/helper/OTAHandler.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classOTAHandler_1af122d5a4831ae13a2847d1758261d8a3" prot="private" static="no" mutable="no">
+        <type>TaskHandle_t</type>
+        <definition>TaskHandle_t OTAHandler::_pollTaskHandle</definition>
+        <argsstring></argsstring>
+        <name>_pollTaskHandle</name>
+        <qualifiedname>OTAHandler::_pollTaskHandle</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="48" column="18" bodyfile="src/helper/OTAHandler.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classOTAHandler_1a3ceadc5c7e8b34d45c5cc9944cce6fa5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>OTAHandler::OTAHandler</definition>
+        <argsstring>(OTAMode mode, const char *hostname, const char *ssid, const char *wifiPassword, const char *otaPassword)</argsstring>
+        <name>OTAHandler</name>
+        <qualifiedname>OTAHandler::OTAHandler</qualifiedname>
+        <param>
+          <type>OTAMode</type>
+          <declname>mode</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>hostname</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>ssid</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>wifiPassword</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>otaPassword</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="15" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1a6aec7e464673764f8e9030a259e8305c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>OTAHandler::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="16" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1a3e946424b7936ccaff751566220f9b75" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::poll</definition>
+        <argsstring>()</argsstring>
+        <name>poll</name>
+        <qualifiedname>OTAHandler::poll</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="19" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1a311ab8cf11d8f96462c4fc5a3dac709c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::startPollTask</definition>
+        <argsstring>(uint16_t stack=4096, UBaseType_t prio=1, BaseType_t core=1)</argsstring>
+        <name>startPollTask</name>
+        <qualifiedname>OTAHandler::startPollTask</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>stack</declname>
+          <defval>4096</defval>
+        </param>
+        <param>
+          <type>UBaseType_t</type>
+          <declname>prio</declname>
+          <defval>1</defval>
+        </param>
+        <param>
+          <type>BaseType_t</type>
+          <declname>core</declname>
+          <defval>1</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="22" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1ab9e0dc410d25ef8cf1ca5b425ce5d8ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::stopPollTask</definition>
+        <argsstring>()</argsstring>
+        <name>stopPollTask</name>
+        <qualifiedname>OTAHandler::stopPollTask</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="23" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1a3b33c0109fcb002f93eaaaeda45e6e4e" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>String</type>
+        <definition>String OTAHandler::ipString</definition>
+        <argsstring>() const</argsstring>
+        <name>ipString</name>
+        <qualifiedname>OTAHandler::ipString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="25" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1ae630377790f3862a1b83266ec86e7900" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool OTAHandler::isReady</definition>
+        <argsstring>() const</argsstring>
+        <name>isReady</name>
+        <qualifiedname>OTAHandler::isReady</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="26" column="10" bodyfile="src/helper/OTAHandler.h" bodystart="26" bodyend="26"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classOTAHandler_1aac038a2743543207bebe0aa65077bd1c" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::connectWiFi_NoBlock</definition>
+        <argsstring>()</argsstring>
+        <name>connectWiFi_NoBlock</name>
+        <qualifiedname>OTAHandler::connectWiFi_NoBlock</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="29" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1aeb65203fbe15a0605d5723f1f4750843" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::startAP_NoBlock</definition>
+        <argsstring>()</argsstring>
+        <name>startAP_NoBlock</name>
+        <qualifiedname>OTAHandler::startAP_NoBlock</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="30" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1af54c6c7da38d03bba2e4d61ea881d1ac" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::initOTAandMDNS</definition>
+        <argsstring>()</argsstring>
+        <name>initOTAandMDNS</name>
+        <qualifiedname>OTAHandler::initOTAandMDNS</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="31" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classOTAHandler_1a96644f8d85ac596fa8a09a982c9a19c8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void OTAHandler::setupWiFiEvents</definition>
+        <argsstring>()</argsstring>
+        <name>setupWiFiEvents</name>
+        <qualifiedname>OTAHandler::setupWiFiEvents</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="32" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classOTAHandler_1a07784571e93da80f98d1991c11b5a0b6" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void OTAHandler::PollTask</definition>
+        <argsstring>(void *param)</argsstring>
+        <name>PollTask</name>
+        <qualifiedname>OTAHandler::PollTask</qualifiedname>
+        <param>
+          <type>void *</type>
+          <declname>param</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/OTAHandler.h" line="34" column="17"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/OTAHandler.h" line="12" column="1" bodyfile="src/helper/OTAHandler.h" bodystart="13" bodyend="49"/>
+    <listofallmembers>
+      <member refid="classOTAHandler_1a8c9d9ea1093c771fb41ea08638d560fe" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_discHandler</name></member>
+      <member refid="classOTAHandler_1ad8e04926e73bcfb080979170ed6da69a" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_gotIpHandler</name></member>
+      <member refid="classOTAHandler_1a1316a0db474a6d5e5e20a69349edf38e" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_hostname</name></member>
+      <member refid="classOTAHandler_1ab46e9dabadd4d030077a432ab444f999" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_mode</name></member>
+      <member refid="classOTAHandler_1a6187e4c8e520686fcc8218ba968780cb" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_otaInitAttempted</name></member>
+      <member refid="classOTAHandler_1ac5020eb721f238150b91e02a67120a9d" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_otaPassword</name></member>
+      <member refid="classOTAHandler_1acf7addb6dc1b9b6a28e1187af4fb49e0" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_otaReady</name></member>
+      <member refid="classOTAHandler_1af122d5a4831ae13a2847d1758261d8a3" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_pollTaskHandle</name></member>
+      <member refid="classOTAHandler_1aa8848fcf7280a9d2ad1d35c8824bf17c" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_ssid</name></member>
+      <member refid="classOTAHandler_1a22654ecdfb605de67cc7c0bcb381b804" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>_wifiPassword</name></member>
+      <member refid="classOTAHandler_1a6aec7e464673764f8e9030a259e8305c" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>begin</name></member>
+      <member refid="classOTAHandler_1aac038a2743543207bebe0aa65077bd1c" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>connectWiFi_NoBlock</name></member>
+      <member refid="classOTAHandler_1af54c6c7da38d03bba2e4d61ea881d1ac" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>initOTAandMDNS</name></member>
+      <member refid="classOTAHandler_1a3b33c0109fcb002f93eaaaeda45e6e4e" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>ipString</name></member>
+      <member refid="classOTAHandler_1ae630377790f3862a1b83266ec86e7900" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>isReady</name></member>
+      <member refid="classOTAHandler_1a3ceadc5c7e8b34d45c5cc9944cce6fa5" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>OTAHandler</name></member>
+      <member refid="classOTAHandler_1a3e946424b7936ccaff751566220f9b75" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>poll</name></member>
+      <member refid="classOTAHandler_1a07784571e93da80f98d1991c11b5a0b6" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>PollTask</name></member>
+      <member refid="classOTAHandler_1a96644f8d85ac596fa8a09a982c9a19c8" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>setupWiFiEvents</name></member>
+      <member refid="classOTAHandler_1aeb65203fbe15a0605d5723f1f4750843" prot="private" virt="non-virtual"><scope>OTAHandler</scope><name>startAP_NoBlock</name></member>
+      <member refid="classOTAHandler_1a311ab8cf11d8f96462c4fc5a3dac709c" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>startPollTask</name></member>
+      <member refid="classOTAHandler_1ab9e0dc410d25ef8cf1ca5b425ce5d8ca" prot="public" virt="non-virtual"><scope>OTAHandler</scope><name>stopPollTask</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

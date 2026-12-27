@@ -1,0 +1,958 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classAdafruit__NeoPixel" kind="class" language="C++" prot="public">
+    <compoundname>Adafruit_NeoPixel</compoundname>
+    <includes refid="Adafruit__NeoPixel_8h" local="no">Adafruit_NeoPixel.h</includes>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a56919a5e954b1a87ef965c75c6cc68a1" prot="protected" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool Adafruit_NeoPixel::is800KHz</definition>
+        <argsstring></argsstring>
+        <name>is800KHz</name>
+        <qualifiedname>Adafruit_NeoPixel::is800KHz</qualifiedname>
+        <briefdescription>
+<para>true if 800 KHz pixels </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="397" column="8" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="397" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a2215c42c8ed043dc43d28592c2c1d750" prot="protected" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool Adafruit_NeoPixel::begun</definition>
+        <argsstring></argsstring>
+        <name>begun</name>
+        <qualifiedname>Adafruit_NeoPixel::begun</qualifiedname>
+        <briefdescription>
+<para>true if begin() previously called successfully </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="400" column="8" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="400" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1ad8218520ee2ad574f805985ea2c2b0b6" prot="protected" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_NeoPixel::numLEDs</definition>
+        <argsstring></argsstring>
+        <name>numLEDs</name>
+        <qualifiedname>Adafruit_NeoPixel::numLEDs</qualifiedname>
+        <briefdescription>
+<para>Number of RGB LEDs in strip. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="401" column="12" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="401" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a89a4a144941744dc01c6e0072ad0f05d" prot="protected" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_NeoPixel::numBytes</definition>
+        <argsstring></argsstring>
+        <name>numBytes</name>
+        <qualifiedname>Adafruit_NeoPixel::numBytes</qualifiedname>
+        <briefdescription>
+<para>Size of &apos;pixels&apos; buffer below. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="402" column="12" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="402" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1aaa3ce258bc1ded4228bff0277101cdb5" prot="protected" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Adafruit_NeoPixel::pin</definition>
+        <argsstring></argsstring>
+        <name>pin</name>
+        <qualifiedname>Adafruit_NeoPixel::pin</qualifiedname>
+        <briefdescription>
+<para>Output pin number (-1 if not yet set) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="403" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="403" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a983265c34a4008d2c7a9eeb12eebea84" prot="protected" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_NeoPixel::brightness</definition>
+        <argsstring></argsstring>
+        <name>brightness</name>
+        <qualifiedname>Adafruit_NeoPixel::brightness</qualifiedname>
+        <briefdescription>
+<para>Strip brightness 0-255 (stored as +1) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="404" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="404" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a0667c23748aa7b3dc04e7c59916308cd" prot="protected" static="no" mutable="no">
+        <type>uint8_t *</type>
+        <definition>uint8_t* Adafruit_NeoPixel::pixels</definition>
+        <argsstring></argsstring>
+        <name>pixels</name>
+        <qualifiedname>Adafruit_NeoPixel::pixels</qualifiedname>
+        <briefdescription>
+<para>Holds LED color values (3 or 4 bytes each) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="405" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="405" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a8275f74399aea225b25aed014d740c99" prot="protected" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_NeoPixel::rOffset</definition>
+        <argsstring></argsstring>
+        <name>rOffset</name>
+        <qualifiedname>Adafruit_NeoPixel::rOffset</qualifiedname>
+        <briefdescription>
+<para>Red index within each 3- or 4-byte pixel. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="406" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="406" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a3db2bc3b72073fd9a86438128186fc98" prot="protected" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_NeoPixel::gOffset</definition>
+        <argsstring></argsstring>
+        <name>gOffset</name>
+        <qualifiedname>Adafruit_NeoPixel::gOffset</qualifiedname>
+        <briefdescription>
+<para>Index of green byte. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="407" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="407" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1aeb2fc94bc0568778b3a643977a8b6a95" prot="protected" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_NeoPixel::bOffset</definition>
+        <argsstring></argsstring>
+        <name>bOffset</name>
+        <qualifiedname>Adafruit_NeoPixel::bOffset</qualifiedname>
+        <briefdescription>
+<para>Index of blue byte. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="408" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="408" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1abb82afb6bb4c4e365561f18c6ff6b6a8" prot="protected" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_NeoPixel::wOffset</definition>
+        <argsstring></argsstring>
+        <name>wOffset</name>
+        <qualifiedname>Adafruit_NeoPixel::wOffset</qualifiedname>
+        <briefdescription>
+<para>Index of white (==rOffset if no white) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="409" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="409" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__NeoPixel_1a1774fd792c71e961624594e0c29e4541" prot="protected" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t Adafruit_NeoPixel::endTime</definition>
+        <argsstring></argsstring>
+        <name>endTime</name>
+        <qualifiedname>Adafruit_NeoPixel::endTime</qualifiedname>
+        <briefdescription>
+<para>Latch timing reference. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="410" column="12" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="410" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1aac61dab69181d4554be8cdde40e4bce6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Adafruit_NeoPixel::Adafruit_NeoPixel</definition>
+        <argsstring>(uint16_t n, int16_t pin=6, neoPixelType type=NEO_GRB+NEO_KHZ800)</argsstring>
+        <name>Adafruit_NeoPixel</name>
+        <qualifiedname>Adafruit_NeoPixel::Adafruit_NeoPixel</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>int16_t</type>
+          <declname>pin</declname>
+          <defval>6</defval>
+        </param>
+        <param>
+          <type><ref refid="Adafruit__NeoPixel_8h_1ab88a50d51bb5488df4379ff49c81fd72" kindref="member">neoPixelType</ref></type>
+          <declname>type</declname>
+          <defval><ref refid="Adafruit__NeoPixel_8h_1a95d0d6b0a1f52bc72d9dcea2b3a48e3f" kindref="member">NEO_GRB</ref>+<ref refid="Adafruit__NeoPixel_8h_1a475fef7028a743310aa4311a97899d5d" kindref="member">NEO_KHZ800</ref></defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="228" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a2a7ab8a0cedee029cd5330b638146ccc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Adafruit_NeoPixel::Adafruit_NeoPixel</definition>
+        <argsstring>(void)</argsstring>
+        <name>Adafruit_NeoPixel</name>
+        <qualifiedname>Adafruit_NeoPixel::Adafruit_NeoPixel</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="230" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a61b1bd003a291520a367ab1712d6265c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Adafruit_NeoPixel::~Adafruit_NeoPixel</definition>
+        <argsstring>()</argsstring>
+        <name>~Adafruit_NeoPixel</name>
+        <qualifiedname>Adafruit_NeoPixel::~Adafruit_NeoPixel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="231" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a8a44d3d56666547290d151ab4c44cf91" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool Adafruit_NeoPixel::begin</definition>
+        <argsstring>(void)</argsstring>
+        <name>begin</name>
+        <qualifiedname>Adafruit_NeoPixel::begin</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="233" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a4bcda7a15591065570d3598cbf970be7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::show</definition>
+        <argsstring>(void)</argsstring>
+        <name>show</name>
+        <qualifiedname>Adafruit_NeoPixel::show</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="234" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1aa1898f089b9a4e02841cec2e63b88c33" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::setPin</definition>
+        <argsstring>(int16_t p)</argsstring>
+        <name>setPin</name>
+        <qualifiedname>Adafruit_NeoPixel::setPin</qualifiedname>
+        <param>
+          <type>int16_t</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="235" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ab8763ccc6f9a090df1f753905fd5561e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::setPixelColor</definition>
+        <argsstring>(uint16_t n, uint8_t r, uint8_t g, uint8_t b)</argsstring>
+        <name>setPixelColor</name>
+        <qualifiedname>Adafruit_NeoPixel::setPixelColor</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="236" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ac7b3529b3d190f3af5d8e5b9ead27688" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::setPixelColor</definition>
+        <argsstring>(uint16_t n, uint8_t r, uint8_t g, uint8_t b, uint8_t w)</argsstring>
+        <name>setPixelColor</name>
+        <qualifiedname>Adafruit_NeoPixel::setPixelColor</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>w</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="237" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a19fc274330c0e65907929ee03b93b1c3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::setPixelColor</definition>
+        <argsstring>(uint16_t n, uint32_t c)</argsstring>
+        <name>setPixelColor</name>
+        <qualifiedname>Adafruit_NeoPixel::setPixelColor</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="238" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a310844b3e5580056edf52ce3268d8084" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::fill</definition>
+        <argsstring>(uint32_t c=0, uint16_t first=0, uint16_t count=0)</argsstring>
+        <name>fill</name>
+        <qualifiedname>Adafruit_NeoPixel::fill</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>c</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>first</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>count</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="239" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1aa05f7d37828c43fef00e6242dcf75959" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::setBrightness</definition>
+        <argsstring>(uint8_t)</argsstring>
+        <name>setBrightness</name>
+        <qualifiedname>Adafruit_NeoPixel::setBrightness</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="240" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ae259682b202be0acd258d6879f4c7121" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::clear</definition>
+        <argsstring>(void)</argsstring>
+        <name>clear</name>
+        <qualifiedname>Adafruit_NeoPixel::clear</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="241" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a74e917093c2eb16848c4a09427680f79" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::updateLength</definition>
+        <argsstring>(uint16_t n)</argsstring>
+        <name>updateLength</name>
+        <qualifiedname>Adafruit_NeoPixel::updateLength</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="242" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a07b6949674125159484e9e02ef025f7d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::updateType</definition>
+        <argsstring>(neoPixelType t)</argsstring>
+        <name>updateType</name>
+        <qualifiedname>Adafruit_NeoPixel::updateType</qualifiedname>
+        <param>
+          <type><ref refid="Adafruit__NeoPixel_8h_1ab88a50d51bb5488df4379ff49c81fd72" kindref="member">neoPixelType</ref></type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="243" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a9e900a60b0ac2b43b99309bb118b929e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool Adafruit_NeoPixel::canShow</definition>
+        <argsstring>(void)</argsstring>
+        <name>canShow</name>
+        <qualifiedname>Adafruit_NeoPixel::canShow</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Check whether a call to show() will start sending data immediately or will &apos;block&apos; for a required interval. NeoPixels require a short quiet time (about 300 microseconds) after the last bit is received before the data &apos;latches&apos; and new data can start being received. Usually one&apos;s sketch is implicitly using this time to generate a new frame of animation...but if it finishes very quickly, this function could be used to see if there&apos;s some idle time available for some low-priority concurrent task. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>1 or true if show() will start sending immediately, 0 or false if show() would block (meaning some idle time is available). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="257" column="8" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="257" bodyend="278"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ab484e9a9da6f1089091c2cda1a0841a7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t *</type>
+        <definition>uint8_t * Adafruit_NeoPixel::getPixels</definition>
+        <argsstring>(void) const</argsstring>
+        <name>getPixels</name>
+        <qualifiedname>Adafruit_NeoPixel::getPixels</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Get a pointer directly to the NeoPixel data buffer in RAM. Pixel data is stored in a device-native format (a la the NEO_* constants) and is not translated here. Applications that access this buffer will need to be aware of the specific data format and handle colors appropriately. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Pointer to NeoPixel buffer (uint8_t* array). </para>
+</simplesect>
+<simplesect kind="note"><para>This is for high-performance applications where calling setPixelColor() on every single pixel would be too slow (e.g. POV or light-painting projects). There is no bounds checking on the array, creating tremendous potential for mayhem if one writes past the ends of the buffer. Great power, great responsibility and all that. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="293" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="293" bodyend="293"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ab1b7af02712d6a1e228783a89ec12832" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_NeoPixel::getBrightness</definition>
+        <argsstring>(void) const</argsstring>
+        <name>getBrightness</name>
+        <qualifiedname>Adafruit_NeoPixel::getBrightness</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="294" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ac2d69741bcce8ad0b61c66757952db8e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>int16_t</type>
+        <definition>int16_t Adafruit_NeoPixel::getPin</definition>
+        <argsstring>(void) const</argsstring>
+        <name>getPin</name>
+        <qualifiedname>Adafruit_NeoPixel::getPin</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Retrieve the pin number used for NeoPixel data output. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Arduino pin number (-1 if not set). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="299" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="299" bodyend="299"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a515921e2c768750698f199c27613a143" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_NeoPixel::numPixels</definition>
+        <argsstring>(void) const</argsstring>
+        <name>numPixels</name>
+        <qualifiedname>Adafruit_NeoPixel::numPixels</qualifiedname>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return the number of pixels in an <ref refid="classAdafruit__NeoPixel" kindref="compound">Adafruit_NeoPixel</ref> strip object. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Pixel count (0 if not set). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="304" column="12" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="304" bodyend="304"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1abccaba27e35bfae27c856e76b46c7924" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Adafruit_NeoPixel::getPixelColor</definition>
+        <argsstring>(uint16_t n) const</argsstring>
+        <name>getPixelColor</name>
+        <qualifiedname>Adafruit_NeoPixel::getPixelColor</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="305" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a914f61b78e4d36a03c91372ceded2d46" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_NeoPixel::rainbow</definition>
+        <argsstring>(uint16_t first_hue=0, int8_t reps=1, uint8_t saturation=255, uint8_t brightness=255, bool gammify=true)</argsstring>
+        <name>rainbow</name>
+        <qualifiedname>Adafruit_NeoPixel::rainbow</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>first_hue</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>reps</declname>
+          <defval>1</defval>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>saturation</declname>
+          <defval>255</defval>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>brightness</declname>
+          <defval>255</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>gammify</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="379" column="8"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1afb00024000da81bcb6378c7052f77be3" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>static uint8_t Adafruit_NeoPixel::sine8</definition>
+        <argsstring>(uint8_t x)</argsstring>
+        <name>sine8</name>
+        <qualifiedname>Adafruit_NeoPixel::sine8</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+<para>An 8-bit integer sine wave function, not directly compatible with standard trigonometric units like radians or degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Input angle, 0-255; 256 would loop back to zero, completing the circle (equivalent to 360 degrees or 2 pi radians). One can therefore use an unsigned 8-bit variable and simply add or subtract, allowing it to overflow/underflow and it still does the expected contiguous thing. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Sine result, 0 to 255, or -128 to +127 if type-converted to a signed int8_t, but you&apos;ll most likely want unsigned as this output is often used for pixel brightness in animation effects. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="318" column="18" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="318" bodyend="320"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ab932cb619cd3420f9e3f269b7401710e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>static uint8_t Adafruit_NeoPixel::gamma8</definition>
+        <argsstring>(uint8_t x)</argsstring>
+        <name>gamma8</name>
+        <qualifiedname>Adafruit_NeoPixel::gamma8</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+<para>An 8-bit gamma-correction function for basic pixel brightness adjustment. Makes color transitions appear more perceptially correct. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Input brightness, 0 (minimum or off/black) to 255 (maximum). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Gamma-adjusted brightness, can then be passed to one of the setPixelColor() functions. This uses a fixed gamma correction exponent of 2.6, which seems reasonably okay for average NeoPixels in average tasks. If you need finer control you&apos;ll need to provide your own gamma-correction function instead. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="332" column="18" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="332" bodyend="334"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ae7c444138dd0e6ac1008621d0a67048b" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t Adafruit_NeoPixel::Color</definition>
+        <argsstring>(uint8_t r, uint8_t g, uint8_t b)</argsstring>
+        <name>Color</name>
+        <qualifiedname>Adafruit_NeoPixel::Color</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+<para>Convert separate red, green and blue values into a single &quot;packed&quot; 32-bit RGB color. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>r</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Red brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>g</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Green brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Blue brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>32-bit packed RGB value, which can then be assigned to a variable for later use or passed to the setPixelColor() function. Packed RGB format is predictable, regardless of LED strand color order. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="346" column="19" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="346" bodyend="348"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1af0c47eb0d6d9f28a4f85b8039f78060c" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t Adafruit_NeoPixel::Color</definition>
+        <argsstring>(uint8_t r, uint8_t g, uint8_t b, uint8_t w)</argsstring>
+        <name>Color</name>
+        <qualifiedname>Adafruit_NeoPixel::Color</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>w</declname>
+        </param>
+        <briefdescription>
+<para>Convert separate red, green, blue and white values into a single &quot;packed&quot; 32-bit WRGB color. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>r</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Red brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>g</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Green brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>b</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Blue brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>w</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>White brightness, 0 to 255. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>32-bit packed WRGB value, which can then be assigned to a variable for later use or passed to the setPixelColor() function. Packed WRGB format is predictable, regardless of LED strand color order. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="361" column="19" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="361" bodyend="363"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1ac4d17d723f4694177de6d55dc5ae8c7a" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t Adafruit_NeoPixel::ColorHSV</definition>
+        <argsstring>(uint16_t hue, uint8_t sat=255, uint8_t val=255)</argsstring>
+        <name>ColorHSV</name>
+        <qualifiedname>Adafruit_NeoPixel::ColorHSV</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>hue</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>sat</declname>
+          <defval>255</defval>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>val</declname>
+          <defval>255</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="364" column="19"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1af356a5779a1283c8f6f47408f8962b6b" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t Adafruit_NeoPixel::gamma32</definition>
+        <argsstring>(uint32_t x)</argsstring>
+        <name>gamma32</name>
+        <qualifiedname>Adafruit_NeoPixel::gamma32</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+<para>A gamma-correction function for 32-bit packed RGB or WRGB colors. Makes color transitions appear more perceptially correct. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>32-bit packed RGB or WRGB color. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Gamma-adjusted packed color, can then be passed in one of the setPixelColor() functions. Like <ref refid="classAdafruit__NeoPixel_1ab932cb619cd3420f9e3f269b7401710e" kindref="member">gamma8()</ref>, this uses a fixed gamma correction exponent of 2.6, which seems reasonably okay for average NeoPixels in average tasks. If you need finer control you&apos;ll need to provide your own gamma-correction function instead. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="377" column="19"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__NeoPixel_1a2778a141b1f062b495b85f68c21aa7fd" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Adafruit__NeoPixel_8h_1ab88a50d51bb5488df4379ff49c81fd72" kindref="member">neoPixelType</ref></type>
+        <definition>static neoPixelType Adafruit_NeoPixel::str2order</definition>
+        <argsstring>(const char *v)</argsstring>
+        <name>str2order</name>
+        <qualifiedname>Adafruit_NeoPixel::str2order</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="383" column="23"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Class that stores state and functions for interacting with Adafruit NeoPixels and compatible devices. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" line="224" column="1" bodyfile="src/helper/AdafruitSensors/Adafruit_NeoPixel.h" bodystart="224" bodyend="429"/>
+    <listofallmembers>
+      <member refid="classAdafruit__NeoPixel_1aac61dab69181d4554be8cdde40e4bce6" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>Adafruit_NeoPixel</name></member>
+      <member refid="classAdafruit__NeoPixel_1a2a7ab8a0cedee029cd5330b638146ccc" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>Adafruit_NeoPixel</name></member>
+      <member refid="classAdafruit__NeoPixel_1a8a44d3d56666547290d151ab4c44cf91" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>begin</name></member>
+      <member refid="classAdafruit__NeoPixel_1a2215c42c8ed043dc43d28592c2c1d750" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>begun</name></member>
+      <member refid="classAdafruit__NeoPixel_1aeb2fc94bc0568778b3a643977a8b6a95" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>bOffset</name></member>
+      <member refid="classAdafruit__NeoPixel_1a983265c34a4008d2c7a9eeb12eebea84" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>brightness</name></member>
+      <member refid="classAdafruit__NeoPixel_1a9e900a60b0ac2b43b99309bb118b929e" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>canShow</name></member>
+      <member refid="classAdafruit__NeoPixel_1ae259682b202be0acd258d6879f4c7121" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>clear</name></member>
+      <member refid="classAdafruit__NeoPixel_1ae7c444138dd0e6ac1008621d0a67048b" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>Color</name></member>
+      <member refid="classAdafruit__NeoPixel_1af0c47eb0d6d9f28a4f85b8039f78060c" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>Color</name></member>
+      <member refid="classAdafruit__NeoPixel_1ac4d17d723f4694177de6d55dc5ae8c7a" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>ColorHSV</name></member>
+      <member refid="classAdafruit__NeoPixel_1a1774fd792c71e961624594e0c29e4541" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>endTime</name></member>
+      <member refid="classAdafruit__NeoPixel_1a310844b3e5580056edf52ce3268d8084" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>fill</name></member>
+      <member refid="classAdafruit__NeoPixel_1af356a5779a1283c8f6f47408f8962b6b" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>gamma32</name></member>
+      <member refid="classAdafruit__NeoPixel_1ab932cb619cd3420f9e3f269b7401710e" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>gamma8</name></member>
+      <member refid="classAdafruit__NeoPixel_1ab1b7af02712d6a1e228783a89ec12832" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>getBrightness</name></member>
+      <member refid="classAdafruit__NeoPixel_1ac2d69741bcce8ad0b61c66757952db8e" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>getPin</name></member>
+      <member refid="classAdafruit__NeoPixel_1abccaba27e35bfae27c856e76b46c7924" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>getPixelColor</name></member>
+      <member refid="classAdafruit__NeoPixel_1ab484e9a9da6f1089091c2cda1a0841a7" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>getPixels</name></member>
+      <member refid="classAdafruit__NeoPixel_1a3db2bc3b72073fd9a86438128186fc98" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>gOffset</name></member>
+      <member refid="classAdafruit__NeoPixel_1a56919a5e954b1a87ef965c75c6cc68a1" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>is800KHz</name></member>
+      <member refid="classAdafruit__NeoPixel_1a89a4a144941744dc01c6e0072ad0f05d" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>numBytes</name></member>
+      <member refid="classAdafruit__NeoPixel_1ad8218520ee2ad574f805985ea2c2b0b6" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>numLEDs</name></member>
+      <member refid="classAdafruit__NeoPixel_1a515921e2c768750698f199c27613a143" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>numPixels</name></member>
+      <member refid="classAdafruit__NeoPixel_1aaa3ce258bc1ded4228bff0277101cdb5" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>pin</name></member>
+      <member refid="classAdafruit__NeoPixel_1a0667c23748aa7b3dc04e7c59916308cd" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>pixels</name></member>
+      <member refid="classAdafruit__NeoPixel_1a914f61b78e4d36a03c91372ceded2d46" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>rainbow</name></member>
+      <member refid="classAdafruit__NeoPixel_1a8275f74399aea225b25aed014d740c99" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>rOffset</name></member>
+      <member refid="classAdafruit__NeoPixel_1aa05f7d37828c43fef00e6242dcf75959" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>setBrightness</name></member>
+      <member refid="classAdafruit__NeoPixel_1aa1898f089b9a4e02841cec2e63b88c33" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>setPin</name></member>
+      <member refid="classAdafruit__NeoPixel_1ab8763ccc6f9a090df1f753905fd5561e" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>setPixelColor</name></member>
+      <member refid="classAdafruit__NeoPixel_1ac7b3529b3d190f3af5d8e5b9ead27688" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>setPixelColor</name></member>
+      <member refid="classAdafruit__NeoPixel_1a19fc274330c0e65907929ee03b93b1c3" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>setPixelColor</name></member>
+      <member refid="classAdafruit__NeoPixel_1a4bcda7a15591065570d3598cbf970be7" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>show</name></member>
+      <member refid="classAdafruit__NeoPixel_1afb00024000da81bcb6378c7052f77be3" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>sine8</name></member>
+      <member refid="classAdafruit__NeoPixel_1a2778a141b1f062b495b85f68c21aa7fd" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>str2order</name></member>
+      <member refid="classAdafruit__NeoPixel_1a74e917093c2eb16848c4a09427680f79" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>updateLength</name></member>
+      <member refid="classAdafruit__NeoPixel_1a07b6949674125159484e9e02ef025f7d" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>updateType</name></member>
+      <member refid="classAdafruit__NeoPixel_1abb82afb6bb4c4e365561f18c6ff6b6a8" prot="protected" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>wOffset</name></member>
+      <member refid="classAdafruit__NeoPixel_1a61b1bd003a291520a367ab1712d6265c" prot="public" virt="non-virtual"><scope>Adafruit_NeoPixel</scope><name>~Adafruit_NeoPixel</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

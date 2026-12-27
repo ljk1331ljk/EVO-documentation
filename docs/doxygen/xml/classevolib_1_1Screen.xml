@@ -1,0 +1,477 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1Screen" kind="class" language="C++" prot="public">
+    <compoundname>evolib::Screen</compoundname>
+    <includes refid="EvoHub_8h" local="no">EvoHub.h</includes>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Screen_1ac5555546e37bdc5da883d73530131472" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int evolib::Screen::width</definition>
+        <argsstring></argsstring>
+        <name>width</name>
+        <qualifiedname>evolib::Screen::width</qualifiedname>
+        <initializer>= 128</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="64" column="30" bodyfile="src/pybricks/EvoHub.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Screen_1aca7d34051aaaced3f8e378ff954641f8" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int evolib::Screen::height</definition>
+        <argsstring></argsstring>
+        <name>height</name>
+        <qualifiedname>evolib::Screen::height</qualifiedname>
+        <initializer>= 64</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="64" column="37" bodyfile="src/pybricks/EvoHub.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Screen_1a308df8933a60a8d1874c08d5092325e3" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int evolib::Screen::LineHeight</definition>
+        <argsstring></argsstring>
+        <name>LineHeight</name>
+        <qualifiedname>evolib::Screen::LineHeight</qualifiedname>
+        <initializer>= 10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="80" column="30" bodyfile="src/pybricks/EvoHub.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Screen_1a6135edda97cca2f78d783242c5f1ec1d" prot="private" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int evolib::Screen::Lines</definition>
+        <argsstring></argsstring>
+        <name>Lines</name>
+        <qualifiedname>evolib::Screen::Lines</qualifiedname>
+        <initializer>= 6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="80" column="42" bodyfile="src/pybricks/EvoHub.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Screen_1abd3ea512392e854b1c8179fd7c245f43" prot="private" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int evolib::Screen::Columns</definition>
+        <argsstring></argsstring>
+        <name>Columns</name>
+        <qualifiedname>evolib::Screen::Columns</qualifiedname>
+        <initializer>= 22</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="80" column="49" bodyfile="src/pybricks/EvoHub.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Screen_1ab74cb724c6783accd71c9f4d6f3088f3" prot="private" static="no" mutable="no">
+        <type>SelectedEvoController &amp;</type>
+        <definition>SelectedEvoController&amp; evolib::Screen::_board</definition>
+        <argsstring></argsstring>
+        <name>_board</name>
+        <qualifiedname>evolib::Screen::_board</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="81" column="31" bodyfile="src/pybricks/EvoHub.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Screen_1a868fd61efe774a5886a8c227f5d0f14f" prot="private" static="no" mutable="no">
+        <type>char</type>
+        <definition>char evolib::Screen::_text[Lines][Columns]</definition>
+        <argsstring>[Lines][Columns]</argsstring>
+        <name>_text</name>
+        <qualifiedname>evolib::Screen::_text</qualifiedname>
+        <initializer>= {}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="82" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="82" bodyend="82"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Screen_1a7a2f6cbd75c14534385ee31537e5e0e4" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int evolib::Screen::_used</definition>
+        <argsstring></argsstring>
+        <name>_used</name>
+        <qualifiedname>evolib::Screen::_used</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="83" column="13" bodyfile="src/pybricks/EvoHub.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1Screen_1a13fc75cbf24ab37c8d02a68a17413944" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::Screen::Screen</definition>
+        <argsstring>(SelectedEvoController &amp;board)</argsstring>
+        <name>Screen</name>
+        <qualifiedname>evolib::Screen::Screen</qualifiedname>
+        <param>
+          <type>SelectedEvoController &amp;</type>
+          <declname>board</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="65" column="18" bodyfile="src/pybricks/EvoHub.h" bodystart="65" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1ae850ee5c272dd00821791dbddf06f74f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::clear</definition>
+        <argsstring>()</argsstring>
+        <name>clear</name>
+        <qualifiedname>evolib::Screen::clear</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="66" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a49bb560ffa31b3fe6ec2b5af827858d2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::print</definition>
+        <argsstring>(const char *text)</argsstring>
+        <name>print</name>
+        <qualifiedname>evolib::Screen::print</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Writes a line below the last one, and scrolls when the screen is full. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="68" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a8d632ca78656ed552911788a2454fb77" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::print</definition>
+        <argsstring>(const String &amp;text)</argsstring>
+        <name>print</name>
+        <qualifiedname>evolib::Screen::print</qualifiedname>
+        <param>
+          <type>const String &amp;</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="69" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="69" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a28a6c4380f47737ce00a4871f9842319" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void evolib::Screen::print</definition>
+        <argsstring>(T value)</argsstring>
+        <name>print</name>
+        <qualifiedname>evolib::Screen::print</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="70" column="26" bodyfile="src/pybricks/EvoHub.h" bodystart="70" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1af34392c392789c461c4abcb61b180f59" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::draw_text</definition>
+        <argsstring>(int x, int y, const char *text)</argsstring>
+        <name>draw_text</name>
+        <qualifiedname>evolib::Screen::draw_text</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="71" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a4ced22b66b99ee6e71574d3468859fd0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::draw_text</definition>
+        <argsstring>(int x, int y, const String &amp;text)</argsstring>
+        <name>draw_text</name>
+        <qualifiedname>evolib::Screen::draw_text</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>const String &amp;</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="72" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="72" bodyend="72"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a49e85d2325dd65c943f60336b6e2f6e0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void evolib::Screen::draw_text</definition>
+        <argsstring>(int x, int y, T value)</argsstring>
+        <name>draw_text</name>
+        <qualifiedname>evolib::Screen::draw_text</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>T</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="73" column="26" bodyfile="src/pybricks/EvoHub.h" bodystart="73" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1afb8adc71a1ea53e74c1e6261c4866149" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::draw_pixel</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>draw_pixel</name>
+        <qualifiedname>evolib::Screen::draw_pixel</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="74" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a727fc586e2800cfcd727d791780609af" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::draw_line</definition>
+        <argsstring>(int x1, int y1, int x2, int y2)</argsstring>
+        <name>draw_line</name>
+        <qualifiedname>evolib::Screen::draw_line</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x2</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y2</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="75" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1a92b8b958843a3436ae123a07e17d5e27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::draw_box</definition>
+        <argsstring>(int x1, int y1, int x2, int y2, int r=0, bool fill=false)</argsstring>
+        <name>draw_box</name>
+        <qualifiedname>evolib::Screen::draw_box</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x2</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y2</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>r</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>fill</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="76" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Screen_1ae8cf3246a9c032eef5abbc95d3e6d248" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Screen::draw_circle</definition>
+        <argsstring>(int x, int y, int r, bool fill=false)</argsstring>
+        <name>draw_circle</name>
+        <qualifiedname>evolib::Screen::draw_circle</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>fill</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="77" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classevolib_1_1Screen_1a4ca23295c7248e960f01a869fc7edfb3" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>U8G2 &amp;</type>
+        <definition>U8G2 &amp; evolib::Screen::start</definition>
+        <argsstring>()</argsstring>
+        <name>start</name>
+        <qualifiedname>evolib::Screen::start</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="84" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The 128 x 64 OLED. The origin is at the top left. Every function shows its result at once. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoHub.h" line="61" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="62" bodyend="85"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1Screen_1ab74cb724c6783accd71c9f4d6f3088f3" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>_board</name></member>
+      <member refid="classevolib_1_1Screen_1a868fd61efe774a5886a8c227f5d0f14f" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>_text</name></member>
+      <member refid="classevolib_1_1Screen_1a7a2f6cbd75c14534385ee31537e5e0e4" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>_used</name></member>
+      <member refid="classevolib_1_1Screen_1ae850ee5c272dd00821791dbddf06f74f" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>clear</name></member>
+      <member refid="classevolib_1_1Screen_1abd3ea512392e854b1c8179fd7c245f43" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>Columns</name></member>
+      <member refid="classevolib_1_1Screen_1a92b8b958843a3436ae123a07e17d5e27" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_box</name></member>
+      <member refid="classevolib_1_1Screen_1ae8cf3246a9c032eef5abbc95d3e6d248" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_circle</name></member>
+      <member refid="classevolib_1_1Screen_1a727fc586e2800cfcd727d791780609af" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_line</name></member>
+      <member refid="classevolib_1_1Screen_1afb8adc71a1ea53e74c1e6261c4866149" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_pixel</name></member>
+      <member refid="classevolib_1_1Screen_1af34392c392789c461c4abcb61b180f59" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_text</name></member>
+      <member refid="classevolib_1_1Screen_1a4ced22b66b99ee6e71574d3468859fd0" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_text</name></member>
+      <member refid="classevolib_1_1Screen_1a49e85d2325dd65c943f60336b6e2f6e0" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>draw_text</name></member>
+      <member refid="classevolib_1_1Screen_1aca7d34051aaaced3f8e378ff954641f8" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>height</name></member>
+      <member refid="classevolib_1_1Screen_1a308df8933a60a8d1874c08d5092325e3" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>LineHeight</name></member>
+      <member refid="classevolib_1_1Screen_1a6135edda97cca2f78d783242c5f1ec1d" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>Lines</name></member>
+      <member refid="classevolib_1_1Screen_1a49bb560ffa31b3fe6ec2b5af827858d2" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>print</name></member>
+      <member refid="classevolib_1_1Screen_1a8d632ca78656ed552911788a2454fb77" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>print</name></member>
+      <member refid="classevolib_1_1Screen_1a28a6c4380f47737ce00a4871f9842319" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>print</name></member>
+      <member refid="classevolib_1_1Screen_1a13fc75cbf24ab37c8d02a68a17413944" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>Screen</name></member>
+      <member refid="classevolib_1_1Screen_1a4ca23295c7248e960f01a869fc7edfb3" prot="private" virt="non-virtual"><scope>evolib::Screen</scope><name>start</name></member>
+      <member refid="classevolib_1_1Screen_1ac5555546e37bdc5da883d73530131472" prot="public" virt="non-virtual"><scope>evolib::Screen</scope><name>width</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

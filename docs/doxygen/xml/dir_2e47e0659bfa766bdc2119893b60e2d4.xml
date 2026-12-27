@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_2e47e0659bfa766bdc2119893b60e2d4" kind="dir">
+    <compoundname>src/helper</compoundname>
+    <innerdir refid="dir_22bf29733f3ee80dcbd7204142c643fe">src/helper/AdafruitSensors</innerdir>
+    <innerdir refid="dir_9370517b987991ce3b0fc4b006fb038f">src/helper/ESP32Encoder</innerdir>
+    <innerdir refid="dir_bc17b8ecdf2ec96e2155a71a3f320986">src/helper/HuskyLens</innerdir>
+    <innerdir refid="dir_95e6552e25b5a3afc5a4cc6f5afe95e3">src/helper/SoftwareSerial</innerdir>
+    <innerdir refid="dir_b4c12ccad2f8015b64bb6216ab47c3d0">src/helper/U8g2</innerdir>
+    <innerdir refid="dir_32a8ec17d489ffcc0e0c260e38883998">src/helper/utility</innerdir>
+    <innerfile refid="EvoBoardDisplay_8h">EvoBoardDisplay.h</innerfile>
+    <innerfile refid="EvoBQ25887_8h">EvoBQ25887.h</innerfile>
+    <innerfile refid="EvoHC05_8h">EvoHC05.h</innerfile>
+    <innerfile refid="EvoI2CDevice_8h">EvoI2CDevice.h</innerfile>
+    <innerfile refid="EvoPWMDriver_8h">EvoPWMDriver.h</innerfile>
+    <innerfile refid="EvoSensorPort_8h">EvoSensorPort.h</innerfile>
+    <innerfile refid="EvoX1EV2Protocol_8h">EvoX1EV2Protocol.h</innerfile>
+    <innerfile refid="OTAHandler_8h">OTAHandler.h</innerfile>
+    <innerfile refid="Tones_8h">Tones.h</innerfile>
+    <innerfile refid="VL53L0X_8h">VL53L0X.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/"/>
+  </compounddef>
+</doxygen>

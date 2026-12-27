@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1Buttons" kind="class" language="C++" prot="public">
+    <compoundname>evolib::Buttons</compoundname>
+    <includes refid="EvoSensors_8h" local="no">EvoSensors.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Buttons_1a6369ee0319b8f37c6c60528e074701e8" prot="private" static="no" mutable="no">
+        <type>::EvoTriButton</type>
+        <definition>::EvoTriButton evolib::Buttons::_buttons</definition>
+        <argsstring></argsstring>
+        <name>_buttons</name>
+        <qualifiedname>evolib::Buttons::_buttons</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="159" column="24" bodyfile="src/pybricks/EvoSensors.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1Buttons_1a120adb1e7e48e60501c9661c2490ba04" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::Buttons::Buttons</definition>
+        <argsstring>(int pin)</argsstring>
+        <name>Buttons</name>
+        <qualifiedname>evolib::Buttons::Buttons</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>pin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="153" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="153" bodyend="153"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int evolib::Buttons::pressed</definition>
+        <argsstring>()</argsstring>
+        <name>pressed</name>
+        <qualifiedname>evolib::Buttons::pressed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of the pressed button, or 0. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="155" column="13" bodyfile="src/pybricks/EvoSensors.h" bodystart="155" bodyend="155"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Buttons_1a66e38f42ff6e875ecd23c03dc33c66b4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::Buttons::pressed</definition>
+        <argsstring>(int button)</argsstring>
+        <name>pressed</name>
+        <qualifiedname>evolib::Buttons::pressed</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>button</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="156" column="14" bodyfile="src/pybricks/EvoSensors.h" bodystart="156" bodyend="156"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The three-button module on an analog pin. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoSensors.h" line="150" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="151" bodyend="160"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1Buttons_1a6369ee0319b8f37c6c60528e074701e8" prot="private" virt="non-virtual"><scope>evolib::Buttons</scope><name>_buttons</name></member>
+      <member refid="classevolib_1_1Buttons_1a120adb1e7e48e60501c9661c2490ba04" prot="public" virt="non-virtual"><scope>evolib::Buttons</scope><name>Buttons</name></member>
+      <member refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" prot="public" virt="non-virtual"><scope>evolib::Buttons</scope><name>pressed</name></member>
+      <member refid="classevolib_1_1Buttons_1a66e38f42ff6e875ecd23c03dc33c66b4" prot="public" virt="non-virtual"><scope>evolib::Buttons</scope><name>pressed</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

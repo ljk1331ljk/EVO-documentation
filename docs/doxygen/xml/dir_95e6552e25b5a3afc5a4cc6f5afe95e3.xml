@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_95e6552e25b5a3afc5a4cc6f5afe95e3" kind="dir">
+    <compoundname>src/helper/SoftwareSerial</compoundname>
+    <innerdir refid="dir_07cfafe99f21662d7a8d22a716a87b14">src/helper/SoftwareSerial/ghostl</innerdir>
+    <innerfile refid="circular__queue_8h">circular_queue.h</innerfile>
+    <innerfile refid="circular__queue__mp_8h">circular_queue_mp.h</innerfile>
+    <innerfile refid="Delegate_8h">Delegate.h</innerfile>
+    <innerfile refid="ghostl_8h">ghostl.h</innerfile>
+    <innerfile refid="MultiDelegate_8h">MultiDelegate.h</innerfile>
+    <innerfile refid="SoftwareSerial_8h">SoftwareSerial.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/"/>
+  </compounddef>
+</doxygen>

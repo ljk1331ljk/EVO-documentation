@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structevolib_1_1IMU_1_1Tilt" kind="struct" language="C++" prot="public">
+    <compoundname>evolib::IMU::Tilt</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structevolib_1_1IMU_1_1Tilt_1a75cf510f4f0c2bede2d90500113df63d" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float evolib::IMU::Tilt::pitch</definition>
+        <argsstring></argsstring>
+        <name>pitch</name>
+        <qualifiedname>evolib::IMU::Tilt::pitch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="80" column="19" bodyfile="src/pybricks/EvoSensors.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1IMU_1_1Tilt_1a41d11ce31aeb1471719bdc33251887ef" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float evolib::IMU::Tilt::roll</definition>
+        <argsstring></argsstring>
+        <name>roll</name>
+        <qualifiedname>evolib::IMU::Tilt::roll</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="80" column="25" bodyfile="src/pybricks/EvoSensors.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/pybricks/EvoSensors.h" line="78" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="79" bodyend="81"/>
+    <listofallmembers>
+      <member refid="structevolib_1_1IMU_1_1Tilt_1a75cf510f4f0c2bede2d90500113df63d" prot="public" virt="non-virtual"><scope>evolib::IMU::Tilt</scope><name>pitch</name></member>
+      <member refid="structevolib_1_1IMU_1_1Tilt_1a41d11ce31aeb1471719bdc33251887ef" prot="public" virt="non-virtual"><scope>evolib::IMU::Tilt</scope><name>roll</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

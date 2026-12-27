@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1generator" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::generator</compoundname>
+    <innerclass refid="structghostl_1_1generator_1_1promise__type" prot="public">ghostl::generator::promise_type</innerclass>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structghostl_1_1generator_1a69586c5b893ba0399c7af3c8606a5712" prot="public" static="no" mutable="no">
+        <type>std::coroutine_handle&lt; promise_type &gt;</type>
+        <definition>std::coroutine_handle&lt;promise_type&gt; ghostl::generator&lt; T &gt;::coroutine</definition>
+        <argsstring></argsstring>
+        <name>coroutine</name>
+        <qualifiedname>ghostl::generator::coroutine</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="52" column="31" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1generator_1a65e1fc1138e8bc8177898eed420753a9" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool ghostl::generator&lt; T &gt;::full</definition>
+        <argsstring></argsstring>
+        <name>full</name>
+        <qualifiedname>ghostl::generator::full</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="82" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1generator_1a0e7ff560d5454448fe0ef3f1f9e5c1a4" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::generator&lt; T &gt;::generator</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>generator</name>
+        <qualifiedname>ghostl::generator::generator</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="54" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="54" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1a664526fa95ee20c8033425609c2eb385" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::generator&lt; T &gt;::generator</definition>
+        <argsstring>(std::coroutine_handle&lt; promise_type &gt; h)</argsstring>
+        <name>generator</name>
+        <qualifiedname>ghostl::generator::generator</qualifiedname>
+        <param>
+          <type>std::coroutine_handle&lt; promise_type &gt;</type>
+          <declname>h</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="55" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="55" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1aa779eb2480a6af6e6ccad412a9d6cce0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::generator&lt; T &gt;::generator</definition>
+        <argsstring>(const generator &amp;)=delete</argsstring>
+        <name>generator</name>
+        <qualifiedname>ghostl::generator::generator</qualifiedname>
+        <param>
+          <type>const generator &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="56" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1aef26e7eb4c9ac692bf3edf4a26cac2d4" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::generator&lt; T &gt;::generator</definition>
+        <argsstring>(generator &amp;&amp;other) noexcept</argsstring>
+        <name>generator</name>
+        <qualifiedname>ghostl::generator::generator</qualifiedname>
+        <param>
+          <type>generator &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="57" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="57" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1a567c70d8fcebaf2bfd1e629e3e4065dd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::generator&lt; T &gt;::~generator</definition>
+        <argsstring>()</argsstring>
+        <name>~generator</name>
+        <qualifiedname>ghostl::generator::~generator</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="58" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="58" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1a6e2eb4dc84948c30e80a1418027e7f06" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>generator &amp;</type>
+        <definition>generator &amp; ghostl::generator&lt; T &gt;::operator=</definition>
+        <argsstring>(const generator &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::generator::operator=</qualifiedname>
+        <param>
+          <type>const generator &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="59" column="19"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1ae94bca4b9f3ac3049ad8e477d53b1dec" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>generator &amp;</type>
+        <definition>generator &amp; ghostl::generator&lt; T &gt;::operator=</definition>
+        <argsstring>(generator &amp;&amp;other) noexcept</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::generator::operator=</qualifiedname>
+        <param>
+          <type>generator &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="60" column="19" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="60" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1aa947eab03755b8529d902368eb9c05a6" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::generator&lt; T &gt;::operator bool</definition>
+        <argsstring>()</argsstring>
+        <name>operator bool</name>
+        <qualifiedname>ghostl::generator::operator bool</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="70" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="70" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1aa2984c37a79d00416c2e1550e5b468f3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T ghostl::generator&lt; T &gt;::operator()</definition>
+        <argsstring>()</argsstring>
+        <name>operator()</name>
+        <qualifiedname>ghostl::generator::operator()</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="75" column="11" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="75" bodyend="80"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="structghostl_1_1generator_1a6dd49a2e6f0addd968300f598b5026b0" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::generator&lt; T &gt;::fill</definition>
+        <argsstring>()</argsstring>
+        <name>fill</name>
+        <qualifiedname>ghostl::generator::fill</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="84" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="84" bodyend="94"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="28" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="29" bodyend="95"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1generator_1a69586c5b893ba0399c7af3c8606a5712" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>coroutine</name></member>
+      <member refid="structghostl_1_1generator_1a6dd49a2e6f0addd968300f598b5026b0" prot="private" virt="non-virtual"><scope>ghostl::generator</scope><name>fill</name></member>
+      <member refid="structghostl_1_1generator_1a65e1fc1138e8bc8177898eed420753a9" prot="private" virt="non-virtual"><scope>ghostl::generator</scope><name>full</name></member>
+      <member refid="structghostl_1_1generator_1a0e7ff560d5454448fe0ef3f1f9e5c1a4" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>generator</name></member>
+      <member refid="structghostl_1_1generator_1a664526fa95ee20c8033425609c2eb385" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>generator</name></member>
+      <member refid="structghostl_1_1generator_1aa779eb2480a6af6e6ccad412a9d6cce0" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>generator</name></member>
+      <member refid="structghostl_1_1generator_1aef26e7eb4c9ac692bf3edf4a26cac2d4" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>generator</name></member>
+      <member refid="structghostl_1_1generator_1aa947eab03755b8529d902368eb9c05a6" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>operator bool</name></member>
+      <member refid="structghostl_1_1generator_1aa2984c37a79d00416c2e1550e5b468f3" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>operator()</name></member>
+      <member refid="structghostl_1_1generator_1a6e2eb4dc84948c30e80a1418027e7f06" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1generator_1ae94bca4b9f3ac3049ad8e477d53b1dec" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1generator_1a567c70d8fcebaf2bfd1e629e3e4065dd" prot="public" virt="non-virtual"><scope>ghostl::generator</scope><name>~generator</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

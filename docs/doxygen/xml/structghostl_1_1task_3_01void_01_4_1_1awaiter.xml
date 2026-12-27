@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1task_3_01void_01_4_1_1awaiter" kind="struct" language="C++" prot="public" final="yes">
+    <compoundname>ghostl::task&lt; void &gt;::awaiter</compoundname>
+    <templateparamlist>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1task_3_01void_01_4_1_1awaiter_1aa59c625f8b4e47abfb27746db4adea94" prot="private" static="no" mutable="no">
+        <type>std::coroutine_handle&lt; promise_type &gt;</type>
+        <definition>std::coroutine_handle&lt;promise_type&gt; ghostl::task&lt; void &gt;::awaiter::coroutine</definition>
+        <argsstring></argsstring>
+        <name>coroutine</name>
+        <qualifiedname>ghostl::task&lt; void &gt;::awaiter::coroutine</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task.h" line="176" column="35" bodyfile="src/helper/SoftwareSerial/ghostl/task.h" bodystart="176" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1task_3_01void_01_4_1_1awaiter_1a4261b430ab249bd50242c72c02adc588" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task&lt; void &gt;::awaiter::awaiter</definition>
+        <argsstring>()=delete</argsstring>
+        <name>awaiter</name>
+        <qualifiedname>ghostl::task&lt; void &gt;::awaiter::awaiter</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task.h" line="166" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task_3_01void_01_4_1_1awaiter_1a22c3ad1db4f0b6b5a64f4657230a842a" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task&lt; void &gt;::awaiter::awaiter</definition>
+        <argsstring>(std::coroutine_handle&lt; promise_type &gt; h)</argsstring>
+        <name>awaiter</name>
+        <qualifiedname>ghostl::task&lt; void &gt;::awaiter::awaiter</qualifiedname>
+        <param>
+          <type>std::coroutine_handle&lt; promise_type &gt;</type>
+          <declname>h</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task.h" line="167" column="22" bodyfile="src/helper/SoftwareSerial/ghostl/task.h" bodystart="167" bodyend="167"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task_3_01void_01_4_1_1awaiter_1aaf06febfda3995c090f7d1d6846128f3" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr bool</type>
+        <definition>constexpr bool ghostl::task&lt; void &gt;::awaiter::await_ready</definition>
+        <argsstring>() const</argsstring>
+        <name>await_ready</name>
+        <qualifiedname>ghostl::task&lt; void &gt;::awaiter::await_ready</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task.h" line="168" column="28" bodyfile="src/helper/SoftwareSerial/ghostl/task.h" bodystart="168" bodyend="168"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task_3_01void_01_4_1_1awaiter_1a4a44be46dd0092fd4d1f7af174eaa3c7" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>constexpr void</type>
+        <definition>constexpr void ghostl::task&lt; void &gt;::awaiter::await_resume</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>await_resume</name>
+        <qualifiedname>ghostl::task&lt; void &gt;::awaiter::await_resume</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task.h" line="169" column="28" bodyfile="src/helper/SoftwareSerial/ghostl/task.h" bodystart="169" bodyend="169"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task_3_01void_01_4_1_1awaiter_1ac37d92576595dc3e740a86b84eb4f368" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task&lt; void &gt;::awaiter::await_suspend</definition>
+        <argsstring>(std::coroutine_handle&lt;&gt; h)</argsstring>
+        <name>await_suspend</name>
+        <qualifiedname>ghostl::task&lt; void &gt;::awaiter::await_suspend</qualifiedname>
+        <param>
+          <type>std::coroutine_handle&lt;&gt;</type>
+          <declname>h</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task.h" line="170" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/task.h" bodystart="170" bodyend="174"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/task.h" line="164" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/task.h" bodystart="165" bodyend="177"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1task_3_01void_01_4_1_1awaiter_1aaf06febfda3995c090f7d1d6846128f3" prot="public" virt="non-virtual"><scope>ghostl::task&lt; void &gt;::awaiter</scope><name>await_ready</name></member>
+      <member refid="structghostl_1_1task_3_01void_01_4_1_1awaiter_1a4a44be46dd0092fd4d1f7af174eaa3c7" prot="public" virt="non-virtual"><scope>ghostl::task&lt; void &gt;::awaiter</scope><name>await_resume</name></member>
+      <member refid="structghostl_1_1task_3_01void_01_4_1_1awaiter_1ac37d92576595dc3e740a86b84eb4f368" prot="public" virt="non-virtual"><scope>ghostl::task&lt; void &gt;::awaiter</scope><name>await_suspend</name></member>
+      <member refid="structghostl_1_1task_3_01void_01_4_1_1awaiter_1a4261b430ab249bd50242c72c02adc588" prot="public" virt="non-virtual"><scope>ghostl::task&lt; void &gt;::awaiter</scope><name>awaiter</name></member>
+      <member refid="structghostl_1_1task_3_01void_01_4_1_1awaiter_1a22c3ad1db4f0b6b5a64f4657230a842a" prot="public" virt="non-virtual"><scope>ghostl::task&lt; void &gt;::awaiter</scope><name>awaiter</name></member>
+      <member refid="structghostl_1_1task_3_01void_01_4_1_1awaiter_1aa59c625f8b4e47abfb27746db4adea94" prot="private" virt="non-virtual"><scope>ghostl::task&lt; void &gt;::awaiter</scope><name>coroutine</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

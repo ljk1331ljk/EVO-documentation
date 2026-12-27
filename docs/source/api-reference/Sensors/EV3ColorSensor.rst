@@ -6,7 +6,7 @@
 
 .. rubric:: Initialisation & Setup
 
-.. doxygenfunction:: EV3ColorSensor
+.. doxygenfunction:: EV3ColorSensor::EV3ColorSensor(SensorPort)
    :project: API
 
 .. doxygenfunction:: EV3ColorSensor::begin

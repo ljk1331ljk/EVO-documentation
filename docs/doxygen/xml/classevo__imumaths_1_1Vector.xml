@@ -1,0 +1,615 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevo__imumaths_1_1Vector" kind="class" language="C++" prot="public">
+    <compoundname>evo_imumaths::Vector</compoundname>
+    <templateparamlist>
+      <param>
+        <type>uint8_t</type>
+        <declname>N</declname>
+        <defname>N</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevo__imumaths_1_1Vector_1a6d8132e61b019175c68c3c2504fb0a51" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::p_vec[N]</definition>
+        <argsstring>[N]</argsstring>
+        <name>p_vec</name>
+        <qualifiedname>evo_imumaths::Vector::p_vec</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="173" column="10" bodyfile="src/helper/utility/vector.h" bodystart="173" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a404975208d2acee603720daf2084923c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::Vector</definition>
+        <argsstring>()</argsstring>
+        <name>Vector</name>
+        <qualifiedname>evo_imumaths::Vector::Vector</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="35" column="3" bodyfile="src/helper/utility/vector.h" bodystart="35" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a1644580d5d4f98bc0e4c6dd67640c3b3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::Vector</definition>
+        <argsstring>(double a)</argsstring>
+        <name>Vector</name>
+        <qualifiedname>evo_imumaths::Vector::Vector</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>a</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="37" column="3" bodyfile="src/helper/utility/vector.h" bodystart="37" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1adab50e547c493b993f2c6eec969556cf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::Vector</definition>
+        <argsstring>(double a, double b)</argsstring>
+        <name>Vector</name>
+        <qualifiedname>evo_imumaths::Vector::Vector</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="42" column="3" bodyfile="src/helper/utility/vector.h" bodystart="42" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a046884c9617d925e8655f27378da1dca" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::Vector</definition>
+        <argsstring>(double a, double b, double c)</argsstring>
+        <name>Vector</name>
+        <qualifiedname>evo_imumaths::Vector::Vector</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="48" column="3" bodyfile="src/helper/utility/vector.h" bodystart="48" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a064a28ded0121f36d2772cf510ca61d0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::Vector</definition>
+        <argsstring>(double a, double b, double c, double d)</argsstring>
+        <name>Vector</name>
+        <qualifiedname>evo_imumaths::Vector::Vector</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>d</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="55" column="3" bodyfile="src/helper/utility/vector.h" bodystart="55" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a05daf5223fb501d93d349837c7a28afb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::Vector</definition>
+        <argsstring>(const Vector&lt; N &gt; &amp;v)</argsstring>
+        <name>Vector</name>
+        <qualifiedname>evo_imumaths::Vector::Vector</qualifiedname>
+        <param>
+          <type>const Vector&lt; N &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="63" column="3" bodyfile="src/helper/utility/vector.h" bodystart="63" bodyend="66"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1aeebd6170ee6da7cd12e26fd68cbfc936" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Vector&lt; N &gt;::~Vector</definition>
+        <argsstring>()</argsstring>
+        <name>~Vector</name>
+        <qualifiedname>evo_imumaths::Vector::~Vector</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="68" column="3" bodyfile="src/helper/utility/vector.h" bodystart="68" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a5a5351afedf50544c6543439ac8367e2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t evo_imumaths::Vector&lt; N &gt;::n</definition>
+        <argsstring>()</argsstring>
+        <name>n</name>
+        <qualifiedname>evo_imumaths::Vector::n</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="70" column="11" bodyfile="src/helper/utility/vector.h" bodystart="70" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1ad3e0867e255db34108f1c2b28fbbdbf8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::magnitude</definition>
+        <argsstring>() const</argsstring>
+        <name>magnitude</name>
+        <qualifiedname>evo_imumaths::Vector::magnitude</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="72" column="10" bodyfile="src/helper/utility/vector.h" bodystart="72" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a574a08ae684a2f8513193c605b2c753a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Vector&lt; N &gt;::normalize</definition>
+        <argsstring>()</argsstring>
+        <name>normalize</name>
+        <qualifiedname>evo_imumaths::Vector::normalize</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="80" column="8" bodyfile="src/helper/utility/vector.h" bodystart="80" bodyend="87"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a4ddc30303c7d998ac23589a193c6eb38" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::dot</definition>
+        <argsstring>(const Vector &amp;v) const</argsstring>
+        <name>dot</name>
+        <qualifiedname>evo_imumaths::Vector::dot</qualifiedname>
+        <param>
+          <type>const Vector &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="89" column="10" bodyfile="src/helper/utility/vector.h" bodystart="89" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a4eb4e715b3d89c4ef64cf574be3c7002" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::cross</definition>
+        <argsstring>(const Vector &amp;v) const</argsstring>
+        <name>cross</name>
+        <qualifiedname>evo_imumaths::Vector::cross</qualifiedname>
+        <param>
+          <type>const Vector &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="102" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1ac592149865698eadad1e56303206bcf3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::scale</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>scale</name>
+        <qualifiedname>evo_imumaths::Vector::scale</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="104" column="10" bodyfile="src/helper/utility/vector.h" bodystart="104" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a5dc78017398a698f815044958ef30ae7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::invert</definition>
+        <argsstring>() const</argsstring>
+        <name>invert</name>
+        <qualifiedname>evo_imumaths::Vector::invert</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="111" column="10" bodyfile="src/helper/utility/vector.h" bodystart="111" bodyend="116"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a884e3e5b664b4174403390903648937d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector &amp;</type>
+        <definition>Vector &amp; evo_imumaths::Vector&lt; N &gt;::operator=</definition>
+        <argsstring>(const Vector &amp;v)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>evo_imumaths::Vector::operator=</qualifiedname>
+        <param>
+          <type>const Vector &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="118" column="10" bodyfile="src/helper/utility/vector.h" bodystart="118" bodyend="122"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a8d732f00d1e6c1573634490badf8a11e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Vector&lt; N &gt;::operator[]</definition>
+        <argsstring>(int n)</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>evo_imumaths::Vector::operator[]</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="124" column="10" bodyfile="src/helper/utility/vector.h" bodystart="124" bodyend="124"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a20a7817ebf01d8606f3ddb27ddbc948a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::operator[]</definition>
+        <argsstring>(int n) const</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>evo_imumaths::Vector::operator[]</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="126" column="10" bodyfile="src/helper/utility/vector.h" bodystart="126" bodyend="126"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1aa37675c24a009a9b82775f5816df757f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Vector&lt; N &gt;::operator()</definition>
+        <argsstring>(int n)</argsstring>
+        <name>operator()</name>
+        <qualifiedname>evo_imumaths::Vector::operator()</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="128" column="10" bodyfile="src/helper/utility/vector.h" bodystart="128" bodyend="128"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a94e772b63720e30f4d3245e42633b0db" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::operator()</definition>
+        <argsstring>(int n) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>evo_imumaths::Vector::operator()</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="130" column="10" bodyfile="src/helper/utility/vector.h" bodystart="130" bodyend="130"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1ab2d45364373d2b5863ffd6553dac834c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::operator+</definition>
+        <argsstring>(const Vector &amp;v) const</argsstring>
+        <name>operator+</name>
+        <qualifiedname>evo_imumaths::Vector::operator+</qualifiedname>
+        <param>
+          <type>const Vector &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="132" column="10" bodyfile="src/helper/utility/vector.h" bodystart="132" bodyend="137"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1af7d2ecbedd520a6b541289163ae0ef3d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::operator-</definition>
+        <argsstring>(const Vector &amp;v) const</argsstring>
+        <name>operator-</name>
+        <qualifiedname>evo_imumaths::Vector::operator-</qualifiedname>
+        <param>
+          <type>const Vector &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="139" column="10" bodyfile="src/helper/utility/vector.h" bodystart="139" bodyend="144"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a6f682c41d5b3ea356d0aeb713891fe99" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::operator*</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>evo_imumaths::Vector::operator*</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="146" column="10" bodyfile="src/helper/utility/vector.h" bodystart="146" bodyend="146"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1ab832c466c4006aba5c204807f8aa2521" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector</type>
+        <definition>Vector evo_imumaths::Vector&lt; N &gt;::operator/</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator/</name>
+        <qualifiedname>evo_imumaths::Vector::operator/</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="148" column="10" bodyfile="src/helper/utility/vector.h" bodystart="148" bodyend="153"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a3d3efd27c8e7ff137b3df2fbe8331f02" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Vector&lt; N &gt;::toDegrees</definition>
+        <argsstring>()</argsstring>
+        <name>toDegrees</name>
+        <qualifiedname>evo_imumaths::Vector::toDegrees</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="155" column="8" bodyfile="src/helper/utility/vector.h" bodystart="155" bodyend="158"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a13058e99680c8d14295bea8bf379b032" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Vector&lt; N &gt;::toRadians</definition>
+        <argsstring>()</argsstring>
+        <name>toRadians</name>
+        <qualifiedname>evo_imumaths::Vector::toRadians</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="160" column="8" bodyfile="src/helper/utility/vector.h" bodystart="160" bodyend="163"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a52ea60e84d7cf8380c0e7331d16226a8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Vector&lt; N &gt;::x</definition>
+        <argsstring>()</argsstring>
+        <name>x</name>
+        <qualifiedname>evo_imumaths::Vector::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="165" column="10" bodyfile="src/helper/utility/vector.h" bodystart="165" bodyend="165"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a5fd31386d277757cf1ffb506f8eb321d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Vector&lt; N &gt;::y</definition>
+        <argsstring>()</argsstring>
+        <name>y</name>
+        <qualifiedname>evo_imumaths::Vector::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="166" column="10" bodyfile="src/helper/utility/vector.h" bodystart="166" bodyend="166"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a20dedfe8462f2c1f7d0363563a729da2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Vector&lt; N &gt;::z</definition>
+        <argsstring>()</argsstring>
+        <name>z</name>
+        <qualifiedname>evo_imumaths::Vector::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="167" column="10" bodyfile="src/helper/utility/vector.h" bodystart="167" bodyend="167"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a31528d9ac410dd54cf3a902ac8c3c61e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::x</definition>
+        <argsstring>() const</argsstring>
+        <name>x</name>
+        <qualifiedname>evo_imumaths::Vector::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="168" column="10" bodyfile="src/helper/utility/vector.h" bodystart="168" bodyend="168"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a06ea2ed5f5400d5cfbc4d515b7aacb49" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::y</definition>
+        <argsstring>() const</argsstring>
+        <name>y</name>
+        <qualifiedname>evo_imumaths::Vector::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="169" column="10" bodyfile="src/helper/utility/vector.h" bodystart="169" bodyend="169"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a31daf7ebd8b32519890bccb02c2a64b7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Vector&lt; N &gt;::z</definition>
+        <argsstring>() const</argsstring>
+        <name>z</name>
+        <qualifiedname>evo_imumaths::Vector::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="170" column="10" bodyfile="src/helper/utility/vector.h" bodystart="170" bodyend="170"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Vector_1a97013ca441fcc091f47be0cf04781e1b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; 3 &gt;</type>
+        <definition>Vector&lt; 3 &gt; evo_imumaths::Vector&lt; 3 &gt;::cross</definition>
+        <argsstring>(const Vector &amp;v) const</argsstring>
+        <name>cross</name>
+        <qualifiedname>evo_imumaths::Vector::cross</qualifiedname>
+        <param>
+          <type>const Vector &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/vector.h" line="176" column="33" bodyfile="src/helper/utility/vector.h" bodystart="176" bodyend="180"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/utility/vector.h" line="33" column="12" bodyfile="src/helper/utility/vector.h" bodystart="33" bodyend="174"/>
+    <listofallmembers>
+      <member refid="classevo__imumaths_1_1Vector_1a4eb4e715b3d89c4ef64cf574be3c7002" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>cross</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a97013ca441fcc091f47be0cf04781e1b" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>cross</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a4ddc30303c7d998ac23589a193c6eb38" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>dot</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a5dc78017398a698f815044958ef30ae7" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>invert</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1ad3e0867e255db34108f1c2b28fbbdbf8" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>magnitude</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a5a5351afedf50544c6543439ac8367e2" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>n</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a574a08ae684a2f8513193c605b2c753a" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>normalize</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1aa37675c24a009a9b82775f5816df757f" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator()</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a94e772b63720e30f4d3245e42633b0db" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator()</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a6f682c41d5b3ea356d0aeb713891fe99" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator*</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1ab2d45364373d2b5863ffd6553dac834c" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator+</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1af7d2ecbedd520a6b541289163ae0ef3d" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator-</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1ab832c466c4006aba5c204807f8aa2521" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator/</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a884e3e5b664b4174403390903648937d" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator=</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a8d732f00d1e6c1573634490badf8a11e" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator[]</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a20a7817ebf01d8606f3ddb27ddbc948a" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>operator[]</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a6d8132e61b019175c68c3c2504fb0a51" prot="private" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>p_vec</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1ac592149865698eadad1e56303206bcf3" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>scale</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a3d3efd27c8e7ff137b3df2fbe8331f02" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>toDegrees</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a13058e99680c8d14295bea8bf379b032" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>toRadians</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a404975208d2acee603720daf2084923c" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>Vector</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a1644580d5d4f98bc0e4c6dd67640c3b3" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>Vector</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1adab50e547c493b993f2c6eec969556cf" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>Vector</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a046884c9617d925e8655f27378da1dca" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>Vector</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a064a28ded0121f36d2772cf510ca61d0" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>Vector</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a05daf5223fb501d93d349837c7a28afb" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>Vector</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a52ea60e84d7cf8380c0e7331d16226a8" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>x</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a31528d9ac410dd54cf3a902ac8c3c61e" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>x</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a5fd31386d277757cf1ffb506f8eb321d" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>y</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a06ea2ed5f5400d5cfbc4d515b7aacb49" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>y</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a20dedfe8462f2c1f7d0363563a729da2" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>z</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1a31daf7ebd8b32519890bccb02c2a64b7" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>z</name></member>
+      <member refid="classevo__imumaths_1_1Vector_1aeebd6170ee6da7cd12e26fd68cbfc936" prot="public" virt="non-virtual"><scope>evo_imumaths::Vector</scope><name>~Vector</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

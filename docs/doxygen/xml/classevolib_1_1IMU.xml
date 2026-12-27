@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1IMU" kind="class" language="C++" prot="public">
+    <compoundname>evolib::IMU</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">EvoHeading</basecompoundref>
+    <includes refid="EvoSensors_8h" local="no">EvoSensors.h</includes>
+    <innerclass refid="structevolib_1_1IMU_1_1Tilt" prot="public">evolib::IMU::Tilt</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1IMU_1a2605f78415ad8abdbe616719848ab154" prot="private" static="no" mutable="no">
+        <type>I2CChannel</type>
+        <definition>I2CChannel evolib::IMU::_port</definition>
+        <argsstring></argsstring>
+        <name>_port</name>
+        <qualifiedname>evolib::IMU::_port</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="107" column="20" bodyfile="src/pybricks/EvoSensors.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1ad0312534cae35f6f2e37923492756df1" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t evolib::IMU::_address</definition>
+        <argsstring></argsstring>
+        <name>_address</name>
+        <qualifiedname>evolib::IMU::_address</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="108" column="17" bodyfile="src/pybricks/EvoSensors.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1afe2a9f033a05791898f04f56321bcafc" prot="private" static="no" mutable="no">
+        <type><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref> *</type>
+        <definition>Adafruit_BNO055* evolib::IMU::_sensor</definition>
+        <argsstring></argsstring>
+        <name>_sensor</name>
+        <qualifiedname>evolib::IMU::_sensor</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="109" column="25" bodyfile="src/pybricks/EvoSensors.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1a872145fdefe8500a11ffe3465342cff5" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float evolib::IMU::_last</definition>
+        <argsstring></argsstring>
+        <name>_last</name>
+        <qualifiedname>evolib::IMU::_last</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="110" column="15" bodyfile="src/pybricks/EvoSensors.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1aecccdfcba9f898c1097f574faca12644" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evolib::IMU::_turned</definition>
+        <argsstring></argsstring>
+        <name>_turned</name>
+        <qualifiedname>evolib::IMU::_turned</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="111" column="16" bodyfile="src/pybricks/EvoSensors.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1afea6d91145303cae58d10603b8e044ee" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evolib::IMU::_offset</definition>
+        <argsstring></argsstring>
+        <name>_offset</name>
+        <qualifiedname>evolib::IMU::_offset</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="111" column="25" bodyfile="src/pybricks/EvoSensors.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1accd7f1657463d64a84b414c0377c923e" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t evolib::IMU::_measuredUs</definition>
+        <argsstring></argsstring>
+        <name>_measuredUs</name>
+        <qualifiedname>evolib::IMU::_measuredUs</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="112" column="18" bodyfile="src/pybricks/EvoSensors.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1a73bd9e45f1c71297a3764ef52b43eb43" prot="private" static="no" mutable="no">
+        <type>volatile bool</type>
+        <definition>volatile bool evolib::IMU::_restarted</definition>
+        <argsstring></argsstring>
+        <name>_restarted</name>
+        <qualifiedname>evolib::IMU::_restarted</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="113" column="23" bodyfile="src/pybricks/EvoSensors.h" bodystart="113" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1a15f91238c808a7a256796b457354269b" prot="private" static="no" mutable="no">
+        <type>TaskHandle_t</type>
+        <definition>TaskHandle_t evolib::IMU::_task</definition>
+        <argsstring></argsstring>
+        <name>_task</name>
+        <qualifiedname>evolib::IMU::_task</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="114" column="22" bodyfile="src/pybricks/EvoSensors.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1IMU_1a23bead197061624e7755178237ce53d7" prot="private" static="no" mutable="no">
+        <type>portMUX_TYPE</type>
+        <definition>portMUX_TYPE evolib::IMU::_mux</definition>
+        <argsstring></argsstring>
+        <name>_mux</name>
+        <qualifiedname>evolib::IMU::_mux</qualifiedname>
+        <initializer>= portMUX_INITIALIZER_UNLOCKED</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="115" column="22" bodyfile="src/pybricks/EvoSensors.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1IMU_1aa73a26c3b9c8cc1bfc5fc055e80dbf8b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::IMU::IMU</definition>
+        <argsstring>(I2CChannel port)</argsstring>
+        <name>IMU</name>
+        <qualifiedname>evolib::IMU::IMU</qualifiedname>
+        <param>
+          <type>I2CChannel</type>
+          <declname>port</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="83" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="83" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1ae226d1187a9b52a04cd0a00aedf923ce" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>evolib::IMU::~IMU</definition>
+        <argsstring>()</argsstring>
+        <name>~IMU</name>
+        <qualifiedname>evolib::IMU::~IMU</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="84" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1ac43c46fba0130561e71fdce524301dba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>evolib::IMU::IMU</definition>
+        <argsstring>(const IMU &amp;)=delete</argsstring>
+        <name>IMU</name>
+        <qualifiedname>evolib::IMU::IMU</qualifiedname>
+        <param>
+          <type>const <ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="85" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1ab46f761b091caeb59cabbf057c96ffd9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref> &amp;</type>
+        <definition>IMU &amp; evolib::IMU::operator=</definition>
+        <argsstring>(const IMU &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>evolib::IMU::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="86" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1ae3118ad7068120d64596ee63dbabcabb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>evolib::IMU::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="87" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1a251c16331ec395ef76cf31a380215ece" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::ready</definition>
+        <argsstring>()</argsstring>
+        <name>ready</name>
+        <qualifiedname>evolib::IMU::ready</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>True once the gyro is calibrated. Keep the robot still for a few seconds. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="90" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1aeea9c85011c8f07244ecd68b97bd7d43" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::stationary</definition>
+        <argsstring>()</argsstring>
+        <name>stationary</name>
+        <qualifiedname>evolib::IMU::stationary</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>True while the sensor does not rotate. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="92" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1ae2773104dd147f2882f04fece59f9f61" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float evolib::IMU::heading</definition>
+        <argsstring>()</argsstring>
+        <name>heading</name>
+        <qualifiedname>evolib::IMU::heading</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Degrees, clockwise positive, without wrapping at 360. Read it at least once per half turn. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="94" column="15"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1aa0532d07c39e586dcec27093a8a587bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::IMU::reset_heading</definition>
+        <argsstring>(float angle=0)</argsstring>
+        <name>reset_heading</name>
+        <qualifiedname>evolib::IMU::reset_heading</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>angle</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="95" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1a3354a5582f2299c01a0ede7e701109cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Tilt</type>
+        <definition>Tilt evolib::IMU::tilt</definition>
+        <argsstring>()</argsstring>
+        <name>tilt</name>
+        <qualifiedname>evolib::IMU::tilt</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="96" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1a697d020fca7bc6869e905d09e7f30cd4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float evolib::IMU::angular_velocity</definition>
+        <argsstring>(Axis axis)</argsstring>
+        <name>angular_velocity</name>
+        <qualifiedname>evolib::IMU::angular_velocity</qualifiedname>
+        <param>
+          <type>Axis</type>
+          <declname>axis</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>deg/s around an axis. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="98" column="15"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1a3943877e9ce2e0b5b1492580882fbdfb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float evolib::IMU::acceleration</definition>
+        <argsstring>(Axis axis)</argsstring>
+        <name>acceleration</name>
+        <qualifiedname>evolib::IMU::acceleration</qualifiedname>
+        <param>
+          <type>Axis</type>
+          <declname>axis</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>mm/s² along an axis, including gravity. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="100" column="15"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1aeee4afd67b71ff87e3f9c6cd71ffc5b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::startHeading</definition>
+        <argsstring>() override</argsstring>
+        <name>startHeading</name>
+        <qualifiedname>evolib::IMU::startHeading</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Used by DriveBase: measures in the background from now on. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="103" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1af7c10e9e3c4d36b0e630263c33a43bda" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::latestHeading</definition>
+        <argsstring>(double &amp;degrees, uint32_t &amp;us) override</argsstring>
+        <name>latestHeading</name>
+        <qualifiedname>evolib::IMU::latestHeading</qualifiedname>
+        <param>
+          <type>double &amp;</type>
+          <declname>degrees</declname>
+        </param>
+        <param>
+          <type>uint32_t &amp;</type>
+          <declname>us</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="104" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classevolib_1_1IMU_1a41068907d69c300310b714c8aaeed935" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::read</definition>
+        <argsstring>(uint8_t reg, uint8_t *data, int size)</argsstring>
+        <name>read</name>
+        <qualifiedname>evolib::IMU::read</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>reg</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="116" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1aca0ee05f378060ea69dd3ff739f7dc50" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::vector</definition>
+        <argsstring>(uint8_t reg, float scale, float(&amp;v)[3])</argsstring>
+        <name>vector</name>
+        <qualifiedname>evolib::IMU::vector</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>reg</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>scale</declname>
+        </param>
+        <param>
+          <type>float(&amp;)</type>
+          <declname>v</declname>
+          <array>[3]</array>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="117" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1IMU_1a0e23ec54e1f483896bc243d6857d9954" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::IMU::measure</definition>
+        <argsstring>()</argsstring>
+        <name>measure</name>
+        <qualifiedname>evolib::IMU::measure</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="118" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classevolib_1_1IMU_1a27d745c69c16f74019721708ee3def7f" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void evolib::IMU::run</definition>
+        <argsstring>(void *imu)</argsstring>
+        <name>run</name>
+        <qualifiedname>evolib::IMU::run</qualifiedname>
+        <param>
+          <type>void *</type>
+          <declname>imu</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="119" column="21"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>BNO055 orientation sensor on an I2C port. Used like hub.imu. Axes are those printed on the sensor. robot.use_gyro(imu) makes a DriveBase steer by it. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoSensors.h" line="75" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="76" bodyend="120"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1IMU_1ad0312534cae35f6f2e37923492756df1" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_address</name></member>
+      <member refid="classevolib_1_1IMU_1a872145fdefe8500a11ffe3465342cff5" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_last</name></member>
+      <member refid="classevolib_1_1IMU_1accd7f1657463d64a84b414c0377c923e" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_measuredUs</name></member>
+      <member refid="classevolib_1_1IMU_1a23bead197061624e7755178237ce53d7" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_mux</name></member>
+      <member refid="classevolib_1_1IMU_1afea6d91145303cae58d10603b8e044ee" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_offset</name></member>
+      <member refid="classevolib_1_1IMU_1a2605f78415ad8abdbe616719848ab154" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_port</name></member>
+      <member refid="classevolib_1_1IMU_1a73bd9e45f1c71297a3764ef52b43eb43" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_restarted</name></member>
+      <member refid="classevolib_1_1IMU_1afe2a9f033a05791898f04f56321bcafc" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_sensor</name></member>
+      <member refid="classevolib_1_1IMU_1a15f91238c808a7a256796b457354269b" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_task</name></member>
+      <member refid="classevolib_1_1IMU_1aecccdfcba9f898c1097f574faca12644" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>_turned</name></member>
+      <member refid="classevolib_1_1IMU_1a3943877e9ce2e0b5b1492580882fbdfb" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>acceleration</name></member>
+      <member refid="classevolib_1_1IMU_1a697d020fca7bc6869e905d09e7f30cd4" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>angular_velocity</name></member>
+      <member refid="classevolib_1_1IMU_1ae3118ad7068120d64596ee63dbabcabb" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>begin</name></member>
+      <member refid="classevolib_1_1IMU_1ae2773104dd147f2882f04fece59f9f61" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>heading</name></member>
+      <member refid="classevolib_1_1IMU_1aa73a26c3b9c8cc1bfc5fc055e80dbf8b" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>IMU</name></member>
+      <member refid="classevolib_1_1IMU_1ac43c46fba0130561e71fdce524301dba" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>IMU</name></member>
+      <member refid="classevolib_1_1IMU_1af7c10e9e3c4d36b0e630263c33a43bda" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>latestHeading</name></member>
+      <member refid="classevolib_1_1IMU_1a0e23ec54e1f483896bc243d6857d9954" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>measure</name></member>
+      <member refid="classevolib_1_1IMU_1ab46f761b091caeb59cabbf057c96ffd9" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>operator=</name></member>
+      <member refid="classevolib_1_1IMU_1a41068907d69c300310b714c8aaeed935" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>read</name></member>
+      <member refid="classevolib_1_1IMU_1a251c16331ec395ef76cf31a380215ece" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>ready</name></member>
+      <member refid="classevolib_1_1IMU_1aa0532d07c39e586dcec27093a8a587bd" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>reset_heading</name></member>
+      <member refid="classevolib_1_1IMU_1a27d745c69c16f74019721708ee3def7f" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>run</name></member>
+      <member refid="classevolib_1_1IMU_1aeee4afd67b71ff87e3f9c6cd71ffc5b7" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>startHeading</name></member>
+      <member refid="classevolib_1_1IMU_1aeea9c85011c8f07244ecd68b97bd7d43" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>stationary</name></member>
+      <member refid="classevolib_1_1IMU_1a3354a5582f2299c01a0ede7e701109cd" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>tilt</name></member>
+      <member refid="classevolib_1_1IMU_1aca0ee05f378060ea69dd3ff739f7dc50" prot="private" virt="non-virtual"><scope>evolib::IMU</scope><name>vector</name></member>
+      <member refid="classevolib_1_1IMU_1ae226d1187a9b52a04cd0a00aedf923ce" prot="public" virt="non-virtual"><scope>evolib::IMU</scope><name>~IMU</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

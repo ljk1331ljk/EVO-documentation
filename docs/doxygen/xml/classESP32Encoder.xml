@@ -1,0 +1,585 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classESP32Encoder" kind="class" language="C++" prot="public">
+    <compoundname>ESP32Encoder</compoundname>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classESP32Encoder_1a0c8d67c7c01892e9682de79c4a15a02d" prot="public" static="yes" mutable="no">
+        <type>ESP32Encoder *</type>
+        <definition>ESP32Encoder* ESP32Encoder::encoders[MAX_ESP32_ENCODERS]</definition>
+        <argsstring>[MAX_ESP32_ENCODERS]</argsstring>
+        <name>encoders</name>
+        <qualifiedname>ESP32Encoder::encoders</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="56" column="21" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1ae9b631723c09a0fb341f6a7066016af4" prot="public" static="yes" mutable="no">
+        <type>puType</type>
+        <definition>puType ESP32Encoder::useInternalWeakPullResistors</definition>
+        <argsstring></argsstring>
+        <name>useInternalWeakPullResistors</name>
+        <qualifiedname>ESP32Encoder::useInternalWeakPullResistors</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="64" column="15" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a445e515b31ade19658075aa7417086bb" prot="public" static="yes" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t ESP32Encoder::isrServiceCpuCore</definition>
+        <argsstring></argsstring>
+        <name>isrServiceCpuCore</name>
+        <qualifiedname>ESP32Encoder::isrServiceCpuCore</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="65" column="17" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classESP32Encoder_1a600cd569e352a6625bc6f96f452d7b5c" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool ESP32Encoder::always_interrupt</definition>
+        <argsstring></argsstring>
+        <name>always_interrupt</name>
+        <qualifiedname>ESP32Encoder::always_interrupt</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="57" column="6" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a20f9d9c2c36ecce0f5d7bcc694f7cb82" prot="public" static="no" mutable="no">
+        <type>gpio_num_t</type>
+        <definition>gpio_num_t ESP32Encoder::aPinNumber</definition>
+        <argsstring></argsstring>
+        <name>aPinNumber</name>
+        <qualifiedname>ESP32Encoder::aPinNumber</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="58" column="12" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a6adc1620b6d2ebf05846ef73a9524915" prot="public" static="no" mutable="no">
+        <type>gpio_num_t</type>
+        <definition>gpio_num_t ESP32Encoder::bPinNumber</definition>
+        <argsstring></argsstring>
+        <name>bPinNumber</name>
+        <qualifiedname>ESP32Encoder::bPinNumber</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="59" column="12" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1adb5f600bd31f630d29ed9768081f0c30" prot="public" static="no" mutable="no">
+        <type>pcnt_unit_t</type>
+        <definition>pcnt_unit_t ESP32Encoder::unit</definition>
+        <argsstring></argsstring>
+        <name>unit</name>
+        <qualifiedname>ESP32Encoder::unit</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="60" column="13" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a194a0f1395dfb7a1f5dd80049a653818" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int ESP32Encoder::countsMode</definition>
+        <argsstring></argsstring>
+        <name>countsMode</name>
+        <qualifiedname>ESP32Encoder::countsMode</qualifiedname>
+        <initializer>= 2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="61" column="5" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1ad804a6cd2cc23624c0d1f60f76b7e431" prot="public" static="no" mutable="no">
+        <type>volatile int64_t</type>
+        <definition>volatile int64_t ESP32Encoder::count</definition>
+        <argsstring></argsstring>
+        <name>count</name>
+        <qualifiedname>ESP32Encoder::count</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="62" column="18" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1afa5b2c49ecf4d7b434ed7ef6e0e11bc9" prot="public" static="no" mutable="no">
+        <type>pcnt_config_t</type>
+        <definition>pcnt_config_t ESP32Encoder::r_enc_config</definition>
+        <argsstring></argsstring>
+        <name>r_enc_config</name>
+        <qualifiedname>ESP32Encoder::r_enc_config</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="63" column="15" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a74f2220382014e58e9691b50e8fe641c" prot="public" static="no" mutable="no">
+        <type>enc_isr_cb_t</type>
+        <definition>enc_isr_cb_t ESP32Encoder::_enc_isr_cb</definition>
+        <argsstring></argsstring>
+        <name>_enc_isr_cb</name>
+        <qualifiedname>ESP32Encoder::_enc_isr_cb</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="66" column="14" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a36126723c61a7ea7535b5edfd2d295ca" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* ESP32Encoder::_enc_isr_cb_data</definition>
+        <argsstring></argsstring>
+        <name>_enc_isr_cb_data</name>
+        <qualifiedname>ESP32Encoder::_enc_isr_cb_data</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="67" column="6" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classESP32Encoder_1aadb8e76a0c802df59ebb967b6b17c7cb" prot="private" static="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool ESP32Encoder::attachedInterrupt</definition>
+        <argsstring></argsstring>
+        <name>attachedInterrupt</name>
+        <qualifiedname>ESP32Encoder::attachedInterrupt</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="70" column="13" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classESP32Encoder_1af818922e6c57dd49ed93f21fc36d7d93" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool ESP32Encoder::attached</definition>
+        <argsstring></argsstring>
+        <name>attached</name>
+        <qualifiedname>ESP32Encoder::attached</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="73" column="6" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a08484f95b20bdd1b5d2032585dfafeba" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool ESP32Encoder::direction</definition>
+        <argsstring></argsstring>
+        <name>direction</name>
+        <qualifiedname>ESP32Encoder::direction</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="74" column="8" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classESP32Encoder_1a4621194b1d533bbae874f0f1e39449cd" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool ESP32Encoder::working</definition>
+        <argsstring></argsstring>
+        <name>working</name>
+        <qualifiedname>ESP32Encoder::working</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="75" column="8" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classESP32Encoder_1a51fa2982199c6c2daee3078d43bac68c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ESP32Encoder::ESP32Encoder</definition>
+        <argsstring>(bool always_interrupt=false, enc_isr_cb_t enc_isr_cb=nullptr, void *enc_isr_cb_data=nullptr)</argsstring>
+        <name>ESP32Encoder</name>
+        <qualifiedname>ESP32Encoder::ESP32Encoder</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>always_interrupt</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>enc_isr_cb_t</type>
+          <declname>enc_isr_cb</declname>
+          <defval>nullptr</defval>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>enc_isr_cb_data</declname>
+          <defval>nullptr</defval>
+        </param>
+        <briefdescription>
+<para>Construct a new ESP32Encoder object. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>always_interrupt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>set to true to enable interrupt on every encoder pulse, otherwise false </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>enc_isr_cb</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>callback executed on every encoder ISR, gets a pointer to the ESP32Encoder instance as an argument, no effect if always_interrupt is false </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="42" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1a14c518e14bef5e425c51b4536f17edb2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ESP32Encoder::~ESP32Encoder</definition>
+        <argsstring>()</argsstring>
+        <name>~ESP32Encoder</name>
+        <qualifiedname>ESP32Encoder::~ESP32Encoder</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="43" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1af2c812c451933aa6c41c546e44c6cb1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::attachHalfQuad</definition>
+        <argsstring>(int aPintNumber, int bPinNumber)</argsstring>
+        <name>attachHalfQuad</name>
+        <qualifiedname>ESP32Encoder::attachHalfQuad</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>aPintNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bPinNumber</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="44" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1a56b92fd3632482a70eeb659fe11e79b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::attachFullQuad</definition>
+        <argsstring>(int aPintNumber, int bPinNumber)</argsstring>
+        <name>attachFullQuad</name>
+        <qualifiedname>ESP32Encoder::attachFullQuad</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>aPintNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bPinNumber</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="45" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1ac565f0e078a89ab9ddcd8b6890365751" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::attachSingleEdge</definition>
+        <argsstring>(int aPintNumber, int bPinNumber)</argsstring>
+        <name>attachSingleEdge</name>
+        <qualifiedname>ESP32Encoder::attachSingleEdge</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>aPintNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bPinNumber</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="46" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1ab555afb955fbfb2446b525a64c1efbb1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int64_t</type>
+        <definition>int64_t ESP32Encoder::getCount</definition>
+        <argsstring>()</argsstring>
+        <name>getCount</name>
+        <qualifiedname>ESP32Encoder::getCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="47" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1af8397b2a6a040b66e0fdfeed67f35272" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int64_t</type>
+        <definition>int64_t ESP32Encoder::clearCount</definition>
+        <argsstring>()</argsstring>
+        <name>clearCount</name>
+        <qualifiedname>ESP32Encoder::clearCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="48" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1a0f61ada0e9bcc8c404643950f1062afb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int64_t</type>
+        <definition>int64_t ESP32Encoder::pauseCount</definition>
+        <argsstring>()</argsstring>
+        <name>pauseCount</name>
+        <qualifiedname>ESP32Encoder::pauseCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="49" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1a6db0fb11290d36f129716d019c8626d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int64_t</type>
+        <definition>int64_t ESP32Encoder::resumeCount</definition>
+        <argsstring>()</argsstring>
+        <name>resumeCount</name>
+        <qualifiedname>ESP32Encoder::resumeCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="50" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1ae76ef0e916dc84437a5635dcbc490275" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::detach</definition>
+        <argsstring>()</argsstring>
+        <name>detach</name>
+        <qualifiedname>ESP32Encoder::detach</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="51" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1a2e4edb11e5465e8508886f3b9c285296" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::detatch</definition>
+        <argsstring>()</argsstring>
+        <name>detatch</name>
+        <qualifiedname>ESP32Encoder::detatch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="52" column="7"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1a4672b18e4c362bb15ece17156c3e7b8c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool ESP32Encoder::isAttached</definition>
+        <argsstring>()</argsstring>
+        <name>isAttached</name>
+        <qualifiedname>ESP32Encoder::isAttached</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="53" column="6" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="53" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1ace023e5b010634512ffef0e8ec23ae3e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::setCount</definition>
+        <argsstring>(int64_t value)</argsstring>
+        <name>setCount</name>
+        <qualifiedname>ESP32Encoder::setCount</qualifiedname>
+        <param>
+          <type>int64_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="54" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1ae3cecb7d572685b3195f8a13409b3390" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::setFilter</definition>
+        <argsstring>(uint16_t value)</argsstring>
+        <name>setFilter</name>
+        <qualifiedname>ESP32Encoder::setFilter</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="55" column="6"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classESP32Encoder_1a1a862eabf46693afcfaa5fe949b5ea1e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ESP32Encoder::attach</definition>
+        <argsstring>(int aPintNumber, int bPinNumber, encType et)</argsstring>
+        <name>attach</name>
+        <qualifiedname>ESP32Encoder::attach</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>aPintNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bPinNumber</declname>
+        </param>
+        <param>
+          <type>encType</type>
+          <declname>et</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="71" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classESP32Encoder_1aa408a8969aa799cf2e96413ee0a65080" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int64_t</type>
+        <definition>int64_t ESP32Encoder::getCountRaw</definition>
+        <argsstring>()</argsstring>
+        <name>getCountRaw</name>
+        <qualifiedname>ESP32Encoder::getCountRaw</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="72" column="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/ESP32Encoder/ESP32Encoder.h" line="32" column="1" bodyfile="src/helper/ESP32Encoder/ESP32Encoder.h" bodystart="32" bodyend="76"/>
+    <listofallmembers>
+      <member refid="classESP32Encoder_1a74f2220382014e58e9691b50e8fe641c" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>_enc_isr_cb</name></member>
+      <member refid="classESP32Encoder_1a36126723c61a7ea7535b5edfd2d295ca" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>_enc_isr_cb_data</name></member>
+      <member refid="classESP32Encoder_1a600cd569e352a6625bc6f96f452d7b5c" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>always_interrupt</name></member>
+      <member refid="classESP32Encoder_1a20f9d9c2c36ecce0f5d7bcc694f7cb82" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>aPinNumber</name></member>
+      <member refid="classESP32Encoder_1a1a862eabf46693afcfaa5fe949b5ea1e" prot="private" virt="non-virtual"><scope>ESP32Encoder</scope><name>attach</name></member>
+      <member refid="classESP32Encoder_1af818922e6c57dd49ed93f21fc36d7d93" prot="private" virt="non-virtual"><scope>ESP32Encoder</scope><name>attached</name></member>
+      <member refid="classESP32Encoder_1aadb8e76a0c802df59ebb967b6b17c7cb" prot="private" virt="non-virtual"><scope>ESP32Encoder</scope><name>attachedInterrupt</name></member>
+      <member refid="classESP32Encoder_1a56b92fd3632482a70eeb659fe11e79b8" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>attachFullQuad</name></member>
+      <member refid="classESP32Encoder_1af2c812c451933aa6c41c546e44c6cb1d" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>attachHalfQuad</name></member>
+      <member refid="classESP32Encoder_1ac565f0e078a89ab9ddcd8b6890365751" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>attachSingleEdge</name></member>
+      <member refid="classESP32Encoder_1a6adc1620b6d2ebf05846ef73a9524915" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>bPinNumber</name></member>
+      <member refid="classESP32Encoder_1af8397b2a6a040b66e0fdfeed67f35272" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>clearCount</name></member>
+      <member refid="classESP32Encoder_1ad804a6cd2cc23624c0d1f60f76b7e431" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>count</name></member>
+      <member refid="classESP32Encoder_1a194a0f1395dfb7a1f5dd80049a653818" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>countsMode</name></member>
+      <member refid="classESP32Encoder_1ae76ef0e916dc84437a5635dcbc490275" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>detach</name></member>
+      <member refid="classESP32Encoder_1a2e4edb11e5465e8508886f3b9c285296" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>detatch</name></member>
+      <member refid="classESP32Encoder_1a08484f95b20bdd1b5d2032585dfafeba" prot="private" virt="non-virtual"><scope>ESP32Encoder</scope><name>direction</name></member>
+      <member refid="classESP32Encoder_1a0c8d67c7c01892e9682de79c4a15a02d" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>encoders</name></member>
+      <member refid="classESP32Encoder_1a51fa2982199c6c2daee3078d43bac68c" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>ESP32Encoder</name></member>
+      <member refid="classESP32Encoder_1ab555afb955fbfb2446b525a64c1efbb1" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>getCount</name></member>
+      <member refid="classESP32Encoder_1aa408a8969aa799cf2e96413ee0a65080" prot="private" virt="non-virtual"><scope>ESP32Encoder</scope><name>getCountRaw</name></member>
+      <member refid="classESP32Encoder_1a4672b18e4c362bb15ece17156c3e7b8c" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>isAttached</name></member>
+      <member refid="classESP32Encoder_1a445e515b31ade19658075aa7417086bb" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>isrServiceCpuCore</name></member>
+      <member refid="classESP32Encoder_1a0f61ada0e9bcc8c404643950f1062afb" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>pauseCount</name></member>
+      <member refid="classESP32Encoder_1afa5b2c49ecf4d7b434ed7ef6e0e11bc9" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>r_enc_config</name></member>
+      <member refid="classESP32Encoder_1a6db0fb11290d36f129716d019c8626d4" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>resumeCount</name></member>
+      <member refid="classESP32Encoder_1ace023e5b010634512ffef0e8ec23ae3e" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>setCount</name></member>
+      <member refid="classESP32Encoder_1ae3cecb7d572685b3195f8a13409b3390" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>setFilter</name></member>
+      <member refid="classESP32Encoder_1adb5f600bd31f630d29ed9768081f0c30" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>unit</name></member>
+      <member refid="classESP32Encoder_1ae9b631723c09a0fb341f6a7066016af4" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>useInternalWeakPullResistors</name></member>
+      <member refid="classESP32Encoder_1a4621194b1d533bbae874f0f1e39449cd" prot="private" virt="non-virtual"><scope>ESP32Encoder</scope><name>working</name></member>
+      <member refid="classESP32Encoder_1a14c518e14bef5e425c51b4536f17edb2" prot="public" virt="non-virtual"><scope>ESP32Encoder</scope><name>~ESP32Encoder</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

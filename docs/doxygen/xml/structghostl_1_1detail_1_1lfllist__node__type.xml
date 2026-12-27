@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1detail_1_1lfllist__node__type" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::detail::lfllist_node_type</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structghostl_1_1detail_1_1lfllist__node__type_1acb796611ce15c84ded8c8cab130fb982" prot="public" static="no">
+        <type>lfllist_node_type&lt; T &gt;</type>
+        <definition>using ghostl::detail::lfllist_node_type&lt; T &gt;::node_type =  lfllist_node_type&lt;T&gt;</definition>
+        <argsstring></argsstring>
+        <name>node_type</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::node_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="39" column="13" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structghostl_1_1detail_1_1lfllist__node__type_1a530f11990be43cf7f071cda8aa85f3ea" prot="public" static="no" mutable="no">
+        <type>T</type>
+        <definition>T ghostl::detail::lfllist_node_type&lt; T &gt;::item</definition>
+        <argsstring></argsstring>
+        <name>item</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::item</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="38" column="15" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="friend">
+      <memberdef kind="friend" id="structghostl_1_1detail_1_1lfllist__node__type_1a6904b51bdf308bd137e9b2ee4b5192d6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename</type>
+          </param>
+          <param>
+            <type>class</type>
+          </param>
+          <param>
+            <type>typename</type>
+          </param>
+        </templateparamlist>
+        <type>struct</type>
+        <definition>friend struct ghostl::lfllist</definition>
+        <argsstring></argsstring>
+        <name>ghostl::lfllist</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::lfllist</qualifiedname>
+        <param>
+          <type>ghostl::lfllist</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="43" column="39" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1detail_1_1lfllist__node__type_1a1e8af8d900a54bb4ec27d438b85f6505" prot="private" static="no" mutable="no">
+        <type>std::atomic&lt; node_type * &gt;</type>
+        <definition>std::atomic&lt;node_type*&gt; ghostl::detail::lfllist_node_type&lt; T &gt;::pred</definition>
+        <argsstring></argsstring>
+        <name>pred</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::pred</qualifiedname>
+        <initializer>{ nullptr }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="44" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="44" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1detail_1_1lfllist__node__type_1af670ae0476f33c85b318c992cd35b011" prot="private" static="no" mutable="no">
+        <type>std::atomic&lt; node_type * &gt;</type>
+        <definition>std::atomic&lt;node_type*&gt; ghostl::detail::lfllist_node_type&lt; T &gt;::next</definition>
+        <argsstring></argsstring>
+        <name>next</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::next</qualifiedname>
+        <initializer>{ nullptr }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="45" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="45" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1detail_1_1lfllist__node__type_1a7fc02d602a12adbd3a28b52066b15fe8" prot="private" static="no" mutable="no">
+        <type>std::atomic&lt; bool &gt;</type>
+        <definition>std::atomic&lt;bool&gt; ghostl::detail::lfllist_node_type&lt; T &gt;::remove_lock</definition>
+        <argsstring></argsstring>
+        <name>remove_lock</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::remove_lock</qualifiedname>
+        <initializer>{ false }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="46" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="46" bodyend="46"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1detail_1_1lfllist__node__type_1abd595e2c94e65a4b9e9e8ec67855f148" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::detail::lfllist_node_type&lt; T &gt;::lfllist_node_type</definition>
+        <argsstring>()=default</argsstring>
+        <name>lfllist_node_type</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::lfllist_node_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="40" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1detail_1_1lfllist__node__type_1a9c90475affc6f09fdc16a7f00a5f2058" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::detail::lfllist_node_type&lt; T &gt;::lfllist_node_type</definition>
+        <argsstring>(T &amp;&amp;_item)</argsstring>
+        <name>lfllist_node_type</name>
+        <qualifiedname>ghostl::detail::lfllist_node_type::lfllist_node_type</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>_item</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="41" column="22" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="41" bodyend="41"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="36" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist.h" bodystart="37" bodyend="47"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1a6904b51bdf308bd137e9b2ee4b5192d6" prot="public" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>ghostl::lfllist</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1a530f11990be43cf7f071cda8aa85f3ea" prot="public" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>item</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1abd595e2c94e65a4b9e9e8ec67855f148" prot="public" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>lfllist_node_type</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1a9c90475affc6f09fdc16a7f00a5f2058" prot="public" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>lfllist_node_type</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1af670ae0476f33c85b318c992cd35b011" prot="private" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>next</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1acb796611ce15c84ded8c8cab130fb982" prot="public" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>node_type</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1a1e8af8d900a54bb4ec27d438b85f6505" prot="private" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>pred</name></member>
+      <member refid="structghostl_1_1detail_1_1lfllist__node__type_1a7fc02d602a12adbd3a28b52066b15fe8" prot="private" virt="non-virtual"><scope>ghostl::detail::lfllist_node_type</scope><name>remove_lock</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

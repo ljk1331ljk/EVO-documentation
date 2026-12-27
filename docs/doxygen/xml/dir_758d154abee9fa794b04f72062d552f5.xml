@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_758d154abee9fa794b04f72062d552f5" kind="dir">
+    <compoundname>examples/EvoX1EV2</compoundname>
+    <innerdir refid="dir_defeb371b667cd5e22097d149990b3dd">examples/EvoX1EV2/EmbeddedSpiFirmwareUpdate</innerdir>
+    <innerdir refid="dir_aff03071e864516f42ccd0be8eb800fb">examples/EvoX1EV2/SpiFirmwareUpdate</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="examples/EvoX1EV2/"/>
+  </compounddef>
+</doxygen>

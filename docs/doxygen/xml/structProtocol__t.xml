@@ -1,0 +1,445 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structProtocol__t" kind="struct" language="C++" prot="public">
+    <compoundname>Protocol_t</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structProtocol__t_1a6d0634cc03ad2b1d7a778b33ce996bcc" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Protocol_t::command</definition>
+        <argsstring></argsstring>
+        <name>command</name>
+        <qualifiedname>Protocol_t::command</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="96" column="13" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1aef0e8ccba90ca3411df687ed1b2adf91" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::first</definition>
+        <argsstring></argsstring>
+        <name>first</name>
+        <qualifiedname>Protocol_t::first</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="99" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a741a51776bf33614f9a2b98bdc04ea26" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::xCenter</definition>
+        <argsstring></argsstring>
+        <name>xCenter</name>
+        <qualifiedname>Protocol_t::xCenter</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="100" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a3dd19ca600cb1e194d338621226c8e06" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::xOrigin</definition>
+        <argsstring></argsstring>
+        <name>xOrigin</name>
+        <qualifiedname>Protocol_t::xOrigin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="101" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1aec2bdca987339581270f6aeee291d781" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::protocolSize</definition>
+        <argsstring></argsstring>
+        <name>protocolSize</name>
+        <qualifiedname>Protocol_t::protocolSize</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="102" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a6492f93f398cef3bacf857a85c32e60f" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::algorithmType</definition>
+        <argsstring></argsstring>
+        <name>algorithmType</name>
+        <qualifiedname>Protocol_t::algorithmType</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="103" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1af3bf6dc7d5202e005a817c6c71970fea" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::requestID</definition>
+        <argsstring></argsstring>
+        <name>requestID</name>
+        <qualifiedname>Protocol_t::requestID</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="104" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1adcc11ad912e4289594a59bcaad037673" prot="public" static="no" mutable="no">
+        <type>union Protocol_t</type>
+        <definition>union Protocol_t Protocol_t</definition>
+        <argsstring></argsstring>
+        <name></name>
+        <qualifiedname>Protocol_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="105" column="5"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a0bbad13b684d45b057d8d93142cd05e7" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::second</definition>
+        <argsstring></argsstring>
+        <name>second</name>
+        <qualifiedname>Protocol_t::second</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="108" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1ae1bdeec6b8b5084376a8beff1cbd05ed" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::yCenter</definition>
+        <argsstring></argsstring>
+        <name>yCenter</name>
+        <qualifiedname>Protocol_t::yCenter</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="109" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a06d518465364cb411375a7e72ce1817e" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::yOrigin</definition>
+        <argsstring></argsstring>
+        <name>yOrigin</name>
+        <qualifiedname>Protocol_t::yOrigin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="110" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1aa077e6509bde91d395019ec3b38e6809" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::knowledgeSize</definition>
+        <argsstring></argsstring>
+        <name>knowledgeSize</name>
+        <qualifiedname>Protocol_t::knowledgeSize</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="111" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1ac59d6a3ffa317ce77097ad34187515bb" prot="public" static="no" mutable="no">
+        <type>union Protocol_t</type>
+        <definition>union Protocol_t Protocol_t</definition>
+        <argsstring></argsstring>
+        <name></name>
+        <qualifiedname>Protocol_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="112" column="5"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1ab9ed05fba0c8ad682c8ac0db5418c922" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::third</definition>
+        <argsstring></argsstring>
+        <name>third</name>
+        <qualifiedname>Protocol_t::third</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="115" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1ab73fdf50a88ca009fdf3ac9c9ce154cc" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::width</definition>
+        <argsstring></argsstring>
+        <name>width</name>
+        <qualifiedname>Protocol_t::width</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="116" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a861977b6b01f939d9d11c5fd3f70476d" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::xTarget</definition>
+        <argsstring></argsstring>
+        <name>xTarget</name>
+        <qualifiedname>Protocol_t::xTarget</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="117" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a193f13d607d73d2988792af04d11d793" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::frameNum</definition>
+        <argsstring></argsstring>
+        <name>frameNum</name>
+        <qualifiedname>Protocol_t::frameNum</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="118" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1ac0e80a1134d90689810d1e7d8535aefd" prot="public" static="no" mutable="no">
+        <type>union Protocol_t</type>
+        <definition>union Protocol_t Protocol_t</definition>
+        <argsstring></argsstring>
+        <name></name>
+        <qualifiedname>Protocol_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="119" column="5"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a812eb75d3f0ae1690d43ced1485ec902" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::fourth</definition>
+        <argsstring></argsstring>
+        <name>fourth</name>
+        <qualifiedname>Protocol_t::fourth</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="122" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a2375d07983071c0e5496335f64753d07" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::height</definition>
+        <argsstring></argsstring>
+        <name>height</name>
+        <qualifiedname>Protocol_t::height</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="123" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a21ae482fb1a48f4529b5aef311fd28bc" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::yTarget</definition>
+        <argsstring></argsstring>
+        <name>yTarget</name>
+        <qualifiedname>Protocol_t::yTarget</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="124" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1ad9963f502e8ffab1d9231c8621d6934c" prot="public" static="no" mutable="no">
+        <type>union Protocol_t</type>
+        <definition>union Protocol_t Protocol_t</definition>
+        <argsstring></argsstring>
+        <name></name>
+        <qualifiedname>Protocol_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="125" column="5"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a8763545cb6d3370ff249112ecf703fd0" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::fifth</definition>
+        <argsstring></argsstring>
+        <name>fifth</name>
+        <qualifiedname>Protocol_t::fifth</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="128" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="128" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a7da1de6521ffb583196644e9cf3935c4" prot="public" static="no" mutable="no">
+        <type>int16_t</type>
+        <definition>int16_t Protocol_t::ID</definition>
+        <argsstring></argsstring>
+        <name>ID</name>
+        <qualifiedname>Protocol_t::ID</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="129" column="17" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="129" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a90b95587377a7f7841426ce2343c77c1" prot="public" static="no" mutable="no">
+        <type>union Protocol_t</type>
+        <definition>union Protocol_t Protocol_t</definition>
+        <argsstring></argsstring>
+        <name></name>
+        <qualifiedname>Protocol_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="130" column="5"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a13c114cb31724ffad5e50d7ea62ff70d" prot="public" static="no" mutable="no">
+        <type>ProtocolCustomNameHeader_t</type>
+        <definition>ProtocolCustomNameHeader_t Protocol_t::customNameHeader</definition>
+        <argsstring></argsstring>
+        <name>customNameHeader</name>
+        <qualifiedname>Protocol_t::customNameHeader</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="132" column="32" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1aa3ba0cf554e48b5bad584e840e2d2970" prot="public" static="no" mutable="no">
+        <type>ProtocolReceivedKnowledges_t</type>
+        <definition>ProtocolReceivedKnowledges_t Protocol_t::receivedKnowledges</definition>
+        <argsstring></argsstring>
+        <name>receivedKnowledges</name>
+        <qualifiedname>Protocol_t::receivedKnowledges</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="133" column="34" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a5459913f1f3e5be54c9e4aeed272abd0" prot="public" static="no" mutable="no">
+        <type>ProtocolCustomText_t</type>
+        <definition>ProtocolCustomText_t Protocol_t::customText</definition>
+        <argsstring></argsstring>
+        <name>customText</name>
+        <qualifiedname>Protocol_t::customText</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="134" column="26" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structProtocol__t_1a60058a2afad78f8ec4aa05ba50b21f5a" prot="public" static="no" mutable="no">
+        <type>ProtocolFirmwareVersion_t</type>
+        <definition>ProtocolFirmwareVersion_t Protocol_t::firmwareVersion</definition>
+        <argsstring></argsstring>
+        <name>firmwareVersion</name>
+        <qualifiedname>Protocol_t::firmwareVersion</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="135" column="31" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/HuskyLens/HUSKYLENS.h" line="94" column="1" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="95" bodyend="136"/>
+    <listofallmembers>
+      <member refid="structProtocol__t_1a6492f93f398cef3bacf857a85c32e60f" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>algorithmType</name></member>
+      <member refid="structProtocol__t_1a6d0634cc03ad2b1d7a778b33ce996bcc" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>command</name></member>
+      <member refid="structProtocol__t_1a13c114cb31724ffad5e50d7ea62ff70d" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>customNameHeader</name></member>
+      <member refid="structProtocol__t_1a5459913f1f3e5be54c9e4aeed272abd0" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>customText</name></member>
+      <member refid="structProtocol__t_1a8763545cb6d3370ff249112ecf703fd0" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>fifth</name></member>
+      <member refid="structProtocol__t_1a60058a2afad78f8ec4aa05ba50b21f5a" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>firmwareVersion</name></member>
+      <member refid="structProtocol__t_1aef0e8ccba90ca3411df687ed1b2adf91" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>first</name></member>
+      <member refid="structProtocol__t_1a812eb75d3f0ae1690d43ced1485ec902" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>fourth</name></member>
+      <member refid="structProtocol__t_1a193f13d607d73d2988792af04d11d793" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>frameNum</name></member>
+      <member refid="structProtocol__t_1a2375d07983071c0e5496335f64753d07" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>height</name></member>
+      <member refid="structProtocol__t_1a7da1de6521ffb583196644e9cf3935c4" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>ID</name></member>
+      <member refid="structProtocol__t_1aa077e6509bde91d395019ec3b38e6809" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>knowledgeSize</name></member>
+      <member refid="structProtocol__t_1aec2bdca987339581270f6aeee291d781" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>protocolSize</name></member>
+      <member refid="structProtocol__t_1aa3ba0cf554e48b5bad584e840e2d2970" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>receivedKnowledges</name></member>
+      <member refid="structProtocol__t_1af3bf6dc7d5202e005a817c6c71970fea" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>requestID</name></member>
+      <member refid="structProtocol__t_1a0bbad13b684d45b057d8d93142cd05e7" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>second</name></member>
+      <member refid="structProtocol__t_1ab9ed05fba0c8ad682c8ac0db5418c922" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>third</name></member>
+      <member refid="structProtocol__t_1ab73fdf50a88ca009fdf3ac9c9ce154cc" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>width</name></member>
+      <member refid="structProtocol__t_1a741a51776bf33614f9a2b98bdc04ea26" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>xCenter</name></member>
+      <member refid="structProtocol__t_1a3dd19ca600cb1e194d338621226c8e06" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>xOrigin</name></member>
+      <member refid="structProtocol__t_1a861977b6b01f939d9d11c5fd3f70476d" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>xTarget</name></member>
+      <member refid="structProtocol__t_1ae1bdeec6b8b5084376a8beff1cbd05ed" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>yCenter</name></member>
+      <member refid="structProtocol__t_1a06d518465364cb411375a7e72ce1817e" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>yOrigin</name></member>
+      <member refid="structProtocol__t_1a21ae482fb1a48f4529b5aef311fd28bc" prot="public" virt="non-virtual"><scope>Protocol_t</scope><name>yTarget</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

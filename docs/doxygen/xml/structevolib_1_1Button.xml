@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structevolib_1_1Button" kind="struct" language="C++" prot="public">
+    <compoundname>evolib::Button</compoundname>
+    <includes refid="ControllerDefinition_8h" local="no">ControllerDefinition.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="enum" id="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5" prot="public" static="no" strong="no">
+        <type>uint8_t</type>
+        <name>Name</name>
+        <qualifiedname>evolib::Button::Name</qualifiedname>
+        <enumvalue id="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5acdffd77fe79a178860075d6374e5eda0" prot="public">
+          <name>LEFT</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5a5ccaff81bffd2b9d57d24edcd8b78d0e" prot="public">
+          <name>CENTER</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5a253a6a6293e47a98275b871b77c93b71" prot="public">
+          <name>RIGHT</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/ControllerDefinition.h" line="17" column="9" bodyfile="src/controllers/ControllerDefinition.h" bodystart="18" bodyend="22"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The buttons on the board, from left to right. The one button of the X1E is CENTER. </para>
+    </detaileddescription>
+    <location file="src/controllers/ControllerDefinition.h" line="15" column="5" bodyfile="src/controllers/ControllerDefinition.h" bodystart="16" bodyend="23"/>
+    <listofallmembers>
+      <member refid="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5a5ccaff81bffd2b9d57d24edcd8b78d0e" prot="public" virt="non-virtual"><scope>evolib::Button</scope><name>CENTER</name></member>
+      <member refid="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5acdffd77fe79a178860075d6374e5eda0" prot="public" virt="non-virtual"><scope>evolib::Button</scope><name>LEFT</name></member>
+      <member refid="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5" prot="public" virt="non-virtual"><scope>evolib::Button</scope><name>Name</name></member>
+      <member refid="structevolib_1_1Button_1a8216c9a48205039c7bd481df39701ea5a253a6a6293e47a98275b871b77c93b71" prot="public" virt="non-virtual"><scope>evolib::Button</scope><name>RIGHT</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

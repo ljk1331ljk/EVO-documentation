@@ -1,0 +1,834 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoBoardDisplay" kind="class" language="C++" prot="public">
+    <compoundname>EvoBoardDisplay</compoundname>
+    <derivedcompoundref refid="classEvoController" prot="public" virt="non-virtual">EvoController</derivedcompoundref>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classEvoBoardDisplay_1a4968eeb104e61b32dfbacf61b6e009eb" prot="public" static="no" mutable="no">
+        <type>U8G2_SSD1306_128X64_NONAME_F_HW_I2C</type>
+        <definition>U8G2_SSD1306_128X64_NONAME_F_HW_I2C EvoBoardDisplay::display</definition>
+        <argsstring></argsstring>
+        <name>display</name>
+        <qualifiedname>EvoBoardDisplay::display</qualifiedname>
+        <initializer>{U8G2_R0, U8X8_PIN_NONE}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="7" column="41" bodyfile="src/helper/EvoBoardDisplay.h" bodystart="7" bodyend="7"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEvoBoardDisplay_1ad9f71897321bbc47d66ae3b9461bf82d" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoBoardDisplay::_fontSize</definition>
+        <argsstring></argsstring>
+        <name>_fontSize</name>
+        <qualifiedname>EvoBoardDisplay::_fontSize</qualifiedname>
+        <initializer>= 8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="96" column="13" bodyfile="src/helper/EvoBoardDisplay.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoBoardDisplay_1a2f90d95c32ef83fd96515b91fc845a71" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoBoardDisplay::selectI2CChannel</definition>
+        <argsstring>(I2CChannel channel)</argsstring>
+        <name>selectI2CChannel</name>
+        <qualifiedname>EvoBoardDisplay::selectI2CChannel</qualifiedname>
+        <param>
+          <type>I2CChannel</type>
+          <declname>channel</declname>
+        </param>
+        <briefdescription>
+<para>Selects an I2C channel on the multiplexer. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The I2C channel to select. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>false if the multiplexer does not answer. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="13" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a1e059c61da23ea0f9ddebb5b6bfd3dde" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EvoBoardDisplay::scanI2CChannel</definition>
+        <argsstring>(I2CChannel channel, uint8_t *addresses, int maxAddresses=5)</argsstring>
+        <name>scanI2CChannel</name>
+        <qualifiedname>EvoBoardDisplay::scanI2CChannel</qualifiedname>
+        <param>
+          <type>I2CChannel</type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>addresses</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>maxAddresses</declname>
+          <defval>5</defval>
+        </param>
+        <briefdescription>
+<para>Scans for I2C devices on a specific channel. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The I2C channel to scan. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>addresses</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to store detected device addresses. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>maxAddresses</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Maximum number of addresses that can be stored. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The number of devices found. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="22" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a25afa7ca90c1fbf06e2837992a44b23a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::flipDisplayOrientation</definition>
+        <argsstring>(bool flip=true)</argsstring>
+        <name>flipDisplayOrientation</name>
+        <qualifiedname>EvoBoardDisplay::flipDisplayOrientation</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>flip</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+<para>Flips the orientation of the display. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>flip</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>true to flip, false to not flip. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="30" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a65dc1e029a7c11d48fc395226c03718d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::clearDisplay</definition>
+        <argsstring>()</argsstring>
+        <name>clearDisplay</name>
+        <qualifiedname>EvoBoardDisplay::clearDisplay</qualifiedname>
+        <briefdescription>
+<para>Clears the OLED display. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="35" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1aa514e77f7091d64fcba9121877f454d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::writeToDisplay</definition>
+        <argsstring>(int value, int x, int y, bool clear=false, bool draw=false)</argsstring>
+        <name>writeToDisplay</name>
+        <qualifiedname>EvoBoardDisplay::writeToDisplay</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Writes an integer to the display at a specific position. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The integer value to display. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>X-coordinate position (0-128). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>y</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Y-coordinate position (0-64). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>clear</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether to clear the screen before drawing. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>draw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether to immediately draw the screen. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="45" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1ac96391ca2cf13bbfde7f6313ace4b730" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::writeToDisplay</definition>
+        <argsstring>(double f, int x, int y, bool clear=false, bool draw=false)</argsstring>
+        <name>writeToDisplay</name>
+        <qualifiedname>EvoBoardDisplay::writeToDisplay</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Writes a floating-point number to the display at a specific position. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>f</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The floating-point number to display. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>X-coordinate position (0-128). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>y</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Y-coordinate position (0-64). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>clear</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether to clear the screen before drawing. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>draw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether to immediately draw the screen. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="55" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a68383ca3debbfe99ec0b0e69a1aac8cb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::writeToDisplay</definition>
+        <argsstring>(const char *c, int x, int y, bool clear=false, bool draw=false)</argsstring>
+        <name>writeToDisplay</name>
+        <qualifiedname>EvoBoardDisplay::writeToDisplay</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Writes a string to the display at a specific position. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The string to display. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>x</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>X-coordinate position (0-128). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>y</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Y-coordinate position (0-64). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>clear</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether to clear the screen before drawing. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>draw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Whether to immediately draw the screen. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="65" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a51fa8e690074b9de07da341254c2f444" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::writeLineToDisplay</definition>
+        <argsstring>(int value, int line, bool clear=false, bool draw=false)</argsstring>
+        <name>writeLineToDisplay</name>
+        <qualifiedname>EvoBoardDisplay::writeLineToDisplay</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>line</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="67" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a49caf7c060bd2cf388eb9bc32cc06e03" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::writeLineToDisplay</definition>
+        <argsstring>(double f, int line, bool clear=false, bool draw=false)</argsstring>
+        <name>writeLineToDisplay</name>
+        <qualifiedname>EvoBoardDisplay::writeLineToDisplay</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>line</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="69" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a8055b5996c45f822d3995b9553c0e9b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::writeLineToDisplay</definition>
+        <argsstring>(const char *c, int line, bool clear=false, bool draw=false)</argsstring>
+        <name>writeLineToDisplay</name>
+        <qualifiedname>EvoBoardDisplay::writeLineToDisplay</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>line</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="71" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a83fcd34d56ed3e8d7511e8860fa3e31d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::drawDisplay</definition>
+        <argsstring>()</argsstring>
+        <name>drawDisplay</name>
+        <qualifiedname>EvoBoardDisplay::drawDisplay</qualifiedname>
+        <briefdescription>
+<para>Refreshes the display by rendering the current buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="76" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a362c298b9ed331cca5797e84ad3bb8e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::setFontSize</definition>
+        <argsstring>(uint8_t size)</argsstring>
+        <name>setFontSize</name>
+        <qualifiedname>EvoBoardDisplay::setFontSize</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>Sets the font size for the display. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The font size. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="82" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1aba98b1abbb617fd221d28b0f8da605b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::drawPixel</definition>
+        <argsstring>(int x, int y, bool clear=false, bool draw=false)</argsstring>
+        <name>drawPixel</name>
+        <qualifiedname>EvoBoardDisplay::drawPixel</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="84" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a6b17667579a6c4fc4494878b5cef9c9e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::drawLine</definition>
+        <argsstring>(int x0, int y0, int x1, int y1, bool clear=false, bool draw=false)</argsstring>
+        <name>drawLine</name>
+        <qualifiedname>EvoBoardDisplay::drawLine</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x0</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y0</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y1</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="85" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a64433509170990ab9660e4c6f23fc3b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::drawRect</definition>
+        <argsstring>(int x, int y, int width, int height, bool fill=false, bool clear=false, bool draw=false)</argsstring>
+        <name>drawRect</name>
+        <qualifiedname>EvoBoardDisplay::drawRect</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>width</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>height</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>fill</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="86" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a64e7c33c7ee676c05ca4cc135e534aa5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::drawCircle</definition>
+        <argsstring>(int x, int y, int radius, bool fill=false, bool clear=false, bool draw=false)</argsstring>
+        <name>drawCircle</name>
+        <qualifiedname>EvoBoardDisplay::drawCircle</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>radius</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>fill</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="87" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1ab07cd85a33759f9bc64aa4691a5a9b75" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::drawTriangle</definition>
+        <argsstring>(int x0, int y0, int x1, int y1, int x2, int y2, bool clear=false, bool draw=false)</argsstring>
+        <name>drawTriangle</name>
+        <qualifiedname>EvoBoardDisplay::drawTriangle</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x0</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y0</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y1</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>x2</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y2</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>clear</declname>
+          <defval>false</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>draw</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="88" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoBoardDisplay_1a2fa6c6cbe032d1d60a64fa5773252468" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoBoardDisplay::selectDisplay</definition>
+        <argsstring>()</argsstring>
+        <name>selectDisplay</name>
+        <qualifiedname>EvoBoardDisplay::selectDisplay</qualifiedname>
+        <briefdescription>
+<para>Selects the I2C channel of the display. Call it before using display directly. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="91" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="classEvoBoardDisplay_1a293220040d3c14d9ba01a33d9ae6eb03" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoBoardDisplay::beginDisplay</definition>
+        <argsstring>()</argsstring>
+        <name>beginDisplay</name>
+        <qualifiedname>EvoBoardDisplay::beginDisplay</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoBoardDisplay.h" line="94" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>EvoBoardDisplay</label>
+      </node>
+      <node id="2">
+        <label>EvoController</label>
+        <link refid="classEvoController"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>EvoX1EV2</label>
+        <link refid="classEvoX1EV2"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="src/helper/EvoBoardDisplay.h" line="5" column="1" bodyfile="src/helper/EvoBoardDisplay.h" bodystart="5" bodyend="97"/>
+    <listofallmembers>
+      <member refid="classEvoBoardDisplay_1ad9f71897321bbc47d66ae3b9461bf82d" prot="private" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>_fontSize</name></member>
+      <member refid="classEvoBoardDisplay_1a293220040d3c14d9ba01a33d9ae6eb03" prot="protected" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>beginDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a65dc1e029a7c11d48fc395226c03718d" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>clearDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a4968eeb104e61b32dfbacf61b6e009eb" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>display</name></member>
+      <member refid="classEvoBoardDisplay_1a64e7c33c7ee676c05ca4cc135e534aa5" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>drawCircle</name></member>
+      <member refid="classEvoBoardDisplay_1a83fcd34d56ed3e8d7511e8860fa3e31d" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>drawDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a6b17667579a6c4fc4494878b5cef9c9e" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>drawLine</name></member>
+      <member refid="classEvoBoardDisplay_1aba98b1abbb617fd221d28b0f8da605b4" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>drawPixel</name></member>
+      <member refid="classEvoBoardDisplay_1a64433509170990ab9660e4c6f23fc3b6" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>drawRect</name></member>
+      <member refid="classEvoBoardDisplay_1ab07cd85a33759f9bc64aa4691a5a9b75" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>drawTriangle</name></member>
+      <member refid="classEvoBoardDisplay_1a25afa7ca90c1fbf06e2837992a44b23a" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>flipDisplayOrientation</name></member>
+      <member refid="classEvoBoardDisplay_1a1e059c61da23ea0f9ddebb5b6bfd3dde" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>scanI2CChannel</name></member>
+      <member refid="classEvoBoardDisplay_1a2fa6c6cbe032d1d60a64fa5773252468" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>selectDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a2f90d95c32ef83fd96515b91fc845a71" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>selectI2CChannel</name></member>
+      <member refid="classEvoBoardDisplay_1a362c298b9ed331cca5797e84ad3bb8e5" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>setFontSize</name></member>
+      <member refid="classEvoBoardDisplay_1a51fa8e690074b9de07da341254c2f444" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a49caf7c060bd2cf388eb9bc32cc06e03" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a8055b5996c45f822d3995b9553c0e9b3" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1aa514e77f7091d64fcba9121877f454d3" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1ac96391ca2cf13bbfde7f6313ace4b730" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a68383ca3debbfe99ec0b0e69a1aac8cb" prot="public" virt="non-virtual"><scope>EvoBoardDisplay</scope><name>writeToDisplay</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

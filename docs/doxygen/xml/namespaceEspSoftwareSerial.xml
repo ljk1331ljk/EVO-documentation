@@ -1,0 +1,387 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespaceEspSoftwareSerial" kind="namespace" language="C++">
+    <compoundname>EspSoftwareSerial</compoundname>
+    <innerclass refid="classEspSoftwareSerial_1_1BasicUART" prot="public">EspSoftwareSerial::BasicUART</innerclass>
+    <innerclass refid="classEspSoftwareSerial_1_1GpioCapabilities" prot="public">EspSoftwareSerial::GpioCapabilities</innerclass>
+    <innerclass refid="classEspSoftwareSerial_1_1IGpioCapabilities" prot="public">EspSoftwareSerial::IGpioCapabilities</innerclass>
+    <innerclass refid="classEspSoftwareSerial_1_1UARTBase" prot="public">EspSoftwareSerial::UARTBase</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="SoftwareSerial_8h_1a248593674e55a83d2397c182f42a2b95" prot="public" static="no" strong="no">
+        <type>uint8_t</type>
+        <name>Parity</name>
+        <qualifiedname>EspSoftwareSerial::Parity</qualifiedname>
+        <enumvalue id="SoftwareSerial_8h_1a248593674e55a83d2397c182f42a2b95a9411fe6080b17e87d0c286806a1fafca" prot="public">
+          <name>PARITY_NONE</name>
+          <initializer>= 000</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a248593674e55a83d2397c182f42a2b95a21eba73fb4891b7b22ad1218779e080a" prot="public">
+          <name>PARITY_EVEN</name>
+          <initializer>= 020</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a248593674e55a83d2397c182f42a2b95a6a8806e9e33da099aa54d4603488ba8d" prot="public">
+          <name>PARITY_ODD</name>
+          <initializer>= 030</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a248593674e55a83d2397c182f42a2b95aea8c3a82b5f1640954bb58ff1760d399" prot="public">
+          <name>PARITY_MARK</name>
+          <initializer>= 040</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a248593674e55a83d2397c182f42a2b95a2ae413236d115609aa54ecf3c8f2bdff" prot="public">
+          <name>PARITY_SPACE</name>
+          <initializer>= 070</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="119" column="5" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="120" bodyend="126"/>
+      </memberdef>
+      <memberdef kind="enum" id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Config</name>
+        <qualifiedname>EspSoftwareSerial::Config</qualifiedname>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fad218e43d48ef501b9423a36618718402" prot="public">
+          <name>SWSERIAL_5N1</name>
+          <initializer>= PARITY_NONE</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa2d504ede674b430bbb06375bca91c8e5" prot="public">
+          <name>SWSERIAL_6N1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4faf03d21875e36ef41348548b2b6cd2647" prot="public">
+          <name>SWSERIAL_7N1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa31aefc467b86d892d527b34c7914162a" prot="public">
+          <name>SWSERIAL_8N1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fafb84a69db1538996f457e1c4da82df50" prot="public">
+          <name>SWSERIAL_5E1</name>
+          <initializer>= PARITY_EVEN</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa34910cfcc6e15950c8fbdd5b783fe788" prot="public">
+          <name>SWSERIAL_6E1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa3479fa179e02e2a62441df34ec167790" prot="public">
+          <name>SWSERIAL_7E1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fac52ab7fc4f65de5afce9f7592b758bed" prot="public">
+          <name>SWSERIAL_8E1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa5352967e6924fc6874af6f2d892ee849" prot="public">
+          <name>SWSERIAL_5O1</name>
+          <initializer>= PARITY_ODD</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa5a6d2dd303c59e6f7079bad6e35398fc" prot="public">
+          <name>SWSERIAL_6O1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa2b1c601042bf3cf4b3f4680eb1557a81" prot="public">
+          <name>SWSERIAL_7O1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa6b522e79e07921274305506452a9cfc2" prot="public">
+          <name>SWSERIAL_8O1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa2f2b6cd62f608d36ef85e62bedc3a757" prot="public">
+          <name>SWSERIAL_5M1</name>
+          <initializer>= PARITY_MARK</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4facf1728bc3ea0545dca545aa4f08ba6a5" prot="public">
+          <name>SWSERIAL_6M1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fabaded1fcb84f48e94cfd90f7a7f8393f" prot="public">
+          <name>SWSERIAL_7M1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fab432782bf2c392e31c569de81cce3095" prot="public">
+          <name>SWSERIAL_8M1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4faa6ea32cb915cef969ad3cf603de4a3a7" prot="public">
+          <name>SWSERIAL_5S1</name>
+          <initializer>= PARITY_SPACE</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fae250722d349476c2c3746ccd2d89fa72" prot="public">
+          <name>SWSERIAL_6S1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa41d544721f12b0196c3a9c85bfd46554" prot="public">
+          <name>SWSERIAL_7S1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa640d6c7d2a1582088dc08a3d26ae6515" prot="public">
+          <name>SWSERIAL_8S1</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fac66a658c499d6abd5b93b1f0f3e4751f" prot="public">
+          <name>SWSERIAL_5N2</name>
+          <initializer>= 0200 | PARITY_NONE</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fac2a8bf4d01b285a0fa16025270d79144" prot="public">
+          <name>SWSERIAL_6N2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa626b50ff87db104c08097faaa44fd82a" prot="public">
+          <name>SWSERIAL_7N2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fac17f7e25fbf71aa5a6a36766883bb561" prot="public">
+          <name>SWSERIAL_8N2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa73e5073abc74448311e7e7815e517585" prot="public">
+          <name>SWSERIAL_5E2</name>
+          <initializer>= 0200 | PARITY_EVEN</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa196f8840c638c4e8f3175da147e76dcd" prot="public">
+          <name>SWSERIAL_6E2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa8b532d6aeefd35cbea51b66569d62f3a" prot="public">
+          <name>SWSERIAL_7E2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fae90ce3db255e61c9388c6c8ebcb26acd" prot="public">
+          <name>SWSERIAL_8E2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa562539be0b3a4fdf2460cc9765cf2da8" prot="public">
+          <name>SWSERIAL_5O2</name>
+          <initializer>= 0200 | PARITY_ODD</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4faa3ab2a6c0eec6e798075c6ccabd48e29" prot="public">
+          <name>SWSERIAL_6O2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa71c7baa16bb7dd8e18dc877f0873e5fa" prot="public">
+          <name>SWSERIAL_7O2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fab5ceaffe1fb76d5cafdf53f42b558ba8" prot="public">
+          <name>SWSERIAL_8O2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fad49539fd21bd003a38661e15db7030ff" prot="public">
+          <name>SWSERIAL_5M2</name>
+          <initializer>= 0200 | PARITY_MARK</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fad0b0f4afaff025c31a7efcb489b4f288" prot="public">
+          <name>SWSERIAL_6M2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fadbf6238eee5424ce66aa78113e212a7c" prot="public">
+          <name>SWSERIAL_7M2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fae38fdaf158eb8af2650dccff78775b67" prot="public">
+          <name>SWSERIAL_8M2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fae6b38a0a5d0064c82fb874e91427ad4a" prot="public">
+          <name>SWSERIAL_5S2</name>
+          <initializer>= 0200 | PARITY_SPACE</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa1c6af439eb3df73b1d4e6a571419d9ba" prot="public">
+          <name>SWSERIAL_6S2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa84a73d4ce31e129badf4eb68bc49388d" prot="public">
+          <name>SWSERIAL_7S2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="SoftwareSerial_8h_1a10fe1c25e47c06f33336735ba94a2d4fa9a7009fb7a99f7c536a99c6d100ede97" prot="public">
+          <name>SWSERIAL_8S2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="128" column="5" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="129" bodyend="170"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="SoftwareSerial_8h_1ad112f68bb6f4be9a23f71b18b52912b3" prot="public" static="no">
+        <type>BasicUART&lt; GpioCapabilities &gt;</type>
+        <definition>using EspSoftwareSerial::UART = typedef BasicUART&lt;GpioCapabilities&gt;</definition>
+        <argsstring></argsstring>
+        <name>UART</name>
+        <qualifiedname>EspSoftwareSerial::UART</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="493" column="5" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="493" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="35" column="1"/>
+  </compounddef>
+</doxygen>

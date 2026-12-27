@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1lfllist__allocator" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::lfllist_allocator</compoundname>
+    <basecompoundref prot="private" virt="non-virtual">ghostl::lfllist&lt; T &gt;</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+      <param>
+        <type>std::size_t</type>
+        <declname>CAPACITY</declname>
+        <defname>CAPACITY</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a141475956afcb61438fdfc10337f3798" prot="public" static="no">
+        <type>lfllist&lt; T &gt;</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::lfllist =  lfllist&lt;T&gt;</definition>
+        <argsstring></argsstring>
+        <name>lfllist</name>
+        <qualifiedname>ghostl::lfllist_allocator::lfllist</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="32" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a332dfed92c21fd444dccdbe5a9c6030b" prot="public" static="no">
+        <type>lfllist::node_type</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::node_type =  lfllist::node_type</definition>
+        <argsstring></argsstring>
+        <name>node_type</name>
+        <qualifiedname>ghostl::lfllist_allocator::node_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="33" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a646c15046c721cb2a9109283edb0fb2c" prot="public" static="no">
+        <type>T</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::value_type =  T</definition>
+        <argsstring></argsstring>
+        <name>value_type</name>
+        <qualifiedname>ghostl::lfllist_allocator::value_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="34" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a742ff9d611127e254556f7f4bc3b58c2" prot="public" static="no">
+        <type>T *</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::pointer =  T*</definition>
+        <argsstring></argsstring>
+        <name>pointer</name>
+        <qualifiedname>ghostl::lfllist_allocator::pointer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="35" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1af286e8e1fc0991c5532faf806878ad69" prot="public" static="no">
+        <type>const T *</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::const_pointer =  const T*</definition>
+        <argsstring></argsstring>
+        <name>const_pointer</name>
+        <qualifiedname>ghostl::lfllist_allocator::const_pointer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="36" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a9c49cc61bacd94696e596a18c0ce8186" prot="public" static="no">
+        <type>T &amp;</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::reference =  T&amp;</definition>
+        <argsstring></argsstring>
+        <name>reference</name>
+        <qualifiedname>ghostl::lfllist_allocator::reference</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="37" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1ae5a62414823811e836686cd4efd42de3" prot="public" static="no">
+        <type>const T &amp;</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::const_reference =  const T&amp;</definition>
+        <argsstring></argsstring>
+        <name>const_reference</name>
+        <qualifiedname>ghostl::lfllist_allocator::const_reference</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="38" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a6d22dca19c9612e9762e5694a7362257" prot="public" static="no">
+        <type>std::size_t</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::size_type =  std::size_t</definition>
+        <argsstring></argsstring>
+        <name>size_type</name>
+        <qualifiedname>ghostl::lfllist_allocator::size_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="39" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="structghostl_1_1lfllist__allocator_1a0c36f532ec4fc7ed6a1191bdaf8b86d5" prot="public" static="no">
+        <type>std::ptrdiff_t</type>
+        <definition>using ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::difference_type =  std::ptrdiff_t</definition>
+        <argsstring></argsstring>
+        <name>difference_type</name>
+        <qualifiedname>ghostl::lfllist_allocator::difference_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="40" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1lfllist__allocator_1a9e857b08fea7e8ff99a40dd9fb8cc200" prot="private" static="no" mutable="no">
+        <type>char</type>
+        <definition>char ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::span[CAPACITY *sizeof(node_type)]</definition>
+        <argsstring>[CAPACITY *sizeof(node_type)]</argsstring>
+        <name>span</name>
+        <qualifiedname>ghostl::lfllist_allocator::span</qualifiedname>
+        <initializer>= { 0 }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="82" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="82" bodyend="82"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1a2c200eee2556c72fd82c9d37535fd35b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::lfllist_allocator</definition>
+        <argsstring>()</argsstring>
+        <name>lfllist_allocator</name>
+        <qualifiedname>ghostl::lfllist_allocator::lfllist_allocator</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="42" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="42" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1adf9cb310fdd5fb7889ff09496646c8a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::lfllist_allocator</definition>
+        <argsstring>(const lfllist_allocator &amp;)=delete</argsstring>
+        <name>lfllist_allocator</name>
+        <qualifiedname>ghostl::lfllist_allocator::lfllist_allocator</qualifiedname>
+        <param>
+          <type>const lfllist_allocator &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="51" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1ac3bbc4cf3fe8514cb58a9cc25ced9ba5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::lfllist_allocator</definition>
+        <argsstring>(lfllist_allocator &amp;&amp;)=delete</argsstring>
+        <name>lfllist_allocator</name>
+        <qualifiedname>ghostl::lfllist_allocator::lfllist_allocator</qualifiedname>
+        <param>
+          <type>lfllist_allocator &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="52" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1a39a06a067cc0575ce35e0d449ef4b850" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::~lfllist_allocator</definition>
+        <argsstring>()</argsstring>
+        <name>~lfllist_allocator</name>
+        <qualifiedname>ghostl::lfllist_allocator::~lfllist_allocator</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="53" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="53" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1a731fbd5953106705caf44fa1f51b8fac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::operator=</definition>
+        <argsstring>(const lfllist_allocator &amp;) -&gt; lfllist_allocator &amp;=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::lfllist_allocator::operator=</qualifiedname>
+        <param>
+          <type>const lfllist_allocator &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="61" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1a00bdcd8ef04ed68de816fc9f01edefd6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::operator=</definition>
+        <argsstring>(lfllist_allocator &amp;&amp;) -&gt; lfllist_allocator &amp;=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::lfllist_allocator::operator=</qualifiedname>
+        <param>
+          <type>lfllist_allocator &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="62" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1a9a50040c107e9aeccffea55df6d27b3b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>pointer</type>
+        <definition>pointer ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::allocate</definition>
+        <argsstring>(size_type n, const void *=nullptr)</argsstring>
+        <name>allocate</name>
+        <qualifiedname>ghostl::lfllist_allocator::allocate</qualifiedname>
+        <param>
+          <type>size_type</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <defval>nullptr</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="63" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="63" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1lfllist__allocator_1a810fcc106114f8a7e65c35d1f9a28480" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr void</type>
+        <definition>constexpr void ghostl::lfllist_allocator&lt; T, CAPACITY &gt;::deallocate</definition>
+        <argsstring>(pointer const p, size_t n)</argsstring>
+        <name>deallocate</name>
+        <qualifiedname>ghostl::lfllist_allocator::deallocate</qualifiedname>
+        <param>
+          <type>pointer const</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="76" column="24" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="76" bodyend="80"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" line="29" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/lfllist_allocator.h" bodystart="30" bodyend="83"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1lfllist__allocator_1a9a50040c107e9aeccffea55df6d27b3b" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>allocate</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1af286e8e1fc0991c5532faf806878ad69" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>const_pointer</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1ae5a62414823811e836686cd4efd42de3" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>const_reference</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a810fcc106114f8a7e65c35d1f9a28480" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>deallocate</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a0c36f532ec4fc7ed6a1191bdaf8b86d5" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>difference_type</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a141475956afcb61438fdfc10337f3798" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>lfllist</name></member>
+      <member refid="structghostl_1_1lfllist_1aaf17290701a5beedafaefa3890b424b8" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::lfllist_allocator</scope><name>lfllist</name></member>
+      <member refid="structghostl_1_1lfllist_1a3e7f2de42c5b187ab9b851ed5fcdbabf" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::lfllist_allocator</scope><name>lfllist</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a2c200eee2556c72fd82c9d37535fd35b" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>lfllist_allocator</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1adf9cb310fdd5fb7889ff09496646c8a2" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>lfllist_allocator</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1ac3bbc4cf3fe8514cb58a9cc25ced9ba5" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>lfllist_allocator</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a332dfed92c21fd444dccdbe5a9c6030b" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>node_type</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a731fbd5953106705caf44fa1f51b8fac" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a00bdcd8ef04ed68de816fc9f01edefd6" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1lfllist_1aacddcfcc32f6efcd77ad6f58e9a02da6" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::lfllist_allocator</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1lfllist_1a0ff11788708f262a7303e55cee504cee" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::lfllist_allocator</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a742ff9d611127e254556f7f4bc3b58c2" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>pointer</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a9c49cc61bacd94696e596a18c0ce8186" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>reference</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a6d22dca19c9612e9762e5694a7362257" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>size_type</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a9e857b08fea7e8ff99a40dd9fb8cc200" prot="private" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>span</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a646c15046c721cb2a9109283edb0fb2c" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>value_type</name></member>
+      <member refid="structghostl_1_1lfllist__allocator_1a39a06a067cc0575ce35e0d449ef4b850" prot="public" virt="non-virtual"><scope>ghostl::lfllist_allocator</scope><name>~lfllist_allocator</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1details_1_1final__task_1_1promise__type" kind="struct" language="C++" prot="public" final="yes">
+    <compoundname>ghostl::details::final_task::promise_type</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1_1promise__type_1a552db4829c12e9c817f434c8a5b7e07e" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>final_task</type>
+        <definition>final_task ghostl::details::final_task::promise_type::get_return_object</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>get_return_object</name>
+        <qualifiedname>ghostl::details::final_task::promise_type::get_return_object</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="34" column="28" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="34" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1_1promise__type_1a13e0eef82db721ef4a3818f24caaf309" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>constexpr std::suspend_never</type>
+        <definition>constexpr std::suspend_never ghostl::details::final_task::promise_type::initial_suspend</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>initial_suspend</name>
+        <qualifiedname>ghostl::details::final_task::promise_type::initial_suspend</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="38" column="46" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="38" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1_1promise__type_1aa8ae7742163d48516877106dc6ae68cb" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::details::final_task::promise_type::unhandled_exception</definition>
+        <argsstring>() const</argsstring>
+        <name>unhandled_exception</name>
+        <qualifiedname>ghostl::details::final_task::promise_type::unhandled_exception</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="39" column="22" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="39" bodyend="39"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1_1promise__type_1a6d8ea0a33472d2493c9a122e109bf85c" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>constexpr void</type>
+        <definition>constexpr void ghostl::details::final_task::promise_type::return_void</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>return_void</name>
+        <qualifiedname>ghostl::details::final_task::promise_type::return_void</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="40" column="32" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="40" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1_1promise__type_1a2f0bb27f528933a1f6e84f004e83c327" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>constexpr std::suspend_never</type>
+        <definition>constexpr std::suspend_never ghostl::details::final_task::promise_type::final_suspend</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>final_suspend</name>
+        <qualifiedname>ghostl::details::final_task::promise_type::final_suspend</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="41" column="46" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="41" bodyend="41"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="32" column="13" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="33" bodyend="42"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1details_1_1final__task_1_1promise__type_1a2f0bb27f528933a1f6e84f004e83c327" prot="public" virt="non-virtual"><scope>ghostl::details::final_task::promise_type</scope><name>final_suspend</name></member>
+      <member refid="structghostl_1_1details_1_1final__task_1_1promise__type_1a552db4829c12e9c817f434c8a5b7e07e" prot="public" virt="non-virtual"><scope>ghostl::details::final_task::promise_type</scope><name>get_return_object</name></member>
+      <member refid="structghostl_1_1details_1_1final__task_1_1promise__type_1a13e0eef82db721ef4a3818f24caaf309" prot="public" virt="non-virtual"><scope>ghostl::details::final_task::promise_type</scope><name>initial_suspend</name></member>
+      <member refid="structghostl_1_1details_1_1final__task_1_1promise__type_1a6d8ea0a33472d2493c9a122e109bf85c" prot="public" virt="non-virtual"><scope>ghostl::details::final_task::promise_type</scope><name>return_void</name></member>
+      <member refid="structghostl_1_1details_1_1final__task_1_1promise__type_1aa8ae7742163d48516877106dc6ae68cb" prot="public" virt="non-virtual"><scope>ghostl::details::final_task::promise_type</scope><name>unhandled_exception</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

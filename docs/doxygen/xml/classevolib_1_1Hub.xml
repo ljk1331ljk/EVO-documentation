@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1Hub" kind="class" language="C++" prot="public">
+    <compoundname>evolib::Hub</compoundname>
+    <includes refid="EvoHub_8h" local="no">EvoHub.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Hub_1ad638ecce240496e82d66d9086da9008b" prot="public" static="no" mutable="no">
+        <type>SelectedEvoController</type>
+        <definition>SelectedEvoController evolib::Hub::board</definition>
+        <argsstring></argsstring>
+        <name>board</name>
+        <qualifiedname>evolib::Hub::board</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Everything else the board can do </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="135" column="31" bodyfile="src/pybricks/EvoHub.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Hub_1a644bac172e0a8fecf2ad3a9c1ba5e2e4" prot="public" static="no" mutable="no">
+        <type>Light</type>
+        <definition>Light evolib::Hub::light</definition>
+        <argsstring></argsstring>
+        <name>light</name>
+        <qualifiedname>evolib::Hub::light</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="136" column="15" bodyfile="src/pybricks/EvoHub.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Hub_1af1a232d52af06d79d82dec9b90b1c1cf" prot="public" static="no" mutable="no">
+        <type>Speaker</type>
+        <definition>Speaker evolib::Hub::speaker</definition>
+        <argsstring></argsstring>
+        <name>speaker</name>
+        <qualifiedname>evolib::Hub::speaker</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="137" column="17" bodyfile="src/pybricks/EvoHub.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Hub_1a69a689ec59d9395c3f23d158d7481b3b" prot="public" static="no" mutable="no">
+        <type><ref refid="classevolib_1_1Screen" kindref="compound">Screen</ref></type>
+        <definition>Screen evolib::Hub::screen</definition>
+        <argsstring></argsstring>
+        <name>screen</name>
+        <qualifiedname>evolib::Hub::screen</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="138" column="16" bodyfile="src/pybricks/EvoHub.h" bodystart="138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Hub_1a4cf35e19893e15bacb7ee31e123fb413" prot="public" static="no" mutable="no">
+        <type>Battery</type>
+        <definition>Battery evolib::Hub::battery</definition>
+        <argsstring></argsstring>
+        <name>battery</name>
+        <qualifiedname>evolib::Hub::battery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="139" column="17" bodyfile="src/pybricks/EvoHub.h" bodystart="139" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Hub_1a3292a88d3f232c126094ef2b1ce5bd39" prot="public" static="no" mutable="no">
+        <type><ref refid="classevolib_1_1HubButtons" kindref="compound">HubButtons</ref></type>
+        <definition>HubButtons evolib::Hub::buttons</definition>
+        <argsstring></argsstring>
+        <name>buttons</name>
+        <qualifiedname>evolib::Hub::buttons</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="140" column="20" bodyfile="src/pybricks/EvoHub.h" bodystart="140" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1Hub_1a2417ed699d59c77fc61768c4084c6842" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::Hub::Hub</definition>
+        <argsstring>()</argsstring>
+        <name>Hub</name>
+        <qualifiedname>evolib::Hub::Hub</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="131" column="9" bodyfile="src/pybricks/EvoHub.h" bodystart="131" bodyend="131"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Hub_1a6a96d838f1ecf2c0b52cdab513cfa8ff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::Hub::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>evolib::Hub::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Starts the board. False if the motor controller of an <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> does not answer. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="133" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="133" bodyend="133"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classevolib_1_1Hub_1a243008f0252ddb5e4755c6dcc75ee307" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool evolib::Hub::started</definition>
+        <argsstring>(EvoX1EV2 &amp;b)</argsstring>
+        <name>started</name>
+        <qualifiedname>evolib::Hub::started</qualifiedname>
+        <param>
+          <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> &amp;</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="143" column="21" bodyfile="src/pybricks/EvoHub.h" bodystart="143" bodyend="143"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Hub_1a00d7bc2eea56672041950c8234375d32" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool evolib::Hub::started</definition>
+        <argsstring>(EvoController &amp;b)</argsstring>
+        <name>started</name>
+        <qualifiedname>evolib::Hub::started</qualifiedname>
+        <param>
+          <type><ref refid="classEvoController" kindref="compound">EvoController</ref> &amp;</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="144" column="21" bodyfile="src/pybricks/EvoHub.h" bodystart="144" bodyend="148"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The board that the program is built for. Call <ref refid="classevolib_1_1Hub_1a6a96d838f1ecf2c0b52cdab513cfa8ff" kindref="member">begin()</ref> first in setup(). </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>evolib::Hub</label>
+        <link refid="classevolib_1_1Hub"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>screen</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>buttons</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>evolib::HubButtons</label>
+        <link refid="classevolib_1_1HubButtons"/>
+      </node>
+      <node id="2">
+        <label>evolib::Screen</label>
+        <link refid="classevolib_1_1Screen"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/pybricks/EvoHub.h" line="128" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="129" bodyend="149"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1Hub_1a4cf35e19893e15bacb7ee31e123fb413" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>battery</name></member>
+      <member refid="classevolib_1_1Hub_1a6a96d838f1ecf2c0b52cdab513cfa8ff" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>begin</name></member>
+      <member refid="classevolib_1_1Hub_1ad638ecce240496e82d66d9086da9008b" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>board</name></member>
+      <member refid="classevolib_1_1Hub_1a3292a88d3f232c126094ef2b1ce5bd39" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>buttons</name></member>
+      <member refid="classevolib_1_1Hub_1a2417ed699d59c77fc61768c4084c6842" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>Hub</name></member>
+      <member refid="classevolib_1_1Hub_1a644bac172e0a8fecf2ad3a9c1ba5e2e4" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>light</name></member>
+      <member refid="classevolib_1_1Hub_1a69a689ec59d9395c3f23d158d7481b3b" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>screen</name></member>
+      <member refid="classevolib_1_1Hub_1af1a232d52af06d79d82dec9b90b1c1cf" prot="public" virt="non-virtual"><scope>evolib::Hub</scope><name>speaker</name></member>
+      <member refid="classevolib_1_1Hub_1a243008f0252ddb5e4755c6dcc75ee307" prot="private" virt="non-virtual"><scope>evolib::Hub</scope><name>started</name></member>
+      <member refid="classevolib_1_1Hub_1a00d7bc2eea56672041950c8234375d32" prot="private" virt="non-virtual"><scope>evolib::Hub</scope><name>started</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

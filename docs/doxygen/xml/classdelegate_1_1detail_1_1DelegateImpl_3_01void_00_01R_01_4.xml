@@ -1,0 +1,455 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4" kind="class" language="C++" prot="public">
+    <compoundname>delegate::detail::DelegateImpl&lt; void, R &gt;</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename R</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="protected-type">
+      <memberdef kind="enum" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a37e3fcc47264f065961d68ce0f0b6744" prot="protected" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;</qualifiedname>
+        <enumvalue id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a37e3fcc47264f065961d68ce0f0b6744a102ad73a6a008a2ad3b7668d466df97d" prot="protected">
+          <name>FUNC</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a37e3fcc47264f065961d68ce0f0b6744a3234a3dcbca6b8a14957e16f98199679" prot="protected">
+          <name>FP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1634" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1634" bodyend="1634"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ad58edba290c87219270d2dfd3cc3f8f9" prot="protected" static="no">
+        <type>target_type *</type>
+        <definition>using delegate::detail::DelegateImpl&lt; void, R &gt;::FunPtr =  target_type*</definition>
+        <argsstring></argsstring>
+        <name>FunPtr</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::FunPtr</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1429" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1429" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a9bae0ac53b3ac9716ebe3d531d6874ce" prot="protected" static="no">
+        <type>std::function&lt; target_type &gt;</type>
+        <definition>using delegate::detail::DelegateImpl&lt; void, R &gt;::FunctionType =  std::function&lt;target_type&gt;</definition>
+        <argsstring></argsstring>
+        <name>FunctionType</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::FunctionType</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1430" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1430" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a366afe4b745e6baae00ae25521a8d930" prot="protected" static="no">
+        <type>R(*)(void *)</type>
+        <definition>using delegate::detail::DelegateImpl&lt; void, R &gt;::FunVPPtr =  R(*)(void*)</definition>
+        <argsstring></argsstring>
+        <name>FunVPPtr</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::FunVPPtr</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1431" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1431" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a68da902e66952cfd8c7f32efb1f1566d" prot="public" static="no">
+        <type>R()</type>
+        <definition>using delegate::detail::DelegateImpl&lt; void, R &gt;::target_type =  R()</definition>
+        <argsstring></argsstring>
+        <name>target_type</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::target_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1427" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1427" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ad980a41e07b86dc6dd860aa2f91ad6f0" prot="public" static="no" mutable="no">
+        <type>FunctionType</type>
+        <definition>FunctionType delegate::detail::DelegateImpl&lt; void, R &gt;::functional</definition>
+        <argsstring></argsstring>
+        <name>functional</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::functional</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1631" column="30" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1631" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1af72cc43c8c0ad3d081cb24dbd37aee16" prot="public" static="no" mutable="no">
+        <type>FunPtr</type>
+        <definition>FunPtr delegate::detail::DelegateImpl&lt; void, R &gt;::fn</definition>
+        <argsstring></argsstring>
+        <name>fn</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::fn</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1632" column="24" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1632" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a12e9c8509ebc51a5ca3d4ff34118e2cb" prot="protected" static="no" mutable="no">
+        <type>union delegate::detail::DelegateImpl&lt; void, R &gt;</type>
+        <definition>union delegate::detail::DelegateImpl&lt; void, R &gt; delegate::detail::DelegateImpl&lt; void, R &gt;</definition>
+        <argsstring></argsstring>
+        <name></name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1633" column="13"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a88771ba1bdeead60d1bda476d8ec5a93" prot="protected" static="no" mutable="no">
+        <type>enum delegate::detail::DelegateImpl&lt; void, R &gt;</type>
+        <definition>enum delegate::detail::DelegateImpl&lt; void, R &gt; delegate::detail::DelegateImpl&lt; void, R &gt;::kind</definition>
+        <argsstring></argsstring>
+        <name>kind</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::kind</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1634" column="23"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a7ececcdb3f1d02bd08b5f871a04ad02a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</definition>
+        <argsstring>()</argsstring>
+        <name>DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1433" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1433" bodyend="1437"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a1617f9258af9f680db90d84e16b062c3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</definition>
+        <argsstring>(std::nullptr_t)</argsstring>
+        <name>DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</qualifiedname>
+        <param>
+          <type>std::nullptr_t</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1439" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1439" bodyend="1443"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ab66e40d97d1b69ab3cc2b0091041784d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::~DelegateImpl</definition>
+        <argsstring>()</argsstring>
+        <name>~DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::~DelegateImpl</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1445" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1445" bodyend="1449"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a9af025b9c6dc562b0dec01ed01506c96" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</definition>
+        <argsstring>(const DelegateImpl &amp;del)</argsstring>
+        <name>DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</qualifiedname>
+        <param>
+          <type>const DelegateImpl &amp;</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1451" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1451" bodyend="1462"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ac382d426e8954d6232c37ca09d4c8281" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</definition>
+        <argsstring>(DelegateImpl &amp;&amp;del)</argsstring>
+        <name>DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</qualifiedname>
+        <param>
+          <type>DelegateImpl &amp;&amp;</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1464" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1464" bodyend="1475"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a13fa960c8379d3ea41882654a90cccfe" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</definition>
+        <argsstring>(FunPtr fn)</argsstring>
+        <name>DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</qualifiedname>
+        <param>
+          <type>FunPtr</type>
+          <declname>fn</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1477" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1477" bodyend="1481"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a974719cefab7125fa58b5c13e98d978f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename F</type>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</definition>
+        <argsstring>(F functional)</argsstring>
+        <name>DelegateImpl</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::DelegateImpl</qualifiedname>
+        <param>
+          <type>F</type>
+          <declname>functional</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1483" column="24" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1483" bodyend="1487"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a983f7e7210a226fba7b9ef77cc926ca6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>DelegateImpl &amp;</type>
+        <definition>DelegateImpl &amp; delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</definition>
+        <argsstring>(const DelegateImpl &amp;del)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</qualifiedname>
+        <param>
+          <type>const DelegateImpl &amp;</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1489" column="26" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1489" bodyend="1510"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a7371ec66e5770340e320e081559134e1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>DelegateImpl &amp;</type>
+        <definition>DelegateImpl &amp; delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</definition>
+        <argsstring>(DelegateImpl &amp;&amp;del)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</qualifiedname>
+        <param>
+          <type>DelegateImpl &amp;&amp;</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1512" column="26" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1512" bodyend="1533"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a930c15e59d85f247937b31cd6aa26faa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>DelegateImpl &amp;</type>
+        <definition>DelegateImpl &amp; delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</definition>
+        <argsstring>(FunPtr fn)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</qualifiedname>
+        <param>
+          <type>FunPtr</type>
+          <declname>fn</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1535" column="26" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1535" bodyend="1544"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a7196f0347522e13a1c3bb1c29e2fc5eb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>DelegateImpl &amp;IRAM_ATTR</type>
+        <definition>DelegateImpl &amp;IRAM_ATTR delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</definition>
+        <argsstring>(std::nullptr_t)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator=</qualifiedname>
+        <param>
+          <type>std::nullptr_t</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1546" column="36" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1546" bodyend="1555"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a93a3f38d6a4e0342d153ec502112c369" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>IRAM_ATTR</type>
+        <definition>IRAM_ATTR delegate::detail::DelegateImpl&lt; void, R &gt;::operator bool</definition>
+        <argsstring>() const</argsstring>
+        <name>operator bool</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator bool</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1557" column="23" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1557" bodyend="1567"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a80c5a7f78b18e8e52075a45bf1cb9d13" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::operator FunVPPtr</definition>
+        <argsstring>() const</argsstring>
+        <name>operator FunVPPtr</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator FunVPPtr</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1569" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1569" bodyend="1582"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a2197d384e84fe17fdcb6643c57bb5c8c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * delegate::detail::DelegateImpl&lt; void, R &gt;::arg</definition>
+        <argsstring>() const</argsstring>
+        <name>arg</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::arg</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1584" column="18" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1584" bodyend="1594"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ad010cc88eb167f9b99edb9baff0f1206" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::DelegateImpl&lt; void, R &gt;::operator FunctionType</definition>
+        <argsstring>() const</argsstring>
+        <name>operator FunctionType</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator FunctionType</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1596" column="13" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1596" bodyend="1606"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a610f2c5ed8efe71f528d14ca44dc7c4a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>R IRAM_ATTR</type>
+        <definition>R IRAM_ATTR delegate::detail::DelegateImpl&lt; void, R &gt;::operator()</definition>
+        <argsstring>() const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>delegate::detail::DelegateImpl&lt; void, R &gt;::operator()</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Calling is safe without checking for nullptr. If non-void, returns the default value. In ISR context, where faults and exceptions must not occurs, this saves the extra check for nullptr, and allows the compiler to optimize out checks in std::function which may not be ISR-safe or cause linker errors, like l32r relocation errors on the Xtensa ISA. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/Delegate.h" line="1616" column="25" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1616" bodyend="1627"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/Delegate.h" line="1425" column="9" bodyfile="src/helper/SoftwareSerial/Delegate.h" bodystart="1425" bodyend="1635"/>
+    <listofallmembers>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a2197d384e84fe17fdcb6643c57bb5c8c" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>arg</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a7ececcdb3f1d02bd08b5f871a04ad02a" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>DelegateImpl</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a1617f9258af9f680db90d84e16b062c3" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>DelegateImpl</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a9af025b9c6dc562b0dec01ed01506c96" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>DelegateImpl</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ac382d426e8954d6232c37ca09d4c8281" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>DelegateImpl</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a13fa960c8379d3ea41882654a90cccfe" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>DelegateImpl</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a974719cefab7125fa58b5c13e98d978f" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>DelegateImpl</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1af72cc43c8c0ad3d081cb24dbd37aee16" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>fn</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a37e3fcc47264f065961d68ce0f0b6744a3234a3dcbca6b8a14957e16f98199679" prot="protected" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>FP</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a37e3fcc47264f065961d68ce0f0b6744a102ad73a6a008a2ad3b7668d466df97d" prot="protected" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>FUNC</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ad980a41e07b86dc6dd860aa2f91ad6f0" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>functional</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a9bae0ac53b3ac9716ebe3d531d6874ce" prot="protected" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>FunctionType</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ad58edba290c87219270d2dfd3cc3f8f9" prot="protected" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>FunPtr</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a366afe4b745e6baae00ae25521a8d930" prot="protected" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>FunVPPtr</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a88771ba1bdeead60d1bda476d8ec5a93" prot="protected" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>kind</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a93a3f38d6a4e0342d153ec502112c369" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator bool</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ad010cc88eb167f9b99edb9baff0f1206" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator FunctionType</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a80c5a7f78b18e8e52075a45bf1cb9d13" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator FunVPPtr</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a610f2c5ed8efe71f528d14ca44dc7c4a" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator()</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a983f7e7210a226fba7b9ef77cc926ca6" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator=</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a7371ec66e5770340e320e081559134e1" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator=</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a930c15e59d85f247937b31cd6aa26faa" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator=</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a7196f0347522e13a1c3bb1c29e2fc5eb" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>operator=</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1a68da902e66952cfd8c7f32efb1f1566d" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>target_type</name></member>
+      <member refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4_1ab66e40d97d1b69ab3cc2b0091041784d" prot="public" virt="non-virtual"><scope>delegate::detail::DelegateImpl&lt; void, R &gt;</scope><name>~DelegateImpl</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

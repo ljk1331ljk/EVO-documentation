@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1Speaker" kind="class" language="C++" prot="public">
+    <compoundname>evolib::Speaker</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Speaker_1a3ce3f8ff460e85b14db8aabe4460b70c" prot="private" static="no" mutable="no">
+        <type>SelectedEvoController &amp;</type>
+        <definition>SelectedEvoController&amp; evolib::Speaker::_board</definition>
+        <argsstring></argsstring>
+        <name>_board</name>
+        <qualifiedname>evolib::Speaker::_board</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="57" column="31" bodyfile="src/pybricks/EvoHub.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1Speaker_1aa591db4755b9c19241351eb71757df13" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::Speaker::Speaker</definition>
+        <argsstring>(SelectedEvoController &amp;board)</argsstring>
+        <name>Speaker</name>
+        <qualifiedname>evolib::Speaker::Speaker</qualifiedname>
+        <param>
+          <type>SelectedEvoController &amp;</type>
+          <declname>board</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="49" column="18" bodyfile="src/pybricks/EvoHub.h" bodystart="49" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Speaker_1aee2b11f105194eeb32a2046e23f250e1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Speaker::beep</definition>
+        <argsstring>(int frequency=500, int duration=100)</argsstring>
+        <name>beep</name>
+        <qualifiedname>evolib::Speaker::beep</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>frequency</declname>
+          <defval>500</defval>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>duration</declname>
+          <defval>100</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Beeps for a time in ms. A negative duration keeps beeping until the next beep() or stop(). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="51" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Speaker_1aed356500989a9d08fa847cbfcab484a0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::Speaker::play_notes</definition>
+        <argsstring>(std::initializer_list&lt; const char * &gt; notes, int tempo=120)</argsstring>
+        <name>play_notes</name>
+        <qualifiedname>evolib::Speaker::play_notes</qualifiedname>
+        <param>
+          <type>std::initializer_list&lt; const char * &gt;</type>
+          <declname>notes</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>tempo</declname>
+          <defval>120</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Notes such as &quot;C4/4&quot;, &quot;F#4/8&quot;, &quot;G4/4.&quot; or &quot;R/4&quot;. tempo is in beats per minute. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="53" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Speaker_1aff356ea54214e006a5afb94435835cad" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Speaker::stop</definition>
+        <argsstring>()</argsstring>
+        <name>stop</name>
+        <qualifiedname>evolib::Speaker::stop</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="54" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="54" bodyend="54"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/pybricks/EvoHub.h" line="46" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="47" bodyend="58"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1Speaker_1a3ce3f8ff460e85b14db8aabe4460b70c" prot="private" virt="non-virtual"><scope>evolib::Speaker</scope><name>_board</name></member>
+      <member refid="classevolib_1_1Speaker_1aee2b11f105194eeb32a2046e23f250e1" prot="public" virt="non-virtual"><scope>evolib::Speaker</scope><name>beep</name></member>
+      <member refid="classevolib_1_1Speaker_1aed356500989a9d08fa847cbfcab484a0" prot="public" virt="non-virtual"><scope>evolib::Speaker</scope><name>play_notes</name></member>
+      <member refid="classevolib_1_1Speaker_1aa591db4755b9c19241351eb71757df13" prot="public" virt="non-virtual"><scope>evolib::Speaker</scope><name>Speaker</name></member>
+      <member refid="classevolib_1_1Speaker_1aff356ea54214e006a5afb94435835cad" prot="public" virt="non-virtual"><scope>evolib::Speaker</scope><name>stop</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

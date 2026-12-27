@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1task__completion__source_3_01void_01_4" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::task_completion_source&lt; void &gt;</compoundname>
+    <innerclass refid="structghostl_1_1task__completion__source_3_01void_01_4_1_1awaiter" prot="private">ghostl::task_completion_source&lt; void &gt;::awaiter</innerclass>
+    <innerclass refid="structghostl_1_1task__completion__source_3_01void_01_4_1_1state__type" prot="private">ghostl::task_completion_source&lt; void &gt;::state_type</innerclass>
+    <templateparamlist>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1task__completion__source_3_01void_01_4_1a4cf854903b7675bbf02d0ed1421814e4" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; state_type &gt;</type>
+        <definition>std::shared_ptr&lt;state_type&gt; ghostl::task_completion_source&lt; void &gt;::state</definition>
+        <argsstring></argsstring>
+        <name>state</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::state</qualifiedname>
+        <initializer>{std::make_shared&lt;state_type&gt;()}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="174" column="21" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="174" bodyend="174"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1a5a6b7986fce8590198f53bddcca54d4f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; void &gt;::task_completion_source</definition>
+        <argsstring>()=default</argsstring>
+        <name>task_completion_source</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::task_completion_source</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="112" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1aa4b3f8d6e2b5bdc15fcad42a4a91bb37" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; void &gt;::task_completion_source</definition>
+        <argsstring>(const task_completion_source &amp;other) noexcept</argsstring>
+        <name>task_completion_source</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::task_completion_source</qualifiedname>
+        <param>
+          <type>const task_completion_source &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="113" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="113" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1a9febf549875e3406d3c953de37b54683" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; void &gt;::task_completion_source</definition>
+        <argsstring>(task_completion_source &amp;&amp;other) noexcept</argsstring>
+        <name>task_completion_source</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::task_completion_source</qualifiedname>
+        <param>
+          <type>task_completion_source &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="114" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="114" bodyend="117"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1a86bff38f7e2c186b68115491880f2e21" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; void &gt;::operator=</definition>
+        <argsstring>(const task_completion_source &amp;other) -&gt; task_completion_source &amp;</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::operator=</qualifiedname>
+        <param>
+          <type>const task_completion_source &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="118" column="10" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="118" bodyend="125"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1ac280f5a5d21e3486a9b68f135ce27f97" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; void &gt;::operator=</definition>
+        <argsstring>(task_completion_source &amp;&amp;other) noexcept -&gt; task_completion_source &amp;</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::operator=</qualifiedname>
+        <param>
+          <type>task_completion_source &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="126" column="10" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="126" bodyend="133"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1a53402a2264e1865da1b2ce115beb70a4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::task_completion_source&lt; void &gt;::set_value</definition>
+        <argsstring>() const</argsstring>
+        <name>set_value</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::set_value</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="134" column="10" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="134" bodyend="141"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_3_01void_01_4_1aaa615f2bf5f47f9503f578b87b49f8b6" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; void &gt;::token</definition>
+        <argsstring>() const</argsstring>
+        <name>token</name>
+        <qualifiedname>ghostl::task_completion_source&lt; void &gt;::token</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="142" column="11" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="142" bodyend="142"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="110" column="1" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="111" bodyend="175"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1a86bff38f7e2c186b68115491880f2e21" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1ac280f5a5d21e3486a9b68f135ce27f97" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1a53402a2264e1865da1b2ce115beb70a4" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>set_value</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1a4cf854903b7675bbf02d0ed1421814e4" prot="private" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>state</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1a5a6b7986fce8590198f53bddcca54d4f" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>task_completion_source</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1aa4b3f8d6e2b5bdc15fcad42a4a91bb37" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>task_completion_source</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1a9febf549875e3406d3c953de37b54683" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>task_completion_source</name></member>
+      <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1aaa615f2bf5f47f9503f578b87b49f8b6" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source&lt; void &gt;</scope><name>token</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

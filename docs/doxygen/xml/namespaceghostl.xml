@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespaceghostl" kind="namespace" language="C++">
+    <compoundname>ghostl</compoundname>
+    <innerclass refid="structghostl_1_1async__queue" prot="public">ghostl::async_queue</innerclass>
+    <innerclass refid="structghostl_1_1cancellation__state__type" prot="public">ghostl::cancellation_state_type</innerclass>
+    <innerclass refid="structghostl_1_1cancellation__token" prot="public">ghostl::cancellation_token</innerclass>
+    <innerclass refid="structghostl_1_1cancellation__token__source" prot="public">ghostl::cancellation_token_source</innerclass>
+    <innerclass refid="structghostl_1_1generator" prot="public">ghostl::generator</innerclass>
+    <innerclass refid="structghostl_1_1lfllist" prot="public">ghostl::lfllist</innerclass>
+    <innerclass refid="structghostl_1_1lfllist__allocator" prot="public">ghostl::lfllist_allocator</innerclass>
+    <innerclass refid="structghostl_1_1run__task" prot="public">ghostl::run_task</innerclass>
+    <innerclass refid="structghostl_1_1run__task_3_01void_01_4" prot="public">ghostl::run_task&lt; void &gt;</innerclass>
+    <innerclass refid="structghostl_1_1task" prot="public">ghostl::task</innerclass>
+    <innerclass refid="structghostl_1_1task_3_01void_01_4" prot="public">ghostl::task&lt; void &gt;</innerclass>
+    <innerclass refid="structghostl_1_1task__completion__source" prot="public">ghostl::task_completion_source</innerclass>
+    <innerclass refid="structghostl_1_1task__completion__source_3_01void_01_4" prot="public">ghostl::task_completion_source&lt; void &gt;</innerclass>
+    <innerclass refid="structghostl_1_1when__all" prot="public">ghostl::when_all</innerclass>
+    <innerclass refid="structghostl_1_1when__all_3_01void_01_4" prot="public">ghostl::when_all&lt; void &gt;</innerclass>
+    <innerclass refid="structghostl_1_1when__any" prot="public">ghostl::when_any</innerclass>
+    <innerclass refid="structghostl_1_1when__any_3_01void_01_4" prot="public">ghostl::when_any&lt; void &gt;</innerclass>
+    <innernamespace refid="namespaceghostl_1_1detail">ghostl::detail</innernamespace>
+    <innernamespace refid="namespaceghostl_1_1details">ghostl::details</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="26" column="1"/>
+  </compounddef>
+</doxygen>

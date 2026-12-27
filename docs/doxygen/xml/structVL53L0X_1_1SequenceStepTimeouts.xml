@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structVL53L0X_1_1SequenceStepTimeouts" kind="struct" language="C++" prot="private">
+    <compoundname>VL53L0X::SequenceStepTimeouts</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1a9c5487c906a6ba71c67b7649b08e4f53" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t VL53L0X::SequenceStepTimeouts::pre_range_vcsel_period_pclks</definition>
+        <argsstring></argsstring>
+        <name>pre_range_vcsel_period_pclks</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::pre_range_vcsel_period_pclks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="150" column="16" bodyfile="src/helper/VL53L0X.h" bodystart="150" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1a883acd69f73ad5921707467a4caecaaf" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t VL53L0X::SequenceStepTimeouts::final_range_vcsel_period_pclks</definition>
+        <argsstring></argsstring>
+        <name>final_range_vcsel_period_pclks</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::final_range_vcsel_period_pclks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="150" column="45" bodyfile="src/helper/VL53L0X.h" bodystart="150" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1aa3b2d9dc342b9a41879173cc31ddc560" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t VL53L0X::SequenceStepTimeouts::msrc_dss_tcc_mclks</definition>
+        <argsstring></argsstring>
+        <name>msrc_dss_tcc_mclks</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::msrc_dss_tcc_mclks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="152" column="16" bodyfile="src/helper/VL53L0X.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1aad1b2400a07bfca0615167486c0fca1a" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t VL53L0X::SequenceStepTimeouts::pre_range_mclks</definition>
+        <argsstring></argsstring>
+        <name>pre_range_mclks</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::pre_range_mclks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="152" column="35" bodyfile="src/helper/VL53L0X.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1a49e940f27315a3b184b0d05feb38fcf5" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t VL53L0X::SequenceStepTimeouts::final_range_mclks</definition>
+        <argsstring></argsstring>
+        <name>final_range_mclks</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::final_range_mclks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="152" column="51" bodyfile="src/helper/VL53L0X.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1a91870618759f1bd36a404e823bc527cc" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t VL53L0X::SequenceStepTimeouts::msrc_dss_tcc_us</definition>
+        <argsstring></argsstring>
+        <name>msrc_dss_tcc_us</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::msrc_dss_tcc_us</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="153" column="16" bodyfile="src/helper/VL53L0X.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1a7bb183aa1bb5e05de415658800a15ae3" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t VL53L0X::SequenceStepTimeouts::pre_range_us</definition>
+        <argsstring></argsstring>
+        <name>pre_range_us</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::pre_range_us</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="153" column="35" bodyfile="src/helper/VL53L0X.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepTimeouts_1a89aba6678b19b088a4e9b7a7175e6053" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t VL53L0X::SequenceStepTimeouts::final_range_us</definition>
+        <argsstring></argsstring>
+        <name>final_range_us</name>
+        <qualifiedname>VL53L0X::SequenceStepTimeouts::final_range_us</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="153" column="51" bodyfile="src/helper/VL53L0X.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/VL53L0X.h" line="148" column="5" bodyfile="src/helper/VL53L0X.h" bodystart="149" bodyend="154"/>
+    <listofallmembers>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1a49e940f27315a3b184b0d05feb38fcf5" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>final_range_mclks</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1a89aba6678b19b088a4e9b7a7175e6053" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>final_range_us</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1a883acd69f73ad5921707467a4caecaaf" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>final_range_vcsel_period_pclks</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1aa3b2d9dc342b9a41879173cc31ddc560" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>msrc_dss_tcc_mclks</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1a91870618759f1bd36a404e823bc527cc" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>msrc_dss_tcc_us</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1aad1b2400a07bfca0615167486c0fca1a" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>pre_range_mclks</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1a7bb183aa1bb5e05de415658800a15ae3" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>pre_range_us</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepTimeouts_1a9c5487c906a6ba71c67b7649b08e4f53" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepTimeouts</scope><name>pre_range_vcsel_period_pclks</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

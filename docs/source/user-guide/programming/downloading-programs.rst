@@ -65,9 +65,9 @@ Open the ``EvoHC05.ino`` program
    :width: 100%
    :align: center
 
-.. _Bluetooth:
-
 EvoHC05
 -------
+
+.. _Bluetooth:
 
 Want to wirelessly connect your Evo? You can achieve this by connecting via Bluetooth. A guide on how to enable Bluetooth is explained :ref:`here<Bluetooth>` using the ``EvoHC05.ino`` program.

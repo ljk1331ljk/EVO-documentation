@@ -1,0 +1,415 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structevolib_1_1Color" kind="struct" language="C++" prot="public">
+    <compoundname>evolib::Color</compoundname>
+    <includes refid="EvoParameters_8h" local="no">EvoParameters.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structevolib_1_1Color_1aaff00a92853123f6feb096ca18c16e48" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float evolib::Color::h</definition>
+        <argsstring></argsstring>
+        <name>h</name>
+        <qualifiedname>evolib::Color::h</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Hue, 0 to 359 degrees </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="32" column="15" bodyfile="src/pybricks/EvoParameters.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1ad94a3a864eb24c2d4b86436168e64371" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float evolib::Color::s</definition>
+        <argsstring></argsstring>
+        <name>s</name>
+        <qualifiedname>evolib::Color::s</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Saturation, 0 to 100 % </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="33" column="15" bodyfile="src/pybricks/EvoParameters.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a60587162cd97901a46e236426a86dcfd" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float evolib::Color::v</definition>
+        <argsstring></argsstring>
+        <name>v</name>
+        <qualifiedname>evolib::Color::v</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Brightness, 0 to 100 % </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="34" column="15" bodyfile="src/pybricks/EvoParameters.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structevolib_1_1Color_1a57622f1b9dc1c3d6a8f04f7b35557588" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::RED</definition>
+        <argsstring></argsstring>
+        <name>RED</name>
+        <qualifiedname>evolib::Color::RED</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="28" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a3e7c0ad36102f9c094d177c0ee51e9f4" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::ORANGE</definition>
+        <argsstring></argsstring>
+        <name>ORANGE</name>
+        <qualifiedname>evolib::Color::ORANGE</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="32" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a8a64a131b67b6697177c221be6cd54b3" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::YELLOW</definition>
+        <argsstring></argsstring>
+        <name>YELLOW</name>
+        <qualifiedname>evolib::Color::YELLOW</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="39" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a22ec27fc87d0c007f09251f31efd13ba" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::GREEN</definition>
+        <argsstring></argsstring>
+        <name>GREEN</name>
+        <qualifiedname>evolib::Color::GREEN</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="46" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a459bde2489544dbc1d06b83cecbe1211" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::CYAN</definition>
+        <argsstring></argsstring>
+        <name>CYAN</name>
+        <qualifiedname>evolib::Color::CYAN</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="52" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a449d2410269ea620bb8b7b690984c148" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::BLUE</definition>
+        <argsstring></argsstring>
+        <name>BLUE</name>
+        <qualifiedname>evolib::Color::BLUE</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="57" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1ad3dff13988b15e939d9ec568c80199a3" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::VIOLET</definition>
+        <argsstring></argsstring>
+        <name>VIOLET</name>
+        <qualifiedname>evolib::Color::VIOLET</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="62" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1afcfeb1d15616a1d0ab4e9638d36d3810" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::MAGENTA</definition>
+        <argsstring></argsstring>
+        <name>MAGENTA</name>
+        <qualifiedname>evolib::Color::MAGENTA</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="69" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a7954c75106c8d7dc28c132e20f1408d3" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::WHITE</definition>
+        <argsstring></argsstring>
+        <name>WHITE</name>
+        <qualifiedname>evolib::Color::WHITE</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="77" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1aebd277cfe9c6a902d51a3cd080efb38e" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::GRAY</definition>
+        <argsstring></argsstring>
+        <name>GRAY</name>
+        <qualifiedname>evolib::Color::GRAY</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="83" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a20dcfd3c95a20fd2897269b3d8d0c46c" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::BLACK</definition>
+        <argsstring></argsstring>
+        <name>BLACK</name>
+        <qualifiedname>evolib::Color::BLACK</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="88" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a6a42d7adc51dc1d0dcb92506ca2ccb75" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::BROWN</definition>
+        <argsstring></argsstring>
+        <name>BROWN</name>
+        <qualifiedname>evolib::Color::BROWN</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="94" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Color_1a63eae4207882e3157ab7d2c31302dc32" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>const Color evolib::Color::NONE</definition>
+        <argsstring></argsstring>
+        <name>NONE</name>
+        <qualifiedname>evolib::Color::NONE</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="46" column="100" bodyfile="src/pybricks/EvoParameters.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structevolib_1_1Color_1a204d8884eaf8bb61765f374eded3279d" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>constexpr evolib::Color::Color</definition>
+        <argsstring>(float hue=0, float saturation=100, float brightness=100)</argsstring>
+        <name>Color</name>
+        <qualifiedname>evolib::Color::Color</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>hue</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>saturation</declname>
+          <defval>100</defval>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>brightness</declname>
+          <defval>100</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="36" column="19" bodyfile="src/pybricks/EvoParameters.h" bodystart="36" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="structevolib_1_1Color_1af34ae1bdf039be2630ca4a6d1cc26e5e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::Color::operator==</definition>
+        <argsstring>(const Color &amp;other) const</argsstring>
+        <name>operator==</name>
+        <qualifiedname>evolib::Color::operator==</qualifiedname>
+        <param>
+          <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="37" column="14" bodyfile="src/pybricks/EvoParameters.h" bodystart="37" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="structevolib_1_1Color_1afc747f163b30b94c8086a0461e37ad9e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::Color::operator!=</definition>
+        <argsstring>(const Color &amp;other) const</argsstring>
+        <name>operator!=</name>
+        <qualifiedname>evolib::Color::operator!=</qualifiedname>
+        <param>
+          <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="38" column="14" bodyfile="src/pybricks/EvoParameters.h" bodystart="38" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="structevolib_1_1Color_1a055e6e7fd6b0347fe139661514024760" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>Color evolib::Color::operator*</definition>
+        <argsstring>(float scale) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>evolib::Color::operator*</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>scale</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Changes the brightness, for example Color::RED * 0.5. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="40" column="15" bodyfile="src/pybricks/EvoParameters.h" bodystart="40" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="structevolib_1_1Color_1a93f09dad88052f09ad35953941a6601f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Color::rgb</definition>
+        <argsstring>(uint8_t &amp;red, uint8_t &amp;green, uint8_t &amp;blue) const</argsstring>
+        <name>rgb</name>
+        <qualifiedname>evolib::Color::rgb</qualifiedname>
+        <param>
+          <type>uint8_t &amp;</type>
+          <declname>red</declname>
+        </param>
+        <param>
+          <type>uint8_t &amp;</type>
+          <declname>green</declname>
+        </param>
+        <param>
+          <type>uint8_t &amp;</type>
+          <declname>blue</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Converts to 0..255 per channel. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="42" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structevolib_1_1Color_1a2e351cc196c045f60bc07b3949eaa705" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * evolib::Color::name</definition>
+        <argsstring>() const</argsstring>
+        <name>name</name>
+        <qualifiedname>evolib::Color::name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>&quot;RED&quot;, &quot;GREEN&quot;, ... or &quot;CUSTOM&quot;. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="44" column="20"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>A light or surface color. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>evolib::Color</label>
+        <link refid="structevolib_1_1Color"/>
+        <childnode refid="1" relation="usage">
+          <edgelabel>BLACK</edgelabel>
+          <edgelabel>BLUE</edgelabel>
+          <edgelabel>BROWN</edgelabel>
+          <edgelabel>CYAN</edgelabel>
+          <edgelabel>GRAY</edgelabel>
+          <edgelabel>GREEN</edgelabel>
+          <edgelabel>MAGENTA</edgelabel>
+          <edgelabel>NONE</edgelabel>
+          <edgelabel>ORANGE</edgelabel>
+          <edgelabel>RED</edgelabel>
+          <edgelabel>...</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/pybricks/EvoParameters.h" line="30" column="5" bodyfile="src/pybricks/EvoParameters.h" bodystart="31" bodyend="47"/>
+    <listofallmembers>
+      <member refid="structevolib_1_1Color_1a20dcfd3c95a20fd2897269b3d8d0c46c" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>BLACK</name></member>
+      <member refid="structevolib_1_1Color_1a449d2410269ea620bb8b7b690984c148" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>BLUE</name></member>
+      <member refid="structevolib_1_1Color_1a6a42d7adc51dc1d0dcb92506ca2ccb75" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>BROWN</name></member>
+      <member refid="structevolib_1_1Color_1a204d8884eaf8bb61765f374eded3279d" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>Color</name></member>
+      <member refid="structevolib_1_1Color_1a459bde2489544dbc1d06b83cecbe1211" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>CYAN</name></member>
+      <member refid="structevolib_1_1Color_1aebd277cfe9c6a902d51a3cd080efb38e" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>GRAY</name></member>
+      <member refid="structevolib_1_1Color_1a22ec27fc87d0c007f09251f31efd13ba" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>GREEN</name></member>
+      <member refid="structevolib_1_1Color_1aaff00a92853123f6feb096ca18c16e48" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>h</name></member>
+      <member refid="structevolib_1_1Color_1afcfeb1d15616a1d0ab4e9638d36d3810" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>MAGENTA</name></member>
+      <member refid="structevolib_1_1Color_1a2e351cc196c045f60bc07b3949eaa705" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>name</name></member>
+      <member refid="structevolib_1_1Color_1a63eae4207882e3157ab7d2c31302dc32" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>NONE</name></member>
+      <member refid="structevolib_1_1Color_1afc747f163b30b94c8086a0461e37ad9e" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>operator!=</name></member>
+      <member refid="structevolib_1_1Color_1a055e6e7fd6b0347fe139661514024760" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>operator*</name></member>
+      <member refid="structevolib_1_1Color_1af34ae1bdf039be2630ca4a6d1cc26e5e" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>operator==</name></member>
+      <member refid="structevolib_1_1Color_1a3e7c0ad36102f9c094d177c0ee51e9f4" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>ORANGE</name></member>
+      <member refid="structevolib_1_1Color_1a57622f1b9dc1c3d6a8f04f7b35557588" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>RED</name></member>
+      <member refid="structevolib_1_1Color_1a93f09dad88052f09ad35953941a6601f" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>rgb</name></member>
+      <member refid="structevolib_1_1Color_1ad94a3a864eb24c2d4b86436168e64371" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>s</name></member>
+      <member refid="structevolib_1_1Color_1a60587162cd97901a46e236426a86dcfd" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>v</name></member>
+      <member refid="structevolib_1_1Color_1ad3dff13988b15e939d9ec568c80199a3" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>VIOLET</name></member>
+      <member refid="structevolib_1_1Color_1a7954c75106c8d7dc28c132e20f1408d3" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>WHITE</name></member>
+      <member refid="structevolib_1_1Color_1a8a64a131b67b6697177c221be6cd54b3" prot="public" virt="non-virtual"><scope>evolib::Color</scope><name>YELLOW</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

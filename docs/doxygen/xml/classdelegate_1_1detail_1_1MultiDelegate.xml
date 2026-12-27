@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classdelegate_1_1detail_1_1MultiDelegate" kind="class" language="C++" prot="public">
+    <compoundname>delegate::detail::MultiDelegate</compoundname>
+    <derivedcompoundref refid="classMultiDelegate" prot="public" virt="non-virtual">MultiDelegate&lt; Delegate, ISQUEUE, QUEUE_CAPACITY &gt;</derivedcompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename Delegate</type>
+      </param>
+      <param>
+        <type>typename R</type>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>ISQUEUE</declname>
+        <defname>ISQUEUE</defname>
+      </param>
+      <param>
+        <type>size_t</type>
+        <declname>QUEUE_CAPACITY</declname>
+        <defname>QUEUE_CAPACITY</defname>
+      </param>
+      <param>
+        <type>typename...</type>
+        <declname>P</declname>
+        <defname>P</defname>
+      </param>
+    </templateparamlist>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>MultiDelegate&lt; Delegate, ISQUEUE, QUEUE_CAPACITY &gt;</label>
+        <link refid="classMultiDelegate"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>delegate::detail::MultiDelegate&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;</label>
+      </node>
+    </inheritancegraph>
+    <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="445" column="28" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="445" bodyend="-1"/>
+    <listofallmembers>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

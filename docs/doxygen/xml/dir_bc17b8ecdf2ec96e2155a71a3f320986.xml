@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_bc17b8ecdf2ec96e2155a71a3f320986" kind="dir">
+    <compoundname>src/helper/HuskyLens</compoundname>
+    <innerfile refid="DFRobot__HuskyLens_8h">DFRobot_HuskyLens.h</innerfile>
+    <innerfile refid="HUSKYLENS_8h">HUSKYLENS.h</innerfile>
+    <innerfile refid="HUSKYLENSMindPlus_8h">HUSKYLENSMindPlus.h</innerfile>
+    <innerfile refid="HuskyLensProtocolCore_8h">HuskyLensProtocolCore.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/HuskyLens/"/>
+  </compounddef>
+</doxygen>

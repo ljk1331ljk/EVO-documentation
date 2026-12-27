@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structEvoMotorPair_1_1Settings" kind="struct" language="C++" prot="public">
+    <compoundname>EvoMotorPair::Settings</compoundname>
+    <includes refid="EvoMotorPair_8h" local="no">EvoMotorPair.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structEvoMotorPair_1_1Settings_1a851a779a91f9433ebb3fb04d9e3a67f1" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::Settings::straight_speed</definition>
+        <argsstring></argsstring>
+        <name>straight_speed</name>
+        <qualifiedname>EvoMotorPair::Settings::straight_speed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="50" column="15" bodyfile="src/robotics/EvoMotorPair.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorPair_1_1Settings_1aee4753e5512db062802d53d08cdcb35d" prot="public" static="no" mutable="no">
+        <type><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref></type>
+        <definition>evolib::Acceleration EvoMotorPair::Settings::straight_acceleration</definition>
+        <argsstring></argsstring>
+        <name>straight_acceleration</name>
+        <qualifiedname>EvoMotorPair::Settings::straight_acceleration</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="51" column="30" bodyfile="src/robotics/EvoMotorPair.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorPair_1_1Settings_1addf5564c5450ead0f683b34b1d6254b7" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::Settings::turn_rate</definition>
+        <argsstring></argsstring>
+        <name>turn_rate</name>
+        <qualifiedname>EvoMotorPair::Settings::turn_rate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="52" column="15" bodyfile="src/robotics/EvoMotorPair.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorPair_1_1Settings_1afeba9bf3ba6af96da3c895860184f9e6" prot="public" static="no" mutable="no">
+        <type><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref></type>
+        <definition>evolib::Acceleration EvoMotorPair::Settings::turn_acceleration</definition>
+        <argsstring></argsstring>
+        <name>turn_acceleration</name>
+        <qualifiedname>EvoMotorPair::Settings::turn_acceleration</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="53" column="30" bodyfile="src/robotics/EvoMotorPair.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Speeds of <ref refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" kindref="member">straight()</ref> and <ref refid="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" kindref="member">turn()</ref>. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>EvoMotorPair::Settings</label>
+        <link refid="structEvoMotorPair_1_1Settings"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>straight_acceleration</edgelabel>
+          <edgelabel>turn_acceleration</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>evolib::Acceleration</label>
+        <link refid="structevolib_1_1Acceleration"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/robotics/EvoMotorPair.h" line="48" column="5" bodyfile="src/robotics/EvoMotorPair.h" bodystart="49" bodyend="54"/>
+    <listofallmembers>
+      <member refid="structEvoMotorPair_1_1Settings_1aee4753e5512db062802d53d08cdcb35d" prot="public" virt="non-virtual"><scope>EvoMotorPair::Settings</scope><name>straight_acceleration</name></member>
+      <member refid="structEvoMotorPair_1_1Settings_1a851a779a91f9433ebb3fb04d9e3a67f1" prot="public" virt="non-virtual"><scope>EvoMotorPair::Settings</scope><name>straight_speed</name></member>
+      <member refid="structEvoMotorPair_1_1Settings_1afeba9bf3ba6af96da3c895860184f9e6" prot="public" virt="non-virtual"><scope>EvoMotorPair::Settings</scope><name>turn_acceleration</name></member>
+      <member refid="structEvoMotorPair_1_1Settings_1addf5564c5450ead0f683b34b1d6254b7" prot="public" virt="non-virtual"><scope>EvoMotorPair::Settings</scope><name>turn_rate</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

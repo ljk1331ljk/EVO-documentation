@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t" kind="struct" language="C++" prot="protected">
+    <compoundname>delegate::detail::MultiDelegatePImpl::Node_t</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t_1a979da4039c92baef0394a0256a2b9936" prot="public" static="no" mutable="no">
+        <type>Node_t *</type>
+        <definition>Node_t* delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::Node_t::mNext</definition>
+        <argsstring></argsstring>
+        <name>mNext</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::Node_t::mNext</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="179" column="24" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="179" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t_1adc93a67801ffc38d0143cdd411520a9e" prot="public" static="no" mutable="no">
+        <type>Delegate</type>
+        <definition>Delegate delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::Node_t::mDelegate</definition>
+        <argsstring></argsstring>
+        <name>mDelegate</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::Node_t::mDelegate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="180" column="26" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t_1af89c36191c6f617af0cd194d2cba1399" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::Node_t::~Node_t</definition>
+        <argsstring>()</argsstring>
+        <name>~Node_t</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::Node_t::~Node_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="175" column="17" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="175" bodyend="178"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="173" column="13" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="174" bodyend="181"/>
+    <listofallmembers>
+      <member refid="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t_1adc93a67801ffc38d0143cdd411520a9e" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::Node_t</scope><name>mDelegate</name></member>
+      <member refid="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t_1a979da4039c92baef0394a0256a2b9936" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::Node_t</scope><name>mNext</name></member>
+      <member refid="structdelegate_1_1detail_1_1MultiDelegatePImpl_1_1Node__t_1af89c36191c6f617af0cd194d2cba1399" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::Node_t</scope><name>~Node_t</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

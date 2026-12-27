@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespaceghostl_1_1detail" kind="namespace" language="C++">
+    <compoundname>ghostl::detail</compoundname>
+    <innerclass refid="structghostl_1_1detail_1_1lfllist__node__type" prot="public">ghostl::detail::lfllist_node_type</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/lfllist.h" line="34" column="5"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classI2CGuard" kind="class" language="C++" prot="public">
+    <compoundname>I2CGuard</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classI2CGuard_1ad90c5adb32cea3f71d4416fa27a90540" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>I2CGuard::I2CGuard</definition>
+        <argsstring>()</argsstring>
+        <name>I2CGuard</name>
+        <qualifiedname>I2CGuard::I2CGuard</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoI2CDevice.h" line="50" column="5" bodyfile="src/helper/EvoI2CDevice.h" bodystart="50" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="classI2CGuard_1a61aa40b1ac93e9e4e7f884b5d958914e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>I2CGuard::~I2CGuard</definition>
+        <argsstring>()</argsstring>
+        <name>~I2CGuard</name>
+        <qualifiedname>I2CGuard::~I2CGuard</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoI2CDevice.h" line="51" column="5" bodyfile="src/helper/EvoI2CDevice.h" bodystart="51" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="classI2CGuard_1ad87c0134a2a5fac0de2aa6eaa3f7061d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>I2CGuard::I2CGuard</definition>
+        <argsstring>(const I2CGuard &amp;)=delete</argsstring>
+        <name>I2CGuard</name>
+        <qualifiedname>I2CGuard::I2CGuard</qualifiedname>
+        <param>
+          <type>const I2CGuard &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoI2CDevice.h" line="52" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classI2CGuard_1a2aad6dddf8c6e7f0100561c443ca0592" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>I2CGuard &amp;</type>
+        <definition>I2CGuard &amp; I2CGuard::operator=</definition>
+        <argsstring>(const I2CGuard &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>I2CGuard::operator=</qualifiedname>
+        <param>
+          <type>const I2CGuard &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoI2CDevice.h" line="53" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/EvoI2CDevice.h" line="47" column="1" bodyfile="src/helper/EvoI2CDevice.h" bodystart="48" bodyend="54"/>
+    <listofallmembers>
+      <member refid="classI2CGuard_1ad90c5adb32cea3f71d4416fa27a90540" prot="public" virt="non-virtual"><scope>I2CGuard</scope><name>I2CGuard</name></member>
+      <member refid="classI2CGuard_1ad87c0134a2a5fac0de2aa6eaa3f7061d" prot="public" virt="non-virtual"><scope>I2CGuard</scope><name>I2CGuard</name></member>
+      <member refid="classI2CGuard_1a2aad6dddf8c6e7f0100561c443ca0592" prot="public" virt="non-virtual"><scope>I2CGuard</scope><name>operator=</name></member>
+      <member refid="classI2CGuard_1a61aa40b1ac93e9e4e7f884b5d958914e" prot="public" virt="non-virtual"><scope>I2CGuard</scope><name>~I2CGuard</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

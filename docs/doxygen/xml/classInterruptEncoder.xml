@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classInterruptEncoder" kind="class" language="C++" prot="public">
+    <compoundname>InterruptEncoder</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classInterruptEncoder_1a0e327e1a25e9e652c457a7c4aad33c22" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool InterruptEncoder::attached</definition>
+        <argsstring></argsstring>
+        <name>attached</name>
+        <qualifiedname>InterruptEncoder::attached</qualifiedname>
+        <initializer>=false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="21" column="6" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classInterruptEncoder_1af468d7d200f45ed245465bac69355b85" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int InterruptEncoder::apin</definition>
+        <argsstring></argsstring>
+        <name>apin</name>
+        <qualifiedname>InterruptEncoder::apin</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="27" column="5" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classInterruptEncoder_1ac3b4635c9c067ae1ad0ca06ab9569908" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int InterruptEncoder::bpin</definition>
+        <argsstring></argsstring>
+        <name>bpin</name>
+        <qualifiedname>InterruptEncoder::bpin</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="28" column="5" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classInterruptEncoder_1a04a91a37d56166eda29fc164c7743974" prot="public" static="no" mutable="no">
+        <type>volatile bool</type>
+        <definition>volatile bool InterruptEncoder::aState</definition>
+        <argsstring></argsstring>
+        <name>aState</name>
+        <qualifiedname>InterruptEncoder::aState</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="32" column="15" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classInterruptEncoder_1a9fa67059310a701b14182e01475cd20a" prot="public" static="no" mutable="no">
+        <type>volatile bool</type>
+        <definition>volatile bool InterruptEncoder::bState</definition>
+        <argsstring></argsstring>
+        <name>bState</name>
+        <qualifiedname>InterruptEncoder::bState</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="33" column="15" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classInterruptEncoder_1a3b8793b00de9d74f3ad3ad8b882691eb" prot="public" static="no" mutable="no">
+        <type>volatile int64_t</type>
+        <definition>volatile int64_t InterruptEncoder::count</definition>
+        <argsstring></argsstring>
+        <name>count</name>
+        <qualifiedname>InterruptEncoder::count</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="34" column="18" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classInterruptEncoder_1a67a6aa15ed2df7d7ca7ce823465d5b6b" prot="public" static="no" mutable="no">
+        <type>volatile int64_t</type>
+        <definition>volatile int64_t InterruptEncoder::microsLastA</definition>
+        <argsstring></argsstring>
+        <name>microsLastA</name>
+        <qualifiedname>InterruptEncoder::microsLastA</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="35" column="18" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classInterruptEncoder_1a6236d4642fce0aa9dfab015729e667c5" prot="public" static="no" mutable="no">
+        <type>volatile int64_t</type>
+        <definition>volatile int64_t InterruptEncoder::microsTimeBetweenTicks</definition>
+        <argsstring></argsstring>
+        <name>microsTimeBetweenTicks</name>
+        <qualifiedname>InterruptEncoder::microsTimeBetweenTicks</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="36" column="18" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classInterruptEncoder_1ab938acf08debc87f0ddb8ead23256101" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>InterruptEncoder::InterruptEncoder</definition>
+        <argsstring>()</argsstring>
+        <name>InterruptEncoder</name>
+        <qualifiedname>InterruptEncoder::InterruptEncoder</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="29" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="classInterruptEncoder_1a568d04ce85185a7cca798ab062d1cfbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual InterruptEncoder::~InterruptEncoder</definition>
+        <argsstring>()</argsstring>
+        <name>~InterruptEncoder</name>
+        <qualifiedname>InterruptEncoder::~InterruptEncoder</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="30" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classInterruptEncoder_1afc947a807fb5c3a8545bc30a8e07771c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void InterruptEncoder::attach</definition>
+        <argsstring>(int aPinNum, int bPinNum)</argsstring>
+        <name>attach</name>
+        <qualifiedname>InterruptEncoder::attach</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>aPinNum</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bPinNum</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="31" column="6"/>
+      </memberdef>
+      <memberdef kind="function" id="classInterruptEncoder_1a0dca332e42d20d00797c47c351ddc447" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int64_t</type>
+        <definition>int64_t InterruptEncoder::read</definition>
+        <argsstring>()</argsstring>
+        <name>read</name>
+        <qualifiedname>InterruptEncoder::read</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="37" column="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/ESP32Encoder/InterruptEncoder.h" line="19" column="1" bodyfile="src/helper/ESP32Encoder/InterruptEncoder.h" bodystart="19" bodyend="38"/>
+    <listofallmembers>
+      <member refid="classInterruptEncoder_1af468d7d200f45ed245465bac69355b85" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>apin</name></member>
+      <member refid="classInterruptEncoder_1a04a91a37d56166eda29fc164c7743974" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>aState</name></member>
+      <member refid="classInterruptEncoder_1afc947a807fb5c3a8545bc30a8e07771c" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>attach</name></member>
+      <member refid="classInterruptEncoder_1a0e327e1a25e9e652c457a7c4aad33c22" prot="private" virt="non-virtual"><scope>InterruptEncoder</scope><name>attached</name></member>
+      <member refid="classInterruptEncoder_1ac3b4635c9c067ae1ad0ca06ab9569908" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>bpin</name></member>
+      <member refid="classInterruptEncoder_1a9fa67059310a701b14182e01475cd20a" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>bState</name></member>
+      <member refid="classInterruptEncoder_1a3b8793b00de9d74f3ad3ad8b882691eb" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>count</name></member>
+      <member refid="classInterruptEncoder_1ab938acf08debc87f0ddb8ead23256101" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>InterruptEncoder</name></member>
+      <member refid="classInterruptEncoder_1a67a6aa15ed2df7d7ca7ce823465d5b6b" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>microsLastA</name></member>
+      <member refid="classInterruptEncoder_1a6236d4642fce0aa9dfab015729e667c5" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>microsTimeBetweenTicks</name></member>
+      <member refid="classInterruptEncoder_1a0dca332e42d20d00797c47c351ddc447" prot="public" virt="non-virtual"><scope>InterruptEncoder</scope><name>read</name></member>
+      <member refid="classInterruptEncoder_1a568d04ce85185a7cca798ab062d1cfbe" prot="public" virt="virtual"><scope>InterruptEncoder</scope><name>~InterruptEncoder</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

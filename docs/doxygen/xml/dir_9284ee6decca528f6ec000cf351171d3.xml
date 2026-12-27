@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_9284ee6decca528f6ec000cf351171d3" kind="dir">
+    <compoundname>src/helper/U8g2/clib</compoundname>
+    <innerfile refid="u8g2_8h">u8g2.h</innerfile>
+    <innerfile refid="u8x8_8h">u8x8.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/U8g2/clib/"/>
+  </compounddef>
+</doxygen>

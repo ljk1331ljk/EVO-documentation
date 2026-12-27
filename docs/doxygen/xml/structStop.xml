@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structStop" kind="struct" language="C++" prot="public">
+    <compoundname>Stop</compoundname>
+    <includes refid="EvoMotor_8h" local="no">EvoMotor.h</includes>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structStop_1a64f255d040032e6c1b4bea8dde7130d0" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr <ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+        <definition>constexpr MotorStop Stop::COAST</definition>
+        <argsstring></argsstring>
+        <name>COAST</name>
+        <qualifiedname>Stop::COAST</qualifiedname>
+        <initializer>= MotorStop::COAST</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotor.h" line="78" column="32" bodyfile="src/motors/EvoMotor.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structStop_1a485a6f08405cc6f8e86e771d934f20f8" prot="public" static="yes" mutable="no">
+        <type>constexpr <ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+        <definition>constexpr MotorStop Stop::BRAKE</definition>
+        <argsstring></argsstring>
+        <name>BRAKE</name>
+        <qualifiedname>Stop::BRAKE</qualifiedname>
+        <initializer>= MotorStop::BRAKE</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotor.h" line="78" column="39" bodyfile="src/motors/EvoMotor.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structStop_1af79bb40ebd87141902b1bcb2b4a0cd31" prot="public" static="yes" mutable="no">
+        <type>constexpr <ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+        <definition>constexpr MotorStop Stop::HOLD</definition>
+        <argsstring></argsstring>
+        <name>HOLD</name>
+        <qualifiedname>Stop::HOLD</qualifiedname>
+        <initializer>= MotorStop::HOLD</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotor.h" line="78" column="46" bodyfile="src/motors/EvoMotor.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The same values with their Pybricks spelling, such as Stop::HOLD. </para>
+    </detaileddescription>
+    <location file="src/motors/EvoMotor.h" line="76" column="1" bodyfile="src/motors/EvoMotor.h" bodystart="77" bodyend="79"/>
+    <listofallmembers>
+      <member refid="structStop_1a485a6f08405cc6f8e86e771d934f20f8" prot="public" virt="non-virtual"><scope>Stop</scope><name>BRAKE</name></member>
+      <member refid="structStop_1a64f255d040032e6c1b4bea8dde7130d0" prot="public" virt="non-virtual"><scope>Stop</scope><name>COAST</name></member>
+      <member refid="structStop_1af79bb40ebd87141902b1bcb2b4a0cd31" prot="public" virt="non-virtual"><scope>Stop</scope><name>HOLD</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

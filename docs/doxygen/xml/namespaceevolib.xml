@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespaceevolib" kind="namespace" language="C++">
+    <compoundname>evolib</compoundname>
+    <innerclass refid="structevolib_1_1Acceleration" prot="public">evolib::Acceleration</innerclass>
+    <innerclass refid="classevolib_1_1Battery" prot="public">evolib::Battery</innerclass>
+    <innerclass refid="structevolib_1_1Button" prot="public">evolib::Button</innerclass>
+    <innerclass refid="classevolib_1_1Buttons" prot="public">evolib::Buttons</innerclass>
+    <innerclass refid="structevolib_1_1Color" prot="public">evolib::Color</innerclass>
+    <innerclass refid="classevolib_1_1ColorSensor" prot="public">evolib::ColorSensor</innerclass>
+    <innerclass refid="classevolib_1_1DistanceSensor" prot="public">evolib::DistanceSensor</innerclass>
+    <innerclass refid="classevolib_1_1EV3ColorSensor" prot="public">evolib::EV3ColorSensor</innerclass>
+    <innerclass refid="classevolib_1_1Hub" prot="public">evolib::Hub</innerclass>
+    <innerclass refid="classevolib_1_1HubButtons" prot="public">evolib::HubButtons</innerclass>
+    <innerclass refid="classevolib_1_1IMU" prot="public">evolib::IMU</innerclass>
+    <innerclass refid="classevolib_1_1Light" prot="public">evolib::Light</innerclass>
+    <innerclass refid="classevolib_1_1PressedButtons" prot="public">evolib::PressedButtons</innerclass>
+    <innerclass refid="classevolib_1_1Screen" prot="public">evolib::Screen</innerclass>
+    <innerclass refid="classevolib_1_1Speaker" prot="public">evolib::Speaker</innerclass>
+    <innerclass refid="classevolib_1_1StopWatch" prot="public">evolib::StopWatch</innerclass>
+    <innerclass refid="classevolib_1_1TouchSensor" prot="public">evolib::TouchSensor</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>Axis</name>
+        <qualifiedname>evolib::Axis</qualifiedname>
+        <enumvalue id="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602a02129bb861061d1a052c592e2dc6b383" prot="public">
+          <name>X</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602a57cec4137b614c87cb4e24a3d003a3e0" prot="public">
+          <name>Y</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602a21c2e59531c8710156d34a3c30ac81d5" prot="public">
+          <name>Z</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="14" column="5" bodyfile="src/pybricks/EvoParameters.h" bodystart="15" bodyend="19"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="EvoParameters_8h_1a5f2698336a503975440e133349cdc8fb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::wait</definition>
+        <argsstring>(uint32_t time)</argsstring>
+        <name>wait</name>
+        <qualifiedname>evolib::wait</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>time</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Pauses the program for a time in milliseconds. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="50" column="17" bodyfile="src/pybricks/EvoParameters.h" bodystart="50" bodyend="50"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/controllers/ControllerDefinition.h" line="12" column="1"/>
+  </compounddef>
+</doxygen>

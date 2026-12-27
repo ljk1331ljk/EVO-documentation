@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoPWMDriver" kind="class" language="C++" prot="public">
+    <compoundname>EvoPWMDriver</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEvoPWMDriver_1ab4b7a620548675826ababc78aaae0e71" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoPWMDriver::begun</definition>
+        <argsstring></argsstring>
+        <name>begun</name>
+        <qualifiedname>EvoPWMDriver::begun</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="32" column="10" bodyfile="src/helper/EvoPWMDriver.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoPWMDriver_1a90780144a39782828ffc479d093bc7df" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoPWMDriver::_freq</definition>
+        <argsstring></argsstring>
+        <name>_freq</name>
+        <qualifiedname>EvoPWMDriver::_freq</qualifiedname>
+        <initializer>= 2500</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="33" column="9" bodyfile="src/helper/EvoPWMDriver.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoPWMDriver_1aece44931530950a0eb8d5ba5d333c138" prot="private" static="no" mutable="no">
+        <type><ref refid="classAdafruit__PWMServoDriver" kindref="compound">Adafruit_PWMServoDriver</ref></type>
+        <definition>Adafruit_PWMServoDriver EvoPWMDriver::pwm</definition>
+        <argsstring></argsstring>
+        <name>pwm</name>
+        <qualifiedname>EvoPWMDriver::pwm</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="35" column="29" bodyfile="src/helper/EvoPWMDriver.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoPWMDriver_1adae887afa9bb940c9123f5a258cc45e2" prot="private" static="no" mutable="no">
+        <type>SemaphoreHandle_t</type>
+        <definition>SemaphoreHandle_t EvoPWMDriver::_mutex</definition>
+        <argsstring></argsstring>
+        <name>_mutex</name>
+        <qualifiedname>EvoPWMDriver::_mutex</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="36" column="23" bodyfile="src/helper/EvoPWMDriver.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classEvoPWMDriver_1ae2103dd425f9f2ba35b4bdef45423282" prot="private" static="yes" mutable="no">
+        <type>EvoPWMDriver *</type>
+        <definition>EvoPWMDriver* EvoPWMDriver::instance</definition>
+        <argsstring></argsstring>
+        <name>instance</name>
+        <qualifiedname>EvoPWMDriver::instance</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="34" column="25" bodyfile="src/helper/EvoPWMDriver.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoPWMDriver_1a9063d853179c2b696d3283ce22f413be" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>EvoPWMDriver::EvoPWMDriver</definition>
+        <argsstring>()</argsstring>
+        <name>EvoPWMDriver</name>
+        <qualifiedname>EvoPWMDriver::EvoPWMDriver</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="14" column="5" bodyfile="src/helper/EvoPWMDriver.h" bodystart="14" bodyend="18"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoPWMDriver_1ab1e7dcdc8a31ddfb59364bb6a6c89535" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoPWMDriver::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>EvoPWMDriver::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="25" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoPWMDriver_1a7d012c07e73cd0c5fec806105f8812a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoPWMDriver::setPWM</definition>
+        <argsstring>(uint8_t channel, uint16_t on, uint16_t off)</argsstring>
+        <name>setPWM</name>
+        <qualifiedname>EvoPWMDriver::setPWM</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>on</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>off</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="26" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoPWMDriver_1aba5b7209a17c5e3692afd83290d1730e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoPWMDriver::setPin</definition>
+        <argsstring>(uint8_t num, uint16_t val, bool invert=false)</argsstring>
+        <name>setPin</name>
+        <qualifiedname>EvoPWMDriver::setPin</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>val</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>invert</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="27" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoPWMDriver_1af42b3e1b13d4706ceaf292fcff21f16b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoPWMDriver::setPWMFreq</definition>
+        <argsstring>(int freq)</argsstring>
+        <name>setPWMFreq</name>
+        <qualifiedname>EvoPWMDriver::setPWMFreq</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>freq</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="28" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classEvoPWMDriver_1abe36aa39449a6e28ff3b7040aad7ac44" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>EvoPWMDriver &amp;</type>
+        <definition>static EvoPWMDriver &amp; EvoPWMDriver::getInstance</definition>
+        <argsstring>()</argsstring>
+        <name>getInstance</name>
+        <qualifiedname>EvoPWMDriver::getInstance</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="19" column="25" bodyfile="src/helper/EvoPWMDriver.h" bodystart="19" bodyend="23"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classEvoPWMDriver_1a7c364ca42455d5bb1a42bd09269b91d1" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoPWMDriver::EvoPWMDriver</definition>
+        <argsstring>(const EvoPWMDriver &amp;)=delete</argsstring>
+        <name>EvoPWMDriver</name>
+        <qualifiedname>EvoPWMDriver::EvoPWMDriver</qualifiedname>
+        <param>
+          <type>const EvoPWMDriver &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoPWMDriver.h" line="31" column="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/EvoPWMDriver.h" line="10" column="1" bodyfile="src/helper/EvoPWMDriver.h" bodystart="11" bodyend="37"/>
+    <listofallmembers>
+      <member refid="classEvoPWMDriver_1a90780144a39782828ffc479d093bc7df" prot="private" virt="non-virtual"><scope>EvoPWMDriver</scope><name>_freq</name></member>
+      <member refid="classEvoPWMDriver_1adae887afa9bb940c9123f5a258cc45e2" prot="private" virt="non-virtual"><scope>EvoPWMDriver</scope><name>_mutex</name></member>
+      <member refid="classEvoPWMDriver_1ab1e7dcdc8a31ddfb59364bb6a6c89535" prot="public" virt="non-virtual"><scope>EvoPWMDriver</scope><name>begin</name></member>
+      <member refid="classEvoPWMDriver_1ab4b7a620548675826ababc78aaae0e71" prot="private" virt="non-virtual"><scope>EvoPWMDriver</scope><name>begun</name></member>
+      <member refid="classEvoPWMDriver_1a9063d853179c2b696d3283ce22f413be" prot="public" virt="non-virtual"><scope>EvoPWMDriver</scope><name>EvoPWMDriver</name></member>
+      <member refid="classEvoPWMDriver_1a7c364ca42455d5bb1a42bd09269b91d1" prot="private" virt="non-virtual"><scope>EvoPWMDriver</scope><name>EvoPWMDriver</name></member>
+      <member refid="classEvoPWMDriver_1abe36aa39449a6e28ff3b7040aad7ac44" prot="public" virt="non-virtual"><scope>EvoPWMDriver</scope><name>getInstance</name></member>
+      <member refid="classEvoPWMDriver_1ae2103dd425f9f2ba35b4bdef45423282" prot="private" virt="non-virtual"><scope>EvoPWMDriver</scope><name>instance</name></member>
+      <member refid="classEvoPWMDriver_1aece44931530950a0eb8d5ba5d333c138" prot="private" virt="non-virtual"><scope>EvoPWMDriver</scope><name>pwm</name></member>
+      <member refid="classEvoPWMDriver_1aba5b7209a17c5e3692afd83290d1730e" prot="public" virt="non-virtual"><scope>EvoPWMDriver</scope><name>setPin</name></member>
+      <member refid="classEvoPWMDriver_1a7d012c07e73cd0c5fec806105f8812a1" prot="public" virt="non-virtual"><scope>EvoPWMDriver</scope><name>setPWM</name></member>
+      <member refid="classEvoPWMDriver_1af42b3e1b13d4706ceaf292fcff21f16b" prot="public" virt="non-virtual"><scope>EvoPWMDriver</scope><name>setPWMFreq</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

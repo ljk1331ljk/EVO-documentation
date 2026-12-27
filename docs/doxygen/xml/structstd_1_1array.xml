@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structstd_1_1array" kind="struct" language="C++" prot="public">
+    <compoundname>std::array</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+      <param>
+        <type>size_t long</type>
+        <declname>N</declname>
+        <defname>N</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structstd_1_1array_1a47e40a7f7a7772c4cee3848ff8ba3509" prot="public" static="no" mutable="no">
+        <type>T</type>
+        <definition>T std::array&lt; T, N &gt;::_M_elems[N]</definition>
+        <argsstring>[N]</argsstring>
+        <name>_M_elems</name>
+        <qualifiedname>std::array::_M_elems</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="83" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structstd_1_1array_1a0033b6f7c4840399987bb6df1a9c644f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>decltype(sizeof(0))</type>
+        <definition>decltype(sizeof(0)) std::array&lt; T, N &gt;::size</definition>
+        <argsstring>() const</argsstring>
+        <name>size</name>
+        <qualifiedname>std::array::size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="84" column="18" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="structstd_1_1array_1a151886b9536cac92b016821ac896bc0c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; std::array&lt; T, N &gt;::operator[]</definition>
+        <argsstring>(decltype(sizeof(0)) i)</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>std::array::operator[]</qualifiedname>
+        <param>
+          <type>decltype(sizeof(0))</type>
+          <declname>i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="85" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="85" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="structstd_1_1array_1a2eea1a4d7e892e598cdb9d0ef989d398" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const T &amp;</type>
+        <definition>const T &amp; std::array&lt; T, N &gt;::operator[]</definition>
+        <argsstring>(decltype(sizeof(0)) i) const</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>std::array::operator[]</qualifiedname>
+        <param>
+          <type>decltype(sizeof(0))</type>
+          <declname>i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="86" column="17" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="86" bodyend="86"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl.h" line="81" column="20" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="82" bodyend="87"/>
+    <listofallmembers>
+      <member refid="structstd_1_1array_1a47e40a7f7a7772c4cee3848ff8ba3509" prot="public" virt="non-virtual"><scope>std::array</scope><name>_M_elems</name></member>
+      <member refid="structstd_1_1array_1a151886b9536cac92b016821ac896bc0c" prot="public" virt="non-virtual"><scope>std::array</scope><name>operator[]</name></member>
+      <member refid="structstd_1_1array_1a2eea1a4d7e892e598cdb9d0ef989d398" prot="public" virt="non-virtual"><scope>std::array</scope><name>operator[]</name></member>
+      <member refid="structstd_1_1array_1a0033b6f7c4840399987bb6df1a9c644f" prot="public" virt="non-virtual"><scope>std::array</scope><name>size</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

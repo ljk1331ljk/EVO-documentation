@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEspSoftwareSerial_1_1IGpioCapabilities" kind="class" language="C++" prot="public">
+    <compoundname>EspSoftwareSerial::IGpioCapabilities</compoundname>
+    <derivedcompoundref refid="classEspSoftwareSerial_1_1GpioCapabilities" prot="private" virt="non-virtual">EspSoftwareSerial::GpioCapabilities</derivedcompoundref>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1IGpioCapabilities_1a8f65078f326dbb8da39849a9f74ff498" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>constexpr bool</type>
+        <definition>static constexpr bool EspSoftwareSerial::IGpioCapabilities::isValidPin</definition>
+        <argsstring>(int8_t pin)</argsstring>
+        <name>isValidPin</name>
+        <qualifiedname>EspSoftwareSerial::IGpioCapabilities::isValidPin</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>pin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="42" column="31"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1IGpioCapabilities_1acba05ab413c0cb43a09a52fe3ab88b9a" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>constexpr bool</type>
+        <definition>static constexpr bool EspSoftwareSerial::IGpioCapabilities::isValidInputPin</definition>
+        <argsstring>(int8_t pin)</argsstring>
+        <name>isValidInputPin</name>
+        <qualifiedname>EspSoftwareSerial::IGpioCapabilities::isValidInputPin</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>pin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="43" column="31"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1IGpioCapabilities_1aae814cc3fa2dd34f0b2a9b1c314f4160" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>constexpr bool</type>
+        <definition>static constexpr bool EspSoftwareSerial::IGpioCapabilities::isValidOutputPin</definition>
+        <argsstring>(int8_t pin)</argsstring>
+        <name>isValidOutputPin</name>
+        <qualifiedname>EspSoftwareSerial::IGpioCapabilities::isValidOutputPin</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>pin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="44" column="31"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1IGpioCapabilities_1a18249beffd3aba23b33ac794b3ad3ce7" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>constexpr bool</type>
+        <definition>static constexpr bool EspSoftwareSerial::IGpioCapabilities::hasPullUp</definition>
+        <argsstring>(int8_t pin)</argsstring>
+        <name>hasPullUp</name>
+        <qualifiedname>EspSoftwareSerial::IGpioCapabilities::hasPullUp</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>pin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="46" column="31"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="39" column="5" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="40" bodyend="47"/>
+    <listofallmembers>
+      <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1a18249beffd3aba23b33ac794b3ad3ce7" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::IGpioCapabilities</scope><name>hasPullUp</name></member>
+      <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1acba05ab413c0cb43a09a52fe3ab88b9a" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::IGpioCapabilities</scope><name>isValidInputPin</name></member>
+      <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1aae814cc3fa2dd34f0b2a9b1c314f4160" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::IGpioCapabilities</scope><name>isValidOutputPin</name></member>
+      <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1a8f65078f326dbb8da39849a9f74ff498" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::IGpioCapabilities</scope><name>isValidPin</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

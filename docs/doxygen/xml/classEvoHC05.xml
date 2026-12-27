@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoHC05" kind="class" language="C++" prot="public">
+    <compoundname>EvoHC05</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEvoHC05_1a53b4b0ed71913218503990624c142591" prot="private" static="no" mutable="no">
+        <type>SoftwareSerial</type>
+        <definition>SoftwareSerial EvoHC05::_sw</definition>
+        <argsstring></argsstring>
+        <name>_sw</name>
+        <qualifiedname>EvoHC05::_sw</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="16" column="20" bodyfile="src/helper/EvoHC05.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoHC05_1a375a42beb3eb57857d6d92f875b5ba60" prot="private" static="no" mutable="no">
+        <type>HC05Mode</type>
+        <definition>HC05Mode EvoHC05::_mode</definition>
+        <argsstring></argsstring>
+        <name>_mode</name>
+        <qualifiedname>EvoHC05::_mode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="17" column="14" bodyfile="src/helper/EvoHC05.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoHC05_1a3161f0113b75b49db0b57f4c1aea323f" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoHC05::_pwr</definition>
+        <argsstring></argsstring>
+        <name>_pwr</name>
+        <qualifiedname>EvoHC05::_pwr</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="18" column="9" bodyfile="src/helper/EvoHC05.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoHC05_1a6362cf8192f0fb88ee6563ed57219dee" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoHC05::_reset</definition>
+        <argsstring></argsstring>
+        <name>_reset</name>
+        <qualifiedname>EvoHC05::_reset</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="18" column="15" bodyfile="src/helper/EvoHC05.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoHC05_1a168fa8582214cbbee1fade54d0236c72" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoHC05::_rx</definition>
+        <argsstring></argsstring>
+        <name>_rx</name>
+        <qualifiedname>EvoHC05::_rx</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="18" column="23" bodyfile="src/helper/EvoHC05.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoHC05_1a8122016c838891fb40aa9a70b7017f99" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoHC05::_tx</definition>
+        <argsstring></argsstring>
+        <name>_tx</name>
+        <qualifiedname>EvoHC05::_tx</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="18" column="28" bodyfile="src/helper/EvoHC05.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoHC05_1abc447cd8a5860de1a220def8cbe9dcad" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoHC05::_available</definition>
+        <argsstring></argsstring>
+        <name>_available</name>
+        <qualifiedname>EvoHC05::_available</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="19" column="10" bodyfile="src/helper/EvoHC05.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classEvoHC05_1a465f8ddf8d647808831d54f6c7cbed7e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoHC05::waitResponse</definition>
+        <argsstring>(const char *c)</argsstring>
+        <name>waitResponse</name>
+        <qualifiedname>EvoHC05::waitResponse</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="20" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoHC05_1af89f57386a82e745ec26aa3b1aa7cf4c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoHC05::EvoHC05</definition>
+        <argsstring>()</argsstring>
+        <name>EvoHC05</name>
+        <qualifiedname>EvoHC05::EvoHC05</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="23" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1a854d79687a18700fe1cb647780586898" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoHC05::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>EvoHC05::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="24" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1a3f14fc793663063ef442bd28c6fe6cc7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoHC05::setMode</definition>
+        <argsstring>(HC05Mode mode, int baud=38400)</argsstring>
+        <name>setMode</name>
+        <qualifiedname>EvoHC05::setMode</qualifiedname>
+        <param>
+          <type>HC05Mode</type>
+          <declname>mode</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>baud</declname>
+          <defval>38400</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="25" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1a0fa4d344c468688e6d8ce1c1f28dbf78" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoHC05::factorySettings</definition>
+        <argsstring>()</argsstring>
+        <name>factorySettings</name>
+        <qualifiedname>EvoHC05::factorySettings</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="26" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1a84be1c98ae21a228cb309356e53698c7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoHC05::setName</definition>
+        <argsstring>(const char *newName)</argsstring>
+        <name>setName</name>
+        <qualifiedname>EvoHC05::setName</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>newName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="27" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1a57c0c1b1b17de2f44bd37466f0e2d8cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoHC05::resetDevice</definition>
+        <argsstring>()</argsstring>
+        <name>resetDevice</name>
+        <qualifiedname>EvoHC05::resetDevice</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="28" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1a502dfec1c39b778397d30a7e08e18d25" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoHC05::setBaud</definition>
+        <argsstring>(int baud=115200)</argsstring>
+        <name>setBaud</name>
+        <qualifiedname>EvoHC05::setBaud</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>baud</declname>
+          <defval>115200</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="29" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoHC05_1ae8f05acf5b947b5b990abefc31483637" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoHC05::checkResponse</definition>
+        <argsstring>()</argsstring>
+        <name>checkResponse</name>
+        <qualifiedname>EvoHC05::checkResponse</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoHC05.h" line="30" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/EvoHC05.h" line="13" column="1" bodyfile="src/helper/EvoHC05.h" bodystart="14" bodyend="31"/>
+    <listofallmembers>
+      <member refid="classEvoHC05_1abc447cd8a5860de1a220def8cbe9dcad" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_available</name></member>
+      <member refid="classEvoHC05_1a375a42beb3eb57857d6d92f875b5ba60" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_mode</name></member>
+      <member refid="classEvoHC05_1a3161f0113b75b49db0b57f4c1aea323f" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_pwr</name></member>
+      <member refid="classEvoHC05_1a6362cf8192f0fb88ee6563ed57219dee" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_reset</name></member>
+      <member refid="classEvoHC05_1a168fa8582214cbbee1fade54d0236c72" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_rx</name></member>
+      <member refid="classEvoHC05_1a53b4b0ed71913218503990624c142591" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_sw</name></member>
+      <member refid="classEvoHC05_1a8122016c838891fb40aa9a70b7017f99" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>_tx</name></member>
+      <member refid="classEvoHC05_1a854d79687a18700fe1cb647780586898" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>begin</name></member>
+      <member refid="classEvoHC05_1ae8f05acf5b947b5b990abefc31483637" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>checkResponse</name></member>
+      <member refid="classEvoHC05_1af89f57386a82e745ec26aa3b1aa7cf4c" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>EvoHC05</name></member>
+      <member refid="classEvoHC05_1a0fa4d344c468688e6d8ce1c1f28dbf78" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>factorySettings</name></member>
+      <member refid="classEvoHC05_1a57c0c1b1b17de2f44bd37466f0e2d8cd" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>resetDevice</name></member>
+      <member refid="classEvoHC05_1a502dfec1c39b778397d30a7e08e18d25" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>setBaud</name></member>
+      <member refid="classEvoHC05_1a3f14fc793663063ef442bd28c6fe6cc7" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>setMode</name></member>
+      <member refid="classEvoHC05_1a84be1c98ae21a228cb309356e53698c7" prot="public" virt="non-virtual"><scope>EvoHC05</scope><name>setName</name></member>
+      <member refid="classEvoHC05_1a465f8ddf8d647808831d54f6c7cbed7e" prot="private" virt="non-virtual"><scope>EvoHC05</scope><name>waitResponse</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,1127 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Adafruit__TCS34725_8h" kind="file" language="C++">
+    <compoundname>Adafruit_TCS34725.h</compoundname>
+    <includes local="no">WProgram.h</includes>
+    <includes refid="Adafruit__I2CDevice_8h" local="yes">Adafruit_I2CDevice.h</includes>
+    <includedby refid="EvoRGBColorSensor_8h" local="yes">src/sensors/EvoRGBColorSensor.h</includedby>
+    <incdepgraph>
+      <node id="3">
+        <label>Adafruit_I2CDevice.h</label>
+        <link refid="Adafruit__I2CDevice_8h_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/helper/AdafruitSensors/Adafruit_TCS34725.h</label>
+        <link refid="Adafruit__TCS34725_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>Arduino.h</label>
+      </node>
+      <node id="2">
+        <label>WProgram.h</label>
+      </node>
+      <node id="5">
+        <label>Wire.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="4">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="3">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/helper/AdafruitSensors/Adafruit_TCS34725.h</label>
+        <link refid="Adafruit__TCS34725_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>src/robotics/EvoTrace.h</label>
+        <link refid="EvoTrace_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>src/sensors/EvoRGBColorSensor.h</label>
+        <link refid="EvoRGBColorSensor_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classAdafruit__TCS34725" prot="public">Adafruit_TCS34725</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a7820ab2667efabd476bda3a28ff7cbe9" prot="public" static="no">
+        <name>TCS34725_ADDRESS</name>
+        <initializer>(0x29)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>I2C address </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="44" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1aa4e9856c7955d7367d2c2033ca03264b" prot="public" static="no">
+        <name>TCS34725_COMMAND_BIT</name>
+        <initializer>(0x80)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Command bit </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="45" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a4b271fa23235341c55eb98adffdd4f7a" prot="public" static="no">
+        <name>TCS34725_ENABLE</name>
+        <initializer>(0x00)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Interrupt Enable register </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="46" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1ad589c19a96c99af1c12421ecee66688a" prot="public" static="no">
+        <name>TCS34725_ENABLE_AIEN</name>
+        <initializer>(0x10)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>RGBC Interrupt Enable </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="47" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a209b30023309f15afda8c660b4ccadcb" prot="public" static="no">
+        <name>TCS34725_ENABLE_WEN</name>
+        <initializer>  (0x08)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Wait Enable - Writing 1 activates the wait timer </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="48" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="48" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a4dc45331e4c66964e42b7a34885826e9" prot="public" static="no">
+        <name>TCS34725_ENABLE_AEN</name>
+        <initializer>  (0x02)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>RGBC Enable - Writing 1 actives the ADC, 0 disables it </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="50" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="50" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a46c6ff3346a6c8812360e59c5c93129d" prot="public" static="no">
+        <name>TCS34725_ENABLE_PON</name>
+        <initializer>  (0x01)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Power on - Writing 1 activates the internal oscillator, 0 \ disables it </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="52" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="52" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a332a464ad0530ae4ec2231d5b92df568" prot="public" static="no">
+        <name>TCS34725_ATIME</name>
+        <initializer>(0x01)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Integration time </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="55" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a89631b3c7010889b2d798e7caeaf6f84" prot="public" static="no">
+        <name>TCS34725_WTIME</name>
+        <initializer>  (0x03)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Wait time (if TCS34725_ENABLE_WEN is asserted) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="56" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="56" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a99eb040eb4bdaef6bdfe8c2eff90e62a" prot="public" static="no">
+        <name>TCS34725_WTIME_2_4MS</name>
+        <initializer>(0xFF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>WLONG0 = 2.4ms WLONG1 = 0.029s </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="58" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a852206e9c410200fa6e618e1f6efb5c0" prot="public" static="no">
+        <name>TCS34725_WTIME_204MS</name>
+        <initializer>(0xAB)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>WLONG0 = 204ms WLONG1 = 2.45s <linebreak/>
+ </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="59" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1aac5f024048a6993e234597aa4f04ed25" prot="public" static="no">
+        <name>TCS34725_WTIME_614MS</name>
+        <initializer>(0x00)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>WLONG0 = 614ms WLONG1 = 7.4s <linebreak/>
+ </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="60" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a812a6b70e426eb2bc072443a0e97be79" prot="public" static="no">
+        <name>TCS34725_AILTL</name>
+        <initializer>  (0x04)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear channel lower interrupt threshold (lower byte) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="61" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="61" bodyend="62"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1aca95754e606e077a4fe1a593587ec9d1" prot="public" static="no">
+        <name>TCS34725_AILTH</name>
+        <initializer>  (0x05)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear channel lower interrupt threshold (higher byte) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="63" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="63" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a90394c2cb410c6ed55a24a645e4ace22" prot="public" static="no">
+        <name>TCS34725_AIHTL</name>
+        <initializer>  (0x06)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear channel upper interrupt threshold (lower byte) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="65" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="65" bodyend="66"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a02b11b66d2ccffa9ff045a98843ac12c" prot="public" static="no">
+        <name>TCS34725_AIHTH</name>
+        <initializer>  (0x07)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear channel upper interrupt threshold (higher byte) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="67" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="67" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a3b2a67519a2ef9f2a9bd52e067812ead" prot="public" static="no">
+        <name>TCS34725_PERS</name>
+        <initializer>  (0x0C)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Persistence register - basic SW filtering mechanism for \ interrupts </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="69" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="69" bodyend="71"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a670024a01d90851a2aaa1a1db05f2af8" prot="public" static="no">
+        <name>TCS34725_PERS_NONE</name>
+        <initializer>  (0b0000)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Every RGBC cycle generates an interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="72" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="72" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a3efa7444ea68341e8647d4fbbf6620e0" prot="public" static="no">
+        <name>TCS34725_PERS_1_CYCLE</name>
+        <initializer>  (0b0001)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>1 clean channel value outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="74" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="74" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a105016c7f28963fe263da872a8059760" prot="public" static="no">
+        <name>TCS34725_PERS_2_CYCLE</name>
+        <initializer>  (0b0010)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>2 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="77" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="77" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1ab25ae03a198bb4074ba21baf7f8df401" prot="public" static="no">
+        <name>TCS34725_PERS_3_CYCLE</name>
+        <initializer>  (0b0011)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>3 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="80" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="80" bodyend="82"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a1cfcb9793864b3a0bb310e4c3f8618ec" prot="public" static="no">
+        <name>TCS34725_PERS_5_CYCLE</name>
+        <initializer>  (0b0100)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>5 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="83" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="83" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a830a13685ca7c9f45149ef677b518615" prot="public" static="no">
+        <name>TCS34725_PERS_10_CYCLE</name>
+        <initializer>  (0b0101)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>10 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="86" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="86" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a564df61242a7e7955315511a7aa28929" prot="public" static="no">
+        <name>TCS34725_PERS_15_CYCLE</name>
+        <initializer>  (0b0110)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>15 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="89" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="89" bodyend="91"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a1abd1ca921bb1f81552c5591edd95396" prot="public" static="no">
+        <name>TCS34725_PERS_20_CYCLE</name>
+        <initializer>  (0b0111)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>20 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="92" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="92" bodyend="94"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1ac8ebbb562c632f0bc621fbd9bbfee7f0" prot="public" static="no">
+        <name>TCS34725_PERS_25_CYCLE</name>
+        <initializer>  (0b1000)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>25 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="95" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="95" bodyend="97"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1ab6a0a484aca2aebe62d024b7aa89ed8d" prot="public" static="no">
+        <name>TCS34725_PERS_30_CYCLE</name>
+        <initializer>  (0b1001)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>30 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="98" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="98" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a8be48489cf16787e6e28c3e1dc9c538f" prot="public" static="no">
+        <name>TCS34725_PERS_35_CYCLE</name>
+        <initializer>  (0b1010)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>35 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="101" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="101" bodyend="103"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a17c2ee77786279d87dd9d8459e8e325e" prot="public" static="no">
+        <name>TCS34725_PERS_40_CYCLE</name>
+        <initializer>  (0b1011)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>40 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="104" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="104" bodyend="106"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a2761695ab430a7c9fba79763557e9b0c" prot="public" static="no">
+        <name>TCS34725_PERS_45_CYCLE</name>
+        <initializer>  (0b1100)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>45 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="107" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="107" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a3618a2be1a817ee6e9b9639c82d3701d" prot="public" static="no">
+        <name>TCS34725_PERS_50_CYCLE</name>
+        <initializer>  (0b1101)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>50 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="110" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="110" bodyend="112"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a8a0ca3b095615b24e3513e9ed13f499f" prot="public" static="no">
+        <name>TCS34725_PERS_55_CYCLE</name>
+        <initializer>  (0b1110)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>55 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="113" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="113" bodyend="115"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a8eb802c97382c1081d404f882cb104ba" prot="public" static="no">
+        <name>TCS34725_PERS_60_CYCLE</name>
+        <initializer>  (0b1111)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>60 clean channel values outside threshold range generates an \ interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="116" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="116" bodyend="118"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a8050d6c38b6335f8c6bb8416d159e0fe" prot="public" static="no">
+        <name>TCS34725_CONFIG</name>
+        <initializer>(0x0D)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configuration </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="119" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1aeb6706e7d362f22839b3443079becb4e" prot="public" static="no">
+        <name>TCS34725_CONFIG_WLONG</name>
+        <initializer>  (0x02)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Choose between short and long (12x) wait times via \ TCS34725_WTIME </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="120" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="120" bodyend="122"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a335dbac4ec1ad158bc2039eb5e49bc3a" prot="public" static="no">
+        <name>TCS34725_CONTROL</name>
+        <initializer>(0x0F)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Set the gain level for the sensor </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="123" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1ab6f02e62481ae653904052301d26eac0" prot="public" static="no">
+        <name>TCS34725_ID</name>
+        <initializer>  (0x12)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>0x44 = TCS34721/TCS34725, 0x4D = TCS34723/TCS34727 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="124" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="124" bodyend="125"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1acac8639cc7a6e932589afe12f40d3e6c" prot="public" static="no">
+        <name>TCS34725_STATUS</name>
+        <initializer>(0x13)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Device status </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="126" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="126" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a09b51042d2db538ad9278e2374184a4b" prot="public" static="no">
+        <name>TCS34725_STATUS_AINT</name>
+        <initializer>(0x10)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>RGBC Clean channel interrupt </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="127" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1af7f25bd92553a1c3d3a36a8f2517ea59" prot="public" static="no">
+        <name>TCS34725_STATUS_AVALID</name>
+        <initializer>  (0x01)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Indicates that the RGBC channels have completed an integration \ cycle </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="128" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="128" bodyend="130"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a063cb8f10d6c3b5f30ea98924d69e45a" prot="public" static="no">
+        <name>TCS34725_CDATAL</name>
+        <initializer>(0x14)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear channel data low byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="131" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="131" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1ac68f4c2781270358f82c5ede74664d4d" prot="public" static="no">
+        <name>TCS34725_CDATAH</name>
+        <initializer>(0x15)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear channel data high byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="132" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a57a87db114b057552e3e5c4e9a26603b" prot="public" static="no">
+        <name>TCS34725_RDATAL</name>
+        <initializer>(0x16)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Red channel data low byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="133" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a20c5afede72eb2e717a388a7d2ef9b9b" prot="public" static="no">
+        <name>TCS34725_RDATAH</name>
+        <initializer>(0x17)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Red channel data high byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="134" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a746a5ef3a2f6efcddb4873d9460d2ac5" prot="public" static="no">
+        <name>TCS34725_GDATAL</name>
+        <initializer>(0x18)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Green channel data low byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="135" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a672ecdee1669a687e3ba3d6bcca9313c" prot="public" static="no">
+        <name>TCS34725_GDATAH</name>
+        <initializer>(0x19)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Green channel data high byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="136" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a78b7d8fa35b6e637f47b96effd89eed6" prot="public" static="no">
+        <name>TCS34725_BDATAL</name>
+        <initializer>(0x1A)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Blue channel data low byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="137" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a5a1f65ce95dddea60cc5b56e32613a6f" prot="public" static="no">
+        <name>TCS34725_BDATAH</name>
+        <initializer>(0x1B)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Blue channel data high byte </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="138" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1aa54c5952f64643a186797f9645de84c2" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_2_4MS</name>
+        <initializer>  (0xFF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Integration time settings for TCS34725 2.4ms - 1 cycle - Max Count: 1024 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="145" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="145" bodyend="146"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a868140413e70ed3ea43ea97654db41d3" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_24MS</name>
+        <initializer>  (0xF6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>24.0ms - 10 cycles - Max Count: 10240 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="147" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="147" bodyend="148"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1abd43e4a1779759d5cb024aa1a897e5e8" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_50MS</name>
+        <initializer>  (0xEB)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>50.4ms - 21 cycles - Max Count: 21504 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="149" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="149" bodyend="150"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1acbb51ede98d28b1ebd499b09989735b9" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_60MS</name>
+        <initializer>  (0xE7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>60.0ms - 25 cycles - Max Count: 25700 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="151" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="151" bodyend="152"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a499c3b7394439fa5b1da919657d7fff2" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_101MS</name>
+        <initializer>  (0xD6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>100.8ms - 42 cycles - Max Count: 43008 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="153" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="153" bodyend="154"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a22e0190a81c857ba5562ca3734789684" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_120MS</name>
+        <initializer>  (0xCE)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>120.0ms - 50 cycles - Max Count: 51200 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="155" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="155" bodyend="156"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a503e85a99d850f20d9125b21795d7b8d" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_154MS</name>
+        <initializer>  (0xC0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>153.6ms - 64 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="157" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="157" bodyend="158"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a0e45a7e7ca7666c245b02e1f37d0ab50" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_180MS</name>
+        <initializer>  (0xB5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>180.0ms - 75 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="159" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="159" bodyend="160"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a7346026d795e08be93bcd19ce6ccfc64" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_199MS</name>
+        <initializer>  (0xAD)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>199.2ms - 83 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="161" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="161" bodyend="162"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a332a01d71eb87df043325f55a96ccdf1" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_240MS</name>
+        <initializer>  (0x9C)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>240.0ms - 100 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="163" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="163" bodyend="164"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a26f4df50f18e654ed331e2fa1c86d60f" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_300MS</name>
+        <initializer>  (0x83)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>300.0ms - 125 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="165" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="165" bodyend="166"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1aa62308e5642a707292f795e76fbd3696" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_360MS</name>
+        <initializer>  (0x6A)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>360.0ms - 150 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="167" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="167" bodyend="168"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a48c6e62b105775fed1663e3e8ca8a225" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_401MS</name>
+        <initializer>  (0x59)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>400.8ms - 167 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="169" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="169" bodyend="170"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a06ffa0a545c56a49e008df398a4c248a" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_420MS</name>
+        <initializer>  (0x51)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>420.0ms - 175 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="171" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="171" bodyend="172"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1acd5766b716d8d0fe23e56c415d856ba1" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_480MS</name>
+        <initializer>  (0x38)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>480.0ms - 200 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="173" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="173" bodyend="174"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a09ee9a51e1565bf249681c0b341cfa23" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_499MS</name>
+        <initializer>  (0x30)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>499.2ms - 208 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="175" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="175" bodyend="176"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a61e178db3fe7852110811e4e0ea4073f" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_540MS</name>
+        <initializer>  (0x1F)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>540.0ms - 225 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="177" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="177" bodyend="178"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a9759386df91d398c2c22ccb4e47a8f31" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_600MS</name>
+        <initializer>  (0x06)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>600.0ms - 250 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="179" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="179" bodyend="180"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__TCS34725_8h_1a2313318adb638b1afc138101a40a3000" prot="public" static="no">
+        <name>TCS34725_INTEGRATIONTIME_614MS</name>
+        <initializer>  (0x00)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>614.4ms - 256 cycles - Max Count: 65535 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="181" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="181" bodyend="182"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" prot="public" static="no" strong="no">
+        <type></type>
+        <name>tcs34725Gain_t</name>
+        <enumvalue id="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae1a2aedc525bdbeefa83efdf1e6bdafa" prot="public">
+          <name>TCS34725_GAIN_1X</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>No gain <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa7eaf813dc033e329c4bdfd734b951173" prot="public">
+          <name>TCS34725_GAIN_4X</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>4x gain <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa37aab110f44b616201e0ee394185d8ed" prot="public">
+          <name>TCS34725_GAIN_16X</name>
+          <initializer>= 0x02</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>16x gain </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae7f16a807c8143751b8c33ae00e0fc80" prot="public">
+          <name>TCS34725_GAIN_60X</name>
+          <initializer>= 0x03</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>60x gain </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Gain settings for TCS34725 <linebreak/>
+ </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="185" column="1" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="186" bodyend="191"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Software License Agreement (BSD License)</para>
+<para>Copyright (c) 2013, Adafruit Industries All rights reserved.</para>
+<para>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:<orderedlist>
+<listitem><para>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.</para>
+</listitem><listitem><para>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.</para>
+</listitem><listitem><para>Neither the name of the copyright holders nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.</para>
+</listitem></orderedlist>
+</para>
+<para>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS &apos;&apos;AS IS&apos;&apos; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TCS34725_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TCS34725_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>ARDUINO<sp/>&gt;=<sp/>100</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;Arduino.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;WProgram.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Adafruit_I2CDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Adafruit__TCS34725_8h_1a7820ab2667efabd476bda3a28ff7cbe9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ADDRESS<sp/>(0x29)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Adafruit__TCS34725_8h_1aa4e9856c7955d7367d2c2033ca03264b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_COMMAND_BIT<sp/>(0x80)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="Adafruit__TCS34725_8h_1a4b271fa23235341c55eb98adffdd4f7a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ENABLE<sp/>(0x00)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Adafruit__TCS34725_8h_1ad589c19a96c99af1c12421ecee66688a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ENABLE_AIEN<sp/>(0x10)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ENABLE_WEN<sp/>\</highlight></codeline>
+<codeline lineno="49" refid="Adafruit__TCS34725_8h_1a209b30023309f15afda8c660b4ccadcb" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x08)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ENABLE_AEN<sp/>\</highlight></codeline>
+<codeline lineno="51" refid="Adafruit__TCS34725_8h_1a4dc45331e4c66964e42b7a34885826e9" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x02)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ENABLE_PON<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="53"><highlight class="preprocessor"><sp/><sp/>(0x01)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="Adafruit__TCS34725_8h_1a332a464ad0530ae4ec2231d5b92df568" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ATIME<sp/>(0x01)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_WTIME<sp/>\</highlight></codeline>
+<codeline lineno="57" refid="Adafruit__TCS34725_8h_1a89631b3c7010889b2d798e7caeaf6f84" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x03)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="Adafruit__TCS34725_8h_1a99eb040eb4bdaef6bdfe8c2eff90e62a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_WTIME_2_4MS<sp/>(0xFF)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="Adafruit__TCS34725_8h_1a852206e9c410200fa6e618e1f6efb5c0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_WTIME_204MS<sp/>(0xAB)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Adafruit__TCS34725_8h_1aac5f024048a6993e234597aa4f04ed25" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_WTIME_614MS<sp/>(0x00)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_AILTL<sp/>\</highlight></codeline>
+<codeline lineno="62" refid="Adafruit__TCS34725_8h_1a812a6b70e426eb2bc072443a0e97be79" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x04)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_AILTH<sp/>\</highlight></codeline>
+<codeline lineno="64" refid="Adafruit__TCS34725_8h_1aca95754e606e077a4fe1a593587ec9d1" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x05)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_AIHTL<sp/>\</highlight></codeline>
+<codeline lineno="66" refid="Adafruit__TCS34725_8h_1a90394c2cb410c6ed55a24a645e4ace22" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x06)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_AIHTH<sp/>\</highlight></codeline>
+<codeline lineno="68" refid="Adafruit__TCS34725_8h_1a02b11b66d2ccffa9ff045a98843ac12c" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x07)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="70"><highlight class="preprocessor"><sp/><sp/>(0x0C)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_NONE<sp/>\</highlight></codeline>
+<codeline lineno="73" refid="Adafruit__TCS34725_8h_1a670024a01d90851a2aaa1a1db05f2af8" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0b0000)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_1_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="75"><highlight class="preprocessor"><sp/><sp/>(0b0001)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_2_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="78"><highlight class="preprocessor"><sp/><sp/>(0b0010)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_3_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="81"><highlight class="preprocessor"><sp/><sp/>(0b0011)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_5_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="84"><highlight class="preprocessor"><sp/><sp/>(0b0100)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_10_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="87"><highlight class="preprocessor"><sp/><sp/>(0b0101)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_15_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="90"><highlight class="preprocessor"><sp/><sp/>(0b0110)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_20_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="93"><highlight class="preprocessor"><sp/><sp/>(0b0111)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_25_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="96"><highlight class="preprocessor"><sp/><sp/>(0b1000)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_30_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="99"><highlight class="preprocessor"><sp/><sp/>(0b1001)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_35_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="102"><highlight class="preprocessor"><sp/><sp/>(0b1010)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_40_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="105"><highlight class="preprocessor"><sp/><sp/>(0b1011)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_45_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="108"><highlight class="preprocessor"><sp/><sp/>(0b1100)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_50_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="111"><highlight class="preprocessor"><sp/><sp/>(0b1101)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_55_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="114"><highlight class="preprocessor"><sp/><sp/>(0b1110)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_PERS_60_CYCLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="117"><highlight class="preprocessor"><sp/><sp/>(0b1111)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="Adafruit__TCS34725_8h_1a8050d6c38b6335f8c6bb8416d159e0fe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_CONFIG<sp/>(0x0D)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_CONFIG_WLONG<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="121"><highlight class="preprocessor"><sp/><sp/>(0x02)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="Adafruit__TCS34725_8h_1a335dbac4ec1ad158bc2039eb5e49bc3a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_CONTROL<sp/>(0x0F)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_ID<sp/>\</highlight></codeline>
+<codeline lineno="125" refid="Adafruit__TCS34725_8h_1ab6f02e62481ae653904052301d26eac0" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x12)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="Adafruit__TCS34725_8h_1acac8639cc7a6e932589afe12f40d3e6c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_STATUS<sp/>(0x13)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="Adafruit__TCS34725_8h_1a09b51042d2db538ad9278e2374184a4b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_STATUS_AINT<sp/>(0x10)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_STATUS_AVALID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="129"><highlight class="preprocessor"><sp/><sp/>(0x01)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="Adafruit__TCS34725_8h_1a063cb8f10d6c3b5f30ea98924d69e45a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_CDATAL<sp/>(0x14)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="Adafruit__TCS34725_8h_1ac68f4c2781270358f82c5ede74664d4d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_CDATAH<sp/>(0x15)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="Adafruit__TCS34725_8h_1a57a87db114b057552e3e5c4e9a26603b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_RDATAL<sp/>(0x16)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="Adafruit__TCS34725_8h_1a20c5afede72eb2e717a388a7d2ef9b9b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_RDATAH<sp/>(0x17)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="Adafruit__TCS34725_8h_1a746a5ef3a2f6efcddb4873d9460d2ac5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_GDATAL<sp/>(0x18)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="Adafruit__TCS34725_8h_1a672ecdee1669a687e3ba3d6bcca9313c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_GDATAH<sp/>(0x19)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="Adafruit__TCS34725_8h_1a78b7d8fa35b6e637f47b96effd89eed6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_BDATAL<sp/>(0x1A)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="Adafruit__TCS34725_8h_1a5a1f65ce95dddea60cc5b56e32613a6f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_BDATAH<sp/>(0x1B)<sp/></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="142"><highlight class="comment"><sp/>*<sp/>60-Hz<sp/>period:<sp/>16.67ms,<sp/>50-Hz<sp/>period:<sp/>20ms</highlight></codeline>
+<codeline lineno="143"><highlight class="comment"><sp/>*<sp/>100ms<sp/>is<sp/>evenly<sp/>divisible<sp/>by<sp/>50Hz<sp/>periods<sp/>and<sp/>by<sp/>60Hz<sp/>periods</highlight></codeline>
+<codeline lineno="144"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_2_4MS<sp/>\</highlight></codeline>
+<codeline lineno="146" refid="Adafruit__TCS34725_8h_1aa54c5952f64643a186797f9645de84c2" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xFF)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_24MS<sp/>\</highlight></codeline>
+<codeline lineno="148" refid="Adafruit__TCS34725_8h_1a868140413e70ed3ea43ea97654db41d3" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xF6)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_50MS<sp/>\</highlight></codeline>
+<codeline lineno="150" refid="Adafruit__TCS34725_8h_1abd43e4a1779759d5cb024aa1a897e5e8" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xEB)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_60MS<sp/>\</highlight></codeline>
+<codeline lineno="152" refid="Adafruit__TCS34725_8h_1acbb51ede98d28b1ebd499b09989735b9" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xE7)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_101MS<sp/>\</highlight></codeline>
+<codeline lineno="154" refid="Adafruit__TCS34725_8h_1a499c3b7394439fa5b1da919657d7fff2" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xD6)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_120MS<sp/>\</highlight></codeline>
+<codeline lineno="156" refid="Adafruit__TCS34725_8h_1a22e0190a81c857ba5562ca3734789684" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xCE)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_154MS<sp/>\</highlight></codeline>
+<codeline lineno="158" refid="Adafruit__TCS34725_8h_1a503e85a99d850f20d9125b21795d7b8d" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xC0)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_180MS<sp/>\</highlight></codeline>
+<codeline lineno="160" refid="Adafruit__TCS34725_8h_1a0e45a7e7ca7666c245b02e1f37d0ab50" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xB5)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_199MS<sp/>\</highlight></codeline>
+<codeline lineno="162" refid="Adafruit__TCS34725_8h_1a7346026d795e08be93bcd19ce6ccfc64" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0xAD)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_240MS<sp/>\</highlight></codeline>
+<codeline lineno="164" refid="Adafruit__TCS34725_8h_1a332a01d71eb87df043325f55a96ccdf1" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x9C)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_300MS<sp/>\</highlight></codeline>
+<codeline lineno="166" refid="Adafruit__TCS34725_8h_1a26f4df50f18e654ed331e2fa1c86d60f" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x83)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_360MS<sp/>\</highlight></codeline>
+<codeline lineno="168" refid="Adafruit__TCS34725_8h_1aa62308e5642a707292f795e76fbd3696" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x6A)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_401MS<sp/>\</highlight></codeline>
+<codeline lineno="170" refid="Adafruit__TCS34725_8h_1a48c6e62b105775fed1663e3e8ca8a225" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x59)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_420MS<sp/>\</highlight></codeline>
+<codeline lineno="172" refid="Adafruit__TCS34725_8h_1a06ffa0a545c56a49e008df398a4c248a" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x51)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_480MS<sp/>\</highlight></codeline>
+<codeline lineno="174" refid="Adafruit__TCS34725_8h_1acd5766b716d8d0fe23e56c415d856ba1" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x38)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_499MS<sp/>\</highlight></codeline>
+<codeline lineno="176" refid="Adafruit__TCS34725_8h_1a09ee9a51e1565bf249681c0b341cfa23" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x30)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_540MS<sp/>\</highlight></codeline>
+<codeline lineno="178" refid="Adafruit__TCS34725_8h_1a61e178db3fe7852110811e4e0ea4073f" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x1F)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_600MS<sp/>\</highlight></codeline>
+<codeline lineno="180" refid="Adafruit__TCS34725_8h_1a9759386df91d398c2c22ccb4e47a8f31" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x06)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TCS34725_INTEGRATIONTIME_614MS<sp/>\</highlight></codeline>
+<codeline lineno="182" refid="Adafruit__TCS34725_8h_1a2313318adb638b1afc138101a40a3000" refkind="member"><highlight class="preprocessor"><sp/><sp/>(0x00)<sp/></highlight></codeline>
+<codeline lineno="185" refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="187" refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae1a2aedc525bdbeefa83efdf1e6bdafa" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae1a2aedc525bdbeefa83efdf1e6bdafa" kindref="member">TCS34725_GAIN_1X</ref><sp/>=<sp/>0x00,<sp/><sp/></highlight></codeline>
+<codeline lineno="188" refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa7eaf813dc033e329c4bdfd734b951173" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa7eaf813dc033e329c4bdfd734b951173" kindref="member">TCS34725_GAIN_4X</ref><sp/>=<sp/>0x01,<sp/><sp/></highlight></codeline>
+<codeline lineno="189" refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa37aab110f44b616201e0ee394185d8ed" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa37aab110f44b616201e0ee394185d8ed" kindref="member">TCS34725_GAIN_16X</ref><sp/>=<sp/>0x02,<sp/></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae7f16a807c8143751b8c33ae00e0fc80" kindref="member">TCS34725_GAIN_60X</ref><sp/>=<sp/>0x03<sp/><sp/></highlight></codeline>
+<codeline lineno="191" refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae7f16a807c8143751b8c33ae00e0fc80" refkind="member"><highlight class="normal">}<sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref>;</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197" refid="classAdafruit__TCS34725" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classAdafruit__TCS34725" kindref="compound">Adafruit_TCS34725</ref></highlight></codeline>
+<codeline lineno="198"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><ref refid="classAdafruit__TCS34725" kindref="compound">Adafruit_TCS34725</ref>(uint8_t<sp/>=<sp/><ref refid="Adafruit__TCS34725_8h_1aa54c5952f64643a186797f9645de84c2" kindref="member">TCS34725_INTEGRATIONTIME_2_4MS</ref>,</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref><sp/>=<sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae1a2aedc525bdbeefa83efdf1e6bdafa" kindref="member">TCS34725_GAIN_1X</ref>);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>begin(uint8_t<sp/>addr<sp/>=<sp/><ref refid="Adafruit__TCS34725_8h_1a7820ab2667efabd476bda3a28ff7cbe9" kindref="member">TCS34725_ADDRESS</ref>,<sp/>TwoWire<sp/>*theWire<sp/>=<sp/>&amp;Wire);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>init();</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setIntegrationTime(uint8_t<sp/>it);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setGain(<ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref><sp/>gain);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>getRawData(uint16_t<sp/>*r,<sp/>uint16_t<sp/>*g,<sp/>uint16_t<sp/>*b,<sp/>uint16_t<sp/>*c);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>getRGB(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*r,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*g,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*b);</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>getRawDataOneShot(uint16_t<sp/>*r,<sp/>uint16_t<sp/>*g,<sp/>uint16_t<sp/>*b,<sp/>uint16_t<sp/>*c);</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/>uint16_t<sp/>calculateColorTemperature(uint16_t<sp/>r,<sp/>uint16_t<sp/>g,<sp/>uint16_t<sp/>b);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/>uint16_t<sp/>calculateColorTemperature_dn40(uint16_t<sp/>r,<sp/>uint16_t<sp/>g,<sp/>uint16_t<sp/>b,</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint16_t<sp/>c);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/>uint16_t<sp/>calculateLux(uint16_t<sp/>r,<sp/>uint16_t<sp/>g,<sp/>uint16_t<sp/>b);</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>write8(uint8_t<sp/>reg,<sp/>uint8_t<sp/>value);</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/>uint8_t<sp/>read8(uint8_t<sp/>reg);</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/>uint16_t<sp/>read16(uint8_t<sp/>reg);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setInterrupt(</highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>flag);</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>clearInterrupt();</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setIntLimits(uint16_t<sp/>l,<sp/>uint16_t<sp/>h);</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>enable();</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>disable();</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><ref refid="classAdafruit__I2CDevice" kindref="compound">Adafruit_I2CDevice</ref><sp/>*i2c_dev<sp/>=<sp/>NULL;<sp/></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>_tcs34725Initialised;</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref><sp/>_tcs34725Gain;</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/>uint8_t<sp/>_tcs34725IntegrationTime;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h"/>
+  </compounddef>
+</doxygen>

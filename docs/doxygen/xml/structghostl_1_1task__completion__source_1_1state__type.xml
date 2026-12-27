@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1task__completion__source_1_1state__type" kind="struct" language="C++" prot="private" final="yes">
+    <compoundname>ghostl::task_completion_source::state_type</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structghostl_1_1task__completion__source_1_1state__type_1a40f5ceca42e12910959b4ac3cdc4d31f" prot="public" static="no" mutable="no">
+        <type>std::atomic&lt; bool &gt;</type>
+        <definition>std::atomic&lt;bool&gt; ghostl::task_completion_source&lt; T &gt;::state_type::is_set</definition>
+        <argsstring></argsstring>
+        <name>is_set</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::is_set</qualifiedname>
+        <initializer>{false}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="82" column="40" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="82" bodyend="82"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1task__completion__source_1_1state__type_1a3e8d5a0d1b8657289a02f5e414f3874f" prot="public" static="no" mutable="no">
+        <type>std::atomic&lt; bool &gt;</type>
+        <definition>std::atomic&lt;bool&gt; ghostl::task_completion_source&lt; T &gt;::state_type::ready</definition>
+        <argsstring></argsstring>
+        <name>ready</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::ready</qualifiedname>
+        <initializer>{false}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="83" column="40" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="83" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1task__completion__source_1_1state__type_1a100058cf935992c20dff183e58ea6319" prot="public" static="no" mutable="no">
+        <type>std::atomic&lt; std::coroutine_handle&lt;&gt; &gt;</type>
+        <definition>std::atomic&lt;std::coroutine_handle&lt;&gt; &gt; ghostl::task_completion_source&lt; T &gt;::state_type::coroutine</definition>
+        <argsstring></argsstring>
+        <name>coroutine</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::coroutine</qualifiedname>
+        <initializer>{nullptr}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="84" column="21" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1task__completion__source_1_1state__type_1aa88359d075bb768e360a15dffc8898ed" prot="public" static="no" mutable="no">
+        <type>std::shared_ptr&lt; T &gt;</type>
+        <definition>std::shared_ptr&lt;T&gt; ghostl::task_completion_source&lt; T &gt;::state_type::value</definition>
+        <argsstring></argsstring>
+        <name>value</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::value</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="85" column="43" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1state__type_1aab2fd9893e9af239e3b54001fc65f306" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::state_type::state_type</definition>
+        <argsstring>()</argsstring>
+        <name>state_type</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::state_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="77" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="77" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1state__type_1ac4283d62a964d367ab4379c9b7370cdf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::state_type::state_type</definition>
+        <argsstring>(const state_type &amp;)=delete</argsstring>
+        <name>state_type</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::state_type</qualifiedname>
+        <param>
+          <type>const state_type &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="78" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1state__type_1a07a170ef27b6dac774d8e9d4c7775fb5" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::state_type::state_type</definition>
+        <argsstring>(state_type &amp;&amp;other) noexcept=delete</argsstring>
+        <name>state_type</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::state_type</qualifiedname>
+        <param>
+          <type>state_type &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="79" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1state__type_1a63d05528a1a2a4e777a654e0f03cbf03" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; T &gt;::state_type::operator=</definition>
+        <argsstring>(const state_type &amp;) -&gt; state_type &amp;=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::operator=</qualifiedname>
+        <param>
+          <type>const state_type &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="80" column="46"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1state__type_1ab435af80ad17b74df61db50f06a6dccb" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; T &gt;::state_type::operator=</definition>
+        <argsstring>(state_type &amp;&amp;other) noexcept -&gt; state_type &amp;=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::task_completion_source::state_type::operator=</qualifiedname>
+        <param>
+          <type>state_type &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="81" column="46"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="75" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="76" bodyend="86"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1a100058cf935992c20dff183e58ea6319" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>coroutine</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1a40f5ceca42e12910959b4ac3cdc4d31f" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>is_set</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1a63d05528a1a2a4e777a654e0f03cbf03" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1ab435af80ad17b74df61db50f06a6dccb" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1a3e8d5a0d1b8657289a02f5e414f3874f" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>ready</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1aab2fd9893e9af239e3b54001fc65f306" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>state_type</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1ac4283d62a964d367ab4379c9b7370cdf" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>state_type</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1a07a170ef27b6dac774d8e9d4c7775fb5" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>state_type</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1state__type_1aa88359d075bb768e360a15dffc8898ed" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::state_type</scope><name>value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1async__queue" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::async_queue</compoundname>
+    <basecompoundref prot="private" virt="non-virtual">ghostl::lfllist&lt; void, lfllist_allocator&lt; detail::lfllist_node_type&lt; void &gt;, 128 &gt; &gt;</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+        <defval>void</defval>
+      </param>
+      <param>
+        <type>size_t</type>
+        <declname>CAPACITY</declname>
+        <defname>CAPACITY</defname>
+        <defval>128</defval>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="structghostl_1_1async__queue_1ab9b1399c4167fb4308575959ab136967" prot="public" static="no">
+        <type>lfllist&lt; T, lfllist_allocator&lt; detail::lfllist_node_type&lt; T &gt;, CAPACITY &gt; &gt;</type>
+        <definition>using ghostl::async_queue&lt; T, CAPACITY &gt;::lfllist_type =  lfllist&lt;T, lfllist_allocator&lt;detail::lfllist_node_type&lt;T&gt;, CAPACITY&gt; &gt;</definition>
+        <argsstring></argsstring>
+        <name>lfllist_type</name>
+        <qualifiedname>ghostl::async_queue::lfllist_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="31" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1async__queue_1aa9b596d9fcaab1f5174f853515da53a5" prot="private" static="no" mutable="no">
+        <type>ghostl::lfllist&lt; task_completion_source&lt;&gt;, lfllist_allocator&lt; detail::lfllist_node_type&lt; task_completion_source&lt;&gt; &gt;, CAPACITY &gt; &gt;</type>
+        <definition>ghostl::lfllist&lt;task_completion_source&lt;&gt;, lfllist_allocator&lt;detail::lfllist_node_type&lt;task_completion_source&lt;&gt; &gt;, CAPACITY&gt; &gt; ghostl::async_queue&lt; T, CAPACITY &gt;::tcs_queue</definition>
+        <argsstring></argsstring>
+        <name>tcs_queue</name>
+        <qualifiedname>ghostl::async_queue::tcs_queue</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="90" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1async__queue_1a329a558a9c5ccc2517b8cc6a5d2968f3" prot="private" static="no" mutable="no">
+        <type>std::atomic&lt; typename decltype(tcs_queue)::node_type * &gt;</type>
+        <definition>std::atomic&lt;typename decltype(tcs_queue)::node_type*&gt; ghostl::async_queue&lt; T, CAPACITY &gt;::cur_tcs</definition>
+        <argsstring></argsstring>
+        <name>cur_tcs</name>
+        <qualifiedname>ghostl::async_queue::cur_tcs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="91" column="21" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1async__queue_1adfca0de879c9d243342b0bc66b802cd1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::async_queue&lt; T, CAPACITY &gt;::async_queue</definition>
+        <argsstring>()</argsstring>
+        <name>async_queue</name>
+        <qualifiedname>ghostl::async_queue::async_queue</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="33" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="33" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1a0fc9424a640e6eb3c18b2eb8066cf7f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::async_queue&lt; T, CAPACITY &gt;::async_queue</definition>
+        <argsstring>(const async_queue &amp;)=delete</argsstring>
+        <name>async_queue</name>
+        <qualifiedname>ghostl::async_queue::async_queue</qualifiedname>
+        <param>
+          <type>const async_queue &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="37" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1a6639caf0b60d286155c6a3768a47ed86" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::async_queue&lt; T, CAPACITY &gt;::async_queue</definition>
+        <argsstring>(async_queue &amp;&amp;)=delete</argsstring>
+        <name>async_queue</name>
+        <qualifiedname>ghostl::async_queue::async_queue</qualifiedname>
+        <param>
+          <type>async_queue &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="38" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1aebf168b5a731fff2c5c590276bfaf73d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::async_queue&lt; T, CAPACITY &gt;::operator=</definition>
+        <argsstring>(const async_queue &amp;) -&gt; async_queue &amp;=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::async_queue::operator=</qualifiedname>
+        <param>
+          <type>const async_queue &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="39" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1aa5908a06f97f40ed354fa3a6870f067e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::async_queue&lt; T, CAPACITY &gt;::operator=</definition>
+        <argsstring>(async_queue &amp;&amp;) -&gt; async_queue &amp;=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::async_queue::operator=</qualifiedname>
+        <param>
+          <type>async_queue &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="40" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1aae95ea8e9033bd2fdf8c32747dbdc6cd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::async_queue&lt; T, CAPACITY &gt;::push</definition>
+        <argsstring>(T &amp;&amp;val) -&gt; bool</argsstring>
+        <name>push</name>
+        <qualifiedname>ghostl::async_queue::push</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="42" column="15" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="42" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1a13cffcc61b9bc34918ac07491d118d27" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::async_queue&lt; T, CAPACITY &gt;::push</definition>
+        <argsstring>(const T &amp;val) -&gt; bool ALWAYS_INLINE_ATTR</argsstring>
+        <name>push</name>
+        <qualifiedname>ghostl::async_queue::push</qualifiedname>
+        <param>
+          <type>const T &amp;</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="60" column="21" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="60" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1adc807a832ee77fd522141b2b41be68de" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::async_queue&lt; T, CAPACITY &gt;::flush</definition>
+        <argsstring>() -&gt; void</argsstring>
+        <name>flush</name>
+        <qualifiedname>ghostl::async_queue::flush</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="65" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="65" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1async__queue_1ad17d83caaece659969346eee4b4f784c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::async_queue&lt; T, CAPACITY &gt;::pop</definition>
+        <argsstring>() -&gt; ghostl::task&lt; T &gt;</argsstring>
+        <name>pop</name>
+        <qualifiedname>ghostl::async_queue::pop</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="77" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="77" bodyend="87"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/async_queue.h" line="29" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/async_queue.h" bodystart="30" bodyend="92"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1async__queue_1adfca0de879c9d243342b0bc66b802cd1" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>async_queue</name></member>
+      <member refid="structghostl_1_1async__queue_1a0fc9424a640e6eb3c18b2eb8066cf7f9" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>async_queue</name></member>
+      <member refid="structghostl_1_1async__queue_1a6639caf0b60d286155c6a3768a47ed86" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>async_queue</name></member>
+      <member refid="structghostl_1_1async__queue_1a329a558a9c5ccc2517b8cc6a5d2968f3" prot="private" virt="non-virtual"><scope>ghostl::async_queue</scope><name>cur_tcs</name></member>
+      <member refid="structghostl_1_1async__queue_1adc807a832ee77fd522141b2b41be68de" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>flush</name></member>
+      <member refid="structghostl_1_1async__queue_1ab9b1399c4167fb4308575959ab136967" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>lfllist_type</name></member>
+      <member refid="structghostl_1_1async__queue_1aebf168b5a731fff2c5c590276bfaf73d" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1async__queue_1aa5908a06f97f40ed354fa3a6870f067e" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1lfllist_1aacddcfcc32f6efcd77ad6f58e9a02da6" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::async_queue</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1lfllist_1a0ff11788708f262a7303e55cee504cee" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::async_queue</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1async__queue_1ad17d83caaece659969346eee4b4f784c" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>pop</name></member>
+      <member refid="structghostl_1_1async__queue_1aae95ea8e9033bd2fdf8c32747dbdc6cd" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>push</name></member>
+      <member refid="structghostl_1_1async__queue_1a13cffcc61b9bc34918ac07491d118d27" prot="public" virt="non-virtual"><scope>ghostl::async_queue</scope><name>push</name></member>
+      <member refid="structghostl_1_1lfllist_1a5ecdefb5f4f446f46b425205cc1c0844" prot="private" virt="non-virtual" ambiguityscope="ghostl::lfllist::"><scope>ghostl::async_queue</scope><name>push</name></member>
+      <member refid="structghostl_1_1async__queue_1aa9b596d9fcaab1f5174f853515da53a5" prot="private" virt="non-virtual"><scope>ghostl::async_queue</scope><name>tcs_queue</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

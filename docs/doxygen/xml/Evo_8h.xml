@@ -1,0 +1,761 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Evo_8h" kind="file" language="C++">
+    <compoundname>Evo.h</compoundname>
+    <includes refid="ControllerDefinition_8h" local="yes">controllers/ControllerDefinition.h</includes>
+    <includes refid="SelectedController_8h" local="yes">controllers/SelectedController.h</includes>
+    <includes refid="EvoX1EV2_8h" local="yes">EvoX1EV2.h</includes>
+    <includes refid="EvoHC05_8h" local="yes">helper/EvoHC05.h</includes>
+    <includes refid="EvoI2CDevice_8h" local="yes">helper/EvoI2CDevice.h</includes>
+    <includes refid="EvoPWMDriver_8h" local="yes">helper/EvoPWMDriver.h</includes>
+    <includes refid="EvoSensorPort_8h" local="yes">helper/EvoSensorPort.h</includes>
+    <includes refid="OTAHandler_8h" local="yes">helper/OTAHandler.h</includes>
+    <includes refid="Tones_8h" local="yes">helper/Tones.h</includes>
+    <includes refid="EvoMotor_8h" local="yes">motors/EvoMotor.h</includes>
+    <includes refid="EvoServo_8h" local="yes">motors/EvoServo.h</includes>
+    <includes refid="EvoMotorPair_8h" local="yes">robotics/EvoMotorPair.h</includes>
+    <includes refid="EvoTrace_8h" local="yes">robotics/EvoTrace.h</includes>
+    <includes refid="EV3ColorSensor_8h" local="yes">sensors/EV3ColorSensor.h</includes>
+    <includes refid="EV3TouchSensor_8h" local="yes">sensors/EV3TouchSensor.h</includes>
+    <includes refid="EvoHuskyLens_8h" local="yes">sensors/EvoHuskyLens.h</includes>
+    <includes refid="EvoIMU_8h" local="yes">sensors/EvoIMU.h</includes>
+    <includes refid="EvoLineLeader_8h" local="yes">sensors/EvoLineLeader.h</includes>
+    <includes refid="EvoOLED_8h" local="yes">sensors/EvoOLED.h</includes>
+    <includes refid="EvoRGBColorSensor_8h" local="yes">sensors/EvoRGBColorSensor.h</includes>
+    <includes refid="EvoTOF_8h" local="yes">sensors/EvoTOF.h</includes>
+    <includes refid="EvoTriButton_8h" local="yes">sensors/EvoTriButton.h</includes>
+    <includes refid="EvoHub_8h" local="yes">pybricks/EvoHub.h</includes>
+    <includes refid="EvoSensors_8h" local="yes">pybricks/EvoSensors.h</includes>
+    <includedby refid="EVOX1_8h" local="yes">src/EVOX1.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="76" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="78" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="81" relation="include">
+        </childnode>
+        <childnode refid="83" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>../EvoX1EV2.h</label>
+        <link refid="EvoX1EV2_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>BoardChoice.h</label>
+        <link refid="BoardChoice_8h_source"/>
+      </node>
+      <node id="2">
+        <label>controllers/ControllerDefinition.h</label>
+        <link refid="ControllerDefinition_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>EvoController.h</label>
+        <link refid="EvoController_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>EvoX1E.h</label>
+        <link refid="EvoX1E_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>EvoX1P.h</label>
+        <link refid="EvoX1P_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>controllers/SelectedController.h</label>
+        <link refid="SelectedController_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>../helper/AdafruitSensors/Adafruit_BNO055.h</label>
+        <link refid="Adafruit__BNO055_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>Adafruit_I2CDevice.h</label>
+        <link refid="Adafruit__I2CDevice_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>../helper/AdafruitSensors/Adafruit_PWMServoDriver.h</label>
+        <link refid="Adafruit__PWMServoDriver_8h"/>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="63">
+        <label>Adafruit_Sensor.h</label>
+        <link refid="Adafruit__Sensor_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="67">
+        <label>../helper/AdafruitSensors/Adafruit_TCS34725.h</label>
+        <link refid="Adafruit__TCS34725_8h"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>../helper/ESP32Encoder/ESP32Encoder.h</label>
+        <link refid="ESP32Encoder_8h_source"/>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>../helper/EvoBoardDisplay.h</label>
+        <link refid="EvoBoardDisplay_8h_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>helper/EvoHC05.h</label>
+        <link refid="EvoHC05_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>EvoI2CDevice.h</label>
+        <link refid="EvoI2CDevice_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>helper/EvoPWMDriver.h</label>
+        <link refid="EvoPWMDriver_8h_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>helper/EvoSensorPort.h</label>
+        <link refid="EvoSensorPort_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>helper/EvoX1EV2Protocol.h</label>
+        <link refid="EvoX1EV2Protocol_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="72">
+        <label>../helper/HuskyLens/HUSKYLENS.h</label>
+        <link refid="HUSKYLENS_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="73" relation="include">
+        </childnode>
+      </node>
+      <node id="73">
+        <label>HuskyLensProtocolCore.h</label>
+        <link refid="HuskyLensProtocolCore_8h_source"/>
+        <childnode refid="74" relation="include">
+        </childnode>
+        <childnode refid="75" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>helper/OTAHandler.h</label>
+        <link refid="OTAHandler_8h_source"/>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>Delegate.h</label>
+        <link refid="Delegate_8h_source"/>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>SoftwareSerial/SoftwareSerial.h</label>
+        <link refid="SoftwareSerial_8h_source"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>circular_queue.h</label>
+        <link refid="circular__queue_8h_source"/>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>helper/Tones.h</label>
+        <link refid="Tones_8h_source"/>
+      </node>
+      <node id="11">
+        <label>U8g2/U8g2lib.h</label>
+        <link refid="U8g2lib_8h_source"/>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>U8x8lib.h</label>
+        <link refid="U8x8lib_8h_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>clib/u8g2.h</label>
+        <link refid="u8g2_8h_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>clib/u8x8.h</label>
+        <link refid="u8x8_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="79">
+        <label>../helper/VL53L0X.h</label>
+        <link refid="VL53L0X_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>../utility/imumaths.h</label>
+        <link refid="imumaths_8h_source"/>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>matrix.h</label>
+        <link refid="matrix_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>quaternion.h</label>
+        <link refid="quaternion_8h_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>vector.h</label>
+        <link refid="vector_8h_source"/>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>EvoMotorProfile.h</label>
+        <link refid="EvoMotorProfile_8h"/>
+      </node>
+      <node id="52">
+        <label>motors/EvoServo.h</label>
+        <link refid="EvoServo_8h"/>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="81">
+        <label>pybricks/EvoHub.h</label>
+        <link refid="EvoHub_8h"/>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="82" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>../pybricks/EvoParameters.h</label>
+        <link refid="EvoParameters_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="83">
+        <label>pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="78" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+      </node>
+      <node id="64">
+        <label>EvoMotion.h</label>
+        <link refid="EvoMotion_8h"/>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>robotics/EvoMotorPair.h</label>
+        <link refid="EvoMotorPair_8h_source"/>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>robotics/EvoTrace.h</label>
+        <link refid="EvoTrace_8h_source"/>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+      </node>
+      <node id="69">
+        <label>sensors/EV3ColorSensor.h</label>
+        <link refid="EV3ColorSensor_8h_source"/>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="70">
+        <label>sensors/EV3TouchSensor.h</label>
+        <link refid="EV3TouchSensor_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="71">
+        <label>sensors/EvoHuskyLens.h</label>
+        <link refid="EvoHuskyLens_8h_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>../sensors/EvoIMU.h</label>
+        <link refid="EvoIMU_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+      </node>
+      <node id="76">
+        <label>sensors/EvoLineLeader.h</label>
+        <link refid="EvoLineLeader_8h_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="77">
+        <label>sensors/EvoOLED.h</label>
+        <link refid="EvoOLED_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>../sensors/EvoRGBColorSensor.h</label>
+        <link refid="EvoRGBColorSensor_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+      </node>
+      <node id="78">
+        <label>sensors/EvoTOF.h</label>
+        <link refid="EvoTOF_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="79" relation="include">
+        </childnode>
+      </node>
+      <node id="80">
+        <label>sensors/EvoTriButton.h</label>
+        <link refid="EvoTriButton_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Arduino.h</label>
+      </node>
+      <node id="42">
+        <label>ArduinoOTA.h</label>
+      </node>
+      <node id="43">
+        <label>ESPmDNS.h</label>
+      </node>
+      <node id="21">
+        <label>SPI.h</label>
+      </node>
+      <node id="35">
+        <label>Stream.h</label>
+      </node>
+      <node id="68">
+        <label>WProgram.h</label>
+      </node>
+      <node id="41">
+        <label>WiFi.h</label>
+      </node>
+      <node id="10">
+        <label>Wire.h</label>
+      </node>
+      <node id="31">
+        <label>algorithm</label>
+      </node>
+      <node id="29">
+        <label>atomic</label>
+      </node>
+      <node id="34">
+        <label>cstddef</label>
+      </node>
+      <node id="46">
+        <label>driver/gpio.h</label>
+      </node>
+      <node id="47">
+        <label>driver/pcnt.h</label>
+      </node>
+      <node id="23">
+        <label>freertos/FreeRTOS.h</label>
+      </node>
+      <node id="49">
+        <label>freertos/portable.h</label>
+      </node>
+      <node id="24">
+        <label>freertos/semphr.h</label>
+      </node>
+      <node id="48">
+        <label>freertos/task.h</label>
+      </node>
+      <node id="33">
+        <label>functional</label>
+      </node>
+      <node id="17">
+        <label>limits.h</label>
+      </node>
+      <node id="60">
+        <label>math.h</label>
+      </node>
+      <node id="30">
+        <label>memory</label>
+      </node>
+      <node id="15">
+        <label>stdarg.h</label>
+      </node>
+      <node id="75">
+        <label>stdbool.h</label>
+      </node>
+      <node id="16">
+        <label>stddef.h</label>
+      </node>
+      <node id="14">
+        <label>stdint.h</label>
+      </node>
+      <node id="74">
+        <label>stdio.h</label>
+      </node>
+      <node id="62">
+        <label>stdlib.h</label>
+      </node>
+      <node id="58">
+        <label>string.h</label>
+      </node>
+      <node id="82">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="1">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Evo_8h_1a99917d57a45b6262ba7cb42dab84e138" prot="public" static="no">
+        <name>EVO_LIBRARY_VERSION</name>
+        <initializer>&quot;2.0.0&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/Evo.h" line="10" column="9" bodyfile="src/Evo.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Everything in the library. The program names its board: EvoX1E, EvoX1P or <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref>. Select the same board in the Arduino IDE or PlatformIO. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EVO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_LIBRARY_VERSION<sp/>&quot;2.0.0&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;controllers/ControllerDefinition.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;controllers/SelectedController.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;EvoX1EV2.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;helper/EvoHC05.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;helper/EvoI2CDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;helper/EvoPWMDriver.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;helper/EvoSensorPort.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;helper/OTAHandler.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;helper/Tones.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoMotor_8h" kindref="compound">motors/EvoMotor.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoServo_8h" kindref="compound">motors/EvoServo.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;robotics/EvoMotorPair.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;robotics/EvoTrace.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;sensors/EV3ColorSensor.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EV3TouchSensor_8h" kindref="compound">sensors/EV3TouchSensor.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;sensors/EvoHuskyLens.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoIMU_8h" kindref="compound">sensors/EvoIMU.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;sensors/EvoLineLeader.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoOLED_8h" kindref="compound">sensors/EvoOLED.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoRGBColorSensor_8h" kindref="compound">sensors/EvoRGBColorSensor.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoTOF_8h" kindref="compound">sensors/EvoTOF.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoTriButton_8h" kindref="compound">sensors/EvoTriButton.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoHub_8h" kindref="compound">pybricks/EvoHub.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoSensors_8h" kindref="compound">pybricks/EvoSensors.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref>;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal">evolib::Axis;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="structevolib_1_1Button" kindref="compound">evolib::Button</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1Buttons" kindref="compound">evolib::Buttons</ref>;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="structevolib_1_1Color" kindref="compound">evolib::Color</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1ColorSensor" kindref="compound">evolib::ColorSensor</ref>;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1DistanceSensor" kindref="compound">evolib::DistanceSensor</ref>;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1Hub" kindref="compound">evolib::Hub</ref>;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1IMU" kindref="compound">evolib::IMU</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1StopWatch" kindref="compound">evolib::StopWatch</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1TouchSensor" kindref="compound">evolib::TouchSensor</ref>;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal"><ref refid="EvoParameters_8h_1a5f2698336a503975440e133349cdc8fb" kindref="member">evolib::wait</ref>;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/Evo.h"/>
+  </compounddef>
+</doxygen>

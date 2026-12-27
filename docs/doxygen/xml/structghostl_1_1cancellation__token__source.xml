@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1cancellation__token__source" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::cancellation_token_source</compoundname>
+    <includes refid="cancellation__token_8h" local="no">cancellation_token.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1cancellation__token__source_1a0726a267401b21fc44b06b7998593bbb" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; cancellation_state_type &gt;</type>
+        <definition>std::shared_ptr&lt;cancellation_state_type&gt; ghostl::cancellation_token_source::state</definition>
+        <argsstring></argsstring>
+        <name>state</name>
+        <qualifiedname>ghostl::cancellation_token_source::state</qualifiedname>
+        <initializer>{ std::make_shared&lt;cancellation_state_type&gt;() }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="176" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="176" bodyend="176"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a68eab28c9467b2e7d739a1dfdc4a706b" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::cancellation_token_source::cancellation_token_source</definition>
+        <argsstring>()=default</argsstring>
+        <name>cancellation_token_source</name>
+        <qualifiedname>ghostl::cancellation_token_source::cancellation_token_source</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="143" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a5ef3ec3f46e25a09cf26078027976602" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::cancellation_token_source::cancellation_token_source</definition>
+        <argsstring>(const cancellation_token_source &amp;other)</argsstring>
+        <name>cancellation_token_source</name>
+        <qualifiedname>ghostl::cancellation_token_source::cancellation_token_source</qualifiedname>
+        <param>
+          <type>const <ref refid="structghostl_1_1cancellation__token__source" kindref="compound">cancellation_token_source</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="144" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="144" bodyend="144"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a77894da801b64e398d75ece40c1d77cf" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::cancellation_token_source::cancellation_token_source</definition>
+        <argsstring>(cancellation_token_source &amp;&amp;other) noexcept</argsstring>
+        <name>cancellation_token_source</name>
+        <qualifiedname>ghostl::cancellation_token_source::cancellation_token_source</qualifiedname>
+        <param>
+          <type><ref refid="structghostl_1_1cancellation__token__source" kindref="compound">cancellation_token_source</ref> &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="145" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="145" bodyend="148"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1aa37d092a13152bba3392fe83753104b8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::cancellation_token_source::operator=</definition>
+        <argsstring>(const cancellation_token_source &amp;other) -&gt; cancellation_token_source &amp;</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::cancellation_token_source::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="structghostl_1_1cancellation__token__source" kindref="compound">cancellation_token_source</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="149" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="149" bodyend="156"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a56b8de8e572ba72def4be991a9487c85" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::cancellation_token_source::operator=</definition>
+        <argsstring>(cancellation_token_source &amp;&amp;other) noexcept -&gt; cancellation_token_source &amp;</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::cancellation_token_source::operator=</qualifiedname>
+        <param>
+          <type><ref refid="structghostl_1_1cancellation__token__source" kindref="compound">cancellation_token_source</ref> &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="157" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="157" bodyend="164"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a07ea2541f7ff3543525b191ced13bebe" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::cancellation_token_source::cancel</definition>
+        <argsstring>() const</argsstring>
+        <name>cancel</name>
+        <qualifiedname>ghostl::cancellation_token_source::cancel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="165" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="165" bodyend="169"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a732094c5c813864a7ec708143988d5a7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::cancellation_token_source::is_cancellation_requested</definition>
+        <argsstring>() const</argsstring>
+        <name>is_cancellation_requested</name>
+        <qualifiedname>ghostl::cancellation_token_source::is_cancellation_requested</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="170" column="15" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="170" bodyend="173"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1cancellation__token__source_1a7474ae63f070aea40395bed7d548cd81" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::cancellation_token_source::token</definition>
+        <argsstring>() const</argsstring>
+        <name>token</name>
+        <qualifiedname>ghostl::cancellation_token_source::token</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="174" column="15" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="174" bodyend="174"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The <ref refid="structghostl_1_1cancellation__token__source" kindref="compound">cancellation_token_source</ref> class can issue a cancellation request, similar to what std::stop_token_source does for std::jthread cancellation. A cancellation request made for one <ref refid="structghostl_1_1cancellation__token__source" kindref="compound">cancellation_token_source</ref> object is visible to all cancellation_token_sources and cancellation_tokens of the same associated cancellation state. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/cancellation_token.h" line="141" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/cancellation_token.h" bodystart="142" bodyend="177"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1cancellation__token__source_1a07ea2541f7ff3543525b191ced13bebe" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>cancel</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a68eab28c9467b2e7d739a1dfdc4a706b" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>cancellation_token_source</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a5ef3ec3f46e25a09cf26078027976602" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>cancellation_token_source</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a77894da801b64e398d75ece40c1d77cf" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>cancellation_token_source</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a732094c5c813864a7ec708143988d5a7" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>is_cancellation_requested</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1aa37d092a13152bba3392fe83753104b8" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a56b8de8e572ba72def4be991a9487c85" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a0726a267401b21fc44b06b7998593bbb" prot="private" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>state</name></member>
+      <member refid="structghostl_1_1cancellation__token__source_1a7474ae63f070aea40395bed7d548cd81" prot="public" virt="non-virtual"><scope>ghostl::cancellation_token_source</scope><name>token</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classstd_1_1atomic" kind="class" language="C++" prot="public">
+    <compoundname>std::atomic</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classstd_1_1atomic_1af09d007fc48855bf04ca90e87a845529" prot="private" static="no" mutable="no">
+        <type>T</type>
+        <definition>T std::atomic&lt; T &gt;::value</definition>
+        <argsstring></argsstring>
+        <name>value</name>
+        <qualifiedname>std::atomic::value</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="44" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classstd_1_1atomic_1af07c335e1d77793174f1d43bf9f64f5e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>std::atomic&lt; T &gt;::atomic</definition>
+        <argsstring>()</argsstring>
+        <name>atomic</name>
+        <qualifiedname>std::atomic::atomic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="46" column="9" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="46" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1atomic_1ae346b9e8fdab01035ee0fe4887eca752" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>std::atomic&lt; T &gt;::atomic</definition>
+        <argsstring>(T desired)</argsstring>
+        <name>atomic</name>
+        <qualifiedname>std::atomic::atomic</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>desired</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="47" column="9" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="47" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1atomic_1aad268b7d4e59e0757e55e994d4f4062e" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" volatile="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void std::atomic&lt; T &gt;::store</definition>
+        <argsstring>(T desired, std::memory_order=std::memory_order_seq_cst) volatile noexcept</argsstring>
+        <name>store</name>
+        <qualifiedname>std::atomic::store</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>desired</declname>
+        </param>
+        <param>
+          <type>std::memory_order</type>
+          <defval>std::memory_order_seq_cst</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="49" column="14" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="49" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1atomic_1a739d3a97c7689e2541d57dd4b5c2d900" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" volatile="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T std::atomic&lt; T &gt;::load</definition>
+        <argsstring>(std::memory_order=std::memory_order_seq_cst) const volatile noexcept</argsstring>
+        <name>load</name>
+        <qualifiedname>std::atomic::load</qualifiedname>
+        <param>
+          <type>std::memory_order</type>
+          <defval>std::memory_order_seq_cst</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="51" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="51" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1atomic_1a335eece16a50ada86f556bc890b31d6d" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" volatile="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T std::atomic&lt; T &gt;::exchange</definition>
+        <argsstring>(T desired, std::memory_order=std::memory_order_seq_cst) const volatile noexcept</argsstring>
+        <name>exchange</name>
+        <qualifiedname>std::atomic::exchange</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>desired</declname>
+        </param>
+        <param>
+          <type>std::memory_order</type>
+          <defval>std::memory_order_seq_cst</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="53" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="53" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1atomic_1af555ed18de29f9bc3fc818048a981517" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" volatile="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool std::atomic&lt; T &gt;::compare_exchange_strong</definition>
+        <argsstring>(T &amp;expected, T desired, std::memory_order order=std::memory_order_seq_cst) volatile noexcept</argsstring>
+        <name>compare_exchange_strong</name>
+        <qualifiedname>std::atomic::compare_exchange_strong</qualifiedname>
+        <param>
+          <type>T &amp;</type>
+          <declname>expected</declname>
+        </param>
+        <param>
+          <type>T</type>
+          <declname>desired</declname>
+        </param>
+        <param>
+          <type>std::memory_order</type>
+          <declname>order</declname>
+          <defval>std::memory_order_seq_cst</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="61" column="14" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="61" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1atomic_1a0cc1e7a0baafea435125437c791950c4" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" volatile="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool std::atomic&lt; T &gt;::compare_exchange_weak</definition>
+        <argsstring>(T &amp;expected, T desired, std::memory_order order=std::memory_order_seq_cst) volatile noexcept</argsstring>
+        <name>compare_exchange_weak</name>
+        <qualifiedname>std::atomic::compare_exchange_weak</qualifiedname>
+        <param>
+          <type>T &amp;</type>
+          <declname>expected</declname>
+        </param>
+        <param>
+          <type>T</type>
+          <declname>desired</declname>
+        </param>
+        <param>
+          <type>std::memory_order</type>
+          <declname>order</declname>
+          <defval>std::memory_order_seq_cst</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="70" column="14" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="70" bodyend="72"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl.h" line="42" column="17" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="42" bodyend="73"/>
+    <listofallmembers>
+      <member refid="classstd_1_1atomic_1af07c335e1d77793174f1d43bf9f64f5e" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>atomic</name></member>
+      <member refid="classstd_1_1atomic_1ae346b9e8fdab01035ee0fe4887eca752" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>atomic</name></member>
+      <member refid="classstd_1_1atomic_1af555ed18de29f9bc3fc818048a981517" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>compare_exchange_strong</name></member>
+      <member refid="classstd_1_1atomic_1a0cc1e7a0baafea435125437c791950c4" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>compare_exchange_weak</name></member>
+      <member refid="classstd_1_1atomic_1a335eece16a50ada86f556bc890b31d6d" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>exchange</name></member>
+      <member refid="classstd_1_1atomic_1a739d3a97c7689e2541d57dd4b5c2d900" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>load</name></member>
+      <member refid="classstd_1_1atomic_1aad268b7d4e59e0757e55e994d4f4062e" prot="public" virt="non-virtual"><scope>std::atomic</scope><name>store</name></member>
+      <member refid="classstd_1_1atomic_1af09d007fc48855bf04ca90e87a845529" prot="private" virt="non-virtual"><scope>std::atomic</scope><name>value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_9370517b987991ce3b0fc4b006fb038f" kind="dir">
+    <compoundname>src/helper/ESP32Encoder</compoundname>
+    <innerfile refid="ESP32Encoder_8h">ESP32Encoder.h</innerfile>
+    <innerfile refid="InterruptEncoder_8h">InterruptEncoder.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/ESP32Encoder/"/>
+  </compounddef>
+</doxygen>

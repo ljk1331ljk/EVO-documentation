@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1task__completion__source_1_1awaiter" kind="struct" language="C++" prot="private" final="yes">
+    <compoundname>ghostl::task_completion_source::awaiter</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1task__completion__source_1_1awaiter_1aa29802553305c47597420129a01021b2" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; state_type &gt;</type>
+        <definition>std::shared_ptr&lt;state_type&gt; ghostl::task_completion_source&lt; T &gt;::awaiter::state</definition>
+        <argsstring></argsstring>
+        <name>state</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::state</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="103" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1af9a69703ebe7f2371c5d000ebdc34f99" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::awaiter::awaiter</definition>
+        <argsstring>()=delete</argsstring>
+        <name>awaiter</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::awaiter</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="89" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1ac40be1304d89728a9aaf789a25b84f9f" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::awaiter::awaiter</definition>
+        <argsstring>(std::shared_ptr&lt; state_type &gt; _state)</argsstring>
+        <name>awaiter</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::awaiter</qualifiedname>
+        <param>
+          <type>std::shared_ptr&lt; state_type &gt;</type>
+          <declname>_state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="90" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="90" bodyend="90"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1a718351d6c593b662520c5195acd6f067" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::awaiter::awaiter</definition>
+        <argsstring>(const awaiter &amp;)=default</argsstring>
+        <name>awaiter</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::awaiter</qualifiedname>
+        <param>
+          <type>const awaiter &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="91" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1aabee9e91d9762f6f494a29beb716e57a" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::task_completion_source&lt; T &gt;::awaiter::awaiter</definition>
+        <argsstring>(awaiter &amp;&amp;other) noexcept=default</argsstring>
+        <name>awaiter</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::awaiter</qualifiedname>
+        <param>
+          <type>awaiter &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="92" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1a5e92a565e73a4cfe35994b29a4132a6e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; T &gt;::awaiter::operator=</definition>
+        <argsstring>(const awaiter &amp;) -&gt; awaiter &amp;=default</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::operator=</qualifiedname>
+        <param>
+          <type>const awaiter &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="93" column="37"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1a99b9ce57de53e8fb04b3c532dbca84a5" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::task_completion_source&lt; T &gt;::awaiter::operator=</definition>
+        <argsstring>(awaiter &amp;&amp;other) noexcept -&gt; awaiter &amp;=default</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::operator=</qualifiedname>
+        <param>
+          <type>awaiter &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="94" column="37"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1acc506b3865f375514710c928ef6179ba" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool ghostl::task_completion_source&lt; T &gt;::awaiter::await_ready</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>await_ready</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::await_ready</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="95" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="95" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1a3c8ecc7469bb1c0cc960840b7db48a23" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::task_completion_source&lt; T &gt;::awaiter::await_suspend</definition>
+        <argsstring>(std::coroutine_handle&lt;&gt; handle) const noexcept</argsstring>
+        <name>await_suspend</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::await_suspend</qualifiedname>
+        <param>
+          <type>std::coroutine_handle&lt;&gt;</type>
+          <declname>handle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="96" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="96" bodyend="100"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1task__completion__source_1_1awaiter_1a0d7dd3bad5bc57583b70d1c1b33097f2" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T ghostl::task_completion_source&lt; T &gt;::awaiter::await_resume</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>await_resume</name>
+        <qualifiedname>ghostl::task_completion_source::awaiter::await_resume</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="101" column="11" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="101" bodyend="101"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/task_completion_source.h" line="87" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/task_completion_source.h" bodystart="88" bodyend="104"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1acc506b3865f375514710c928ef6179ba" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>await_ready</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1a0d7dd3bad5bc57583b70d1c1b33097f2" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>await_resume</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1a3c8ecc7469bb1c0cc960840b7db48a23" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>await_suspend</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1af9a69703ebe7f2371c5d000ebdc34f99" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>awaiter</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1ac40be1304d89728a9aaf789a25b84f9f" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>awaiter</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1a718351d6c593b662520c5195acd6f067" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>awaiter</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1aabee9e91d9762f6f494a29beb716e57a" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>awaiter</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1a5e92a565e73a4cfe35994b29a4132a6e" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1a99b9ce57de53e8fb04b3c532dbca84a5" prot="public" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1task__completion__source_1_1awaiter_1aa29802553305c47597420129a01021b2" prot="private" virt="non-virtual"><scope>ghostl::task_completion_source::awaiter</scope><name>state</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

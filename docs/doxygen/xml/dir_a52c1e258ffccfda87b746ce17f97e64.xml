@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_a52c1e258ffccfda87b746ce17f97e64" kind="dir">
+    <compoundname>src/pybricks</compoundname>
+    <innerfile refid="EvoHub_8h">EvoHub.h</innerfile>
+    <innerfile refid="EvoParameters_8h">EvoParameters.h</innerfile>
+    <innerfile refid="EvoSensors_8h">EvoSensors.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/pybricks/"/>
+  </compounddef>
+</doxygen>

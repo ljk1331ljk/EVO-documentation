@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="EvoRGBColorSensor_8h" kind="file" language="C++">
+    <compoundname>EvoRGBColorSensor.h</compoundname>
+    <includes refid="EvoI2CDevice_8h" local="yes">../helper/EvoI2CDevice.h</includes>
+    <includes refid="Adafruit__TCS34725_8h" local="yes">../helper/AdafruitSensors/Adafruit_TCS34725.h</includes>
+    <includedby refid="Evo_8h" local="yes">src/Evo.h</includedby>
+    <includedby refid="EvoSensors_8h" local="yes">src/pybricks/EvoSensors.h</includedby>
+    <includedby refid="EvoTrace_8h" local="yes">src/robotics/EvoTrace.h</includedby>
+    <incdepgraph>
+      <node id="5">
+        <label>../controllers/ControllerDefinition.h</label>
+        <link refid="ControllerDefinition_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>Adafruit_I2CDevice.h</label>
+        <link refid="Adafruit__I2CDevice_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>../helper/AdafruitSensors/Adafruit_TCS34725.h</label>
+        <link refid="Adafruit__TCS34725_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>../helper/EvoI2CDevice.h</label>
+        <link refid="EvoI2CDevice_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/sensors/EvoRGBColorSensor.h</label>
+        <link refid="EvoRGBColorSensor_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Arduino.h</label>
+      </node>
+      <node id="7">
+        <label>WProgram.h</label>
+      </node>
+      <node id="4">
+        <label>Wire.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="2">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>src/pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/robotics/EvoTrace.h</label>
+        <link refid="EvoTrace_8h_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/sensors/EvoRGBColorSensor.h</label>
+        <link refid="EvoRGBColorSensor_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="classEvoRGBColorSensor" prot="public">EvoRGBColorSensor</innerclass>
+    <briefdescription>
+<para>Class for interfacing with the TCS34725 color sensor using the EvoI2CDevice library. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EVO_RGB_COLOR_SENSOR_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_RGB_COLOR_SENSOR_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../helper/EvoI2CDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../helper/AdafruitSensors/Adafruit_TCS34725.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="classEvoRGBColorSensor" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classEvoRGBColorSensor" kindref="compound">EvoRGBColorSensor</ref></highlight></codeline>
+<codeline lineno="15"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classAdafruit__TCS34725" kindref="compound">Adafruit_TCS34725</ref><sp/>tcs;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/>I2CChannel<sp/>_channel;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>I2CDevice<sp/>&amp;i2CDevice<sp/>=<sp/>I2CDevice::getInstance();<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>_tcs34725IntegrationTime<sp/>=<sp/><ref refid="Adafruit__TCS34725_8h_1aa54c5952f64643a186797f9645de84c2" kindref="member">TCS34725_INTEGRATIONTIME_2_4MS</ref>;<sp/></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref><sp/>_tcs34725Gain<sp/>=<sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa37aab110f44b616201e0ee394185d8ed" kindref="member">TCS34725_GAIN_16X</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="28" refid="classEvoRGBColorSensor_1a7ff4bf892d059448d20e7988683141cd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoRGBColorSensor_1a7ff4bf892d059448d20e7988683141cd" kindref="member">EvoRGBColorSensor</ref>(I2CChannel<sp/>channel)<sp/>:<sp/>tcs(<ref refid="Adafruit__TCS34725_8h_1aa54c5952f64643a186797f9645de84c2" kindref="member">TCS34725_INTEGRATIONTIME_2_4MS</ref>,<sp/><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aa37aab110f44b616201e0ee394185d8ed" kindref="member">TCS34725_GAIN_16X</ref>)</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>_channel<sp/>=<sp/>channel;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="classEvoRGBColorSensor_1a7722fe2225b0c31fc90cc632f62df33e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1a7722fe2225b0c31fc90cc632f62df33e" kindref="member">begin</ref>();</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="classEvoRGBColorSensor_1a41f0164c0085be4917b0e3d816525b2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1a41f0164c0085be4917b0e3d816525b2f" kindref="member">setIntegrationTime</ref>(uint8_t<sp/>it);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="classEvoRGBColorSensor_1afb95b8b784a25ebc7ec0b8c75ad817ae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1afb95b8b784a25ebc7ec0b8c75ad817ae" kindref="member">setGain</ref>(<ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref><sp/>gain);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="classEvoRGBColorSensor_1a409fa7bf003664debe9b98186a25a948" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="classEvoRGBColorSensor_1a409fa7bf003664debe9b98186a25a948" kindref="member">getRawRed</ref>();</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="classEvoRGBColorSensor_1a78b3b81c8593bcabbd4f3c485e484ea3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="classEvoRGBColorSensor_1a78b3b81c8593bcabbd4f3c485e484ea3" kindref="member">getRawGreen</ref>();</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="classEvoRGBColorSensor_1a60d5f6667a47f985b3c53ff1c51253fa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="classEvoRGBColorSensor_1a60d5f6667a47f985b3c53ff1c51253fa" kindref="member">getRawBlue</ref>();</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="classEvoRGBColorSensor_1a76051c4f7dc7f53f78f964a3f1d6f4f8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="classEvoRGBColorSensor_1a76051c4f7dc7f53f78f964a3f1d6f4f8" kindref="member">getRawClear</ref>();</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="classEvoRGBColorSensor_1a9fc3867f6d54ebdad0e4e2c62172b916" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1a9fc3867f6d54ebdad0e4e2c62172b916" kindref="member">getRed</ref>();</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="classEvoRGBColorSensor_1aa36aaa4944318b1c458e7cd0e0ebbeec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1aa36aaa4944318b1c458e7cd0e0ebbeec" kindref="member">getGreen</ref>();</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="classEvoRGBColorSensor_1aef21e75f356da5a1c5fec08f6bdf00b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1aef21e75f356da5a1c5fec08f6bdf00b2" kindref="member">getBlue</ref>();</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="classEvoRGBColorSensor_1a6db445a7f108cf350a9b2cdfc6aab07f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1a6db445a7f108cf350a9b2cdfc6aab07f" kindref="member">getRGB</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*r,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*g,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*b);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="classEvoRGBColorSensor_1ac8db7f1e4d6aa64d782940b39ed187d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1ac8db7f1e4d6aa64d782940b39ed187d4" kindref="member">getRawRGBC</ref>(uint16_t<sp/>*r,<sp/>uint16_t<sp/>*g,<sp/>uint16_t<sp/>*b,<sp/>uint16_t<sp/>*c);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="classEvoRGBColorSensor_1a2594b6a68565ee788c487598ee01a1ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoRGBColorSensor_1a2594b6a68565ee788c487598ee01a1ed" kindref="member">getHSV</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*h,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*v);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/sensors/EvoRGBColorSensor.h"/>
+  </compounddef>
+</doxygen>

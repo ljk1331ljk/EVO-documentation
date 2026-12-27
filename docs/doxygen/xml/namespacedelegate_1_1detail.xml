@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespacedelegate_1_1detail" kind="namespace" language="C++">
+    <compoundname>delegate::detail</compoundname>
+    <innerclass refid="classdelegate_1_1detail_1_1Delegate" prot="public">delegate::detail::Delegate</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1Delegate_3_01A_01_5_00_01R_01_4" prot="public">delegate::detail::Delegate&lt; A *, R &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1Delegate_3_01A_01_5_00_01R_00_01P_8_8_8_01_4" prot="public">delegate::detail::Delegate&lt; A *, R, P... &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1Delegate_3_01A_00_01R_01_4" prot="public">delegate::detail::Delegate&lt; A, R &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1Delegate_3_01void_00_01R_01_4" prot="public">delegate::detail::Delegate&lt; void, R &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1Delegate_3_01void_00_01R_00_01P_8_8_8_01_4" prot="public">delegate::detail::Delegate&lt; void, R, P... &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1DelegateImpl" prot="public">delegate::detail::DelegateImpl</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1DelegateImpl_3_01void_00_01R_01_4" prot="public">delegate::detail::DelegateImpl&lt; void, R &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1DelegatePImpl" prot="public">delegate::detail::DelegatePImpl</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1DelegatePImpl_3_01void_00_01R_00_01P_8_8_8_01_4" prot="public">delegate::detail::DelegatePImpl&lt; void, R, P... &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegate" prot="public">delegate::detail::MultiDelegate</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegate_3_01Delegate_00_01R_07_08_00_01ISQUEUE_00_01QUEUE__CAPACITY_01_4" prot="public">delegate::detail::MultiDelegate&lt; Delegate, R(), ISQUEUE, QUEUE_CAPACITY &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegate_3_01Delegate_00_01R_07P_8_8_8_08_00_01ISQUEUE_00_01QUEUE__CAPACITY_01_4" prot="public">delegate::detail::MultiDelegate&lt; Delegate, R(P...), ISQUEUE, QUEUE_CAPACITY &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegate_3_01Delegate_00_01void_07_08_00_01ISQUEUE_00_01QUEUE__CAPACITY_01_4" prot="public">delegate::detail::MultiDelegate&lt; Delegate, void(), ISQUEUE, QUEUE_CAPACITY &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegate_3_01Delegate_00_01void_07P_8_8_8_08_00_01ISQUEUE_00_01QUEUE__CAPACITY_01_4" prot="public">delegate::detail::MultiDelegate&lt; Delegate, void(P...), ISQUEUE, QUEUE_CAPACITY &gt;</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegateImpl" prot="public">delegate::detail::MultiDelegateImpl</innerclass>
+    <innerclass refid="classdelegate_1_1detail_1_1MultiDelegatePImpl" prot="public">delegate::detail::MultiDelegatePImpl</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/Delegate.h" line="60" column="5"/>
+  </compounddef>
+</doxygen>

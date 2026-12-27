@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1StopWatch" kind="class" language="C++" prot="public">
+    <compoundname>evolib::StopWatch</compoundname>
+    <includes refid="EvoParameters_8h" local="no">EvoParameters.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1StopWatch_1a3e5c7c630d83b15b8b39ce87467a49cf" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t evolib::StopWatch::_start</definition>
+        <argsstring></argsstring>
+        <name>_start</name>
+        <qualifiedname>evolib::StopWatch::_start</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="78" column="18" bodyfile="src/pybricks/EvoParameters.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1StopWatch_1a9ccff4998fad9ce3ef0c0c562b90972f" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t evolib::StopWatch::_stopped</definition>
+        <argsstring></argsstring>
+        <name>_stopped</name>
+        <qualifiedname>evolib::StopWatch::_stopped</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="78" column="25" bodyfile="src/pybricks/EvoParameters.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1StopWatch_1af5052ca3f86c69888c04430872065727" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool evolib::StopWatch::_running</definition>
+        <argsstring></argsstring>
+        <name>_running</name>
+        <qualifiedname>evolib::StopWatch::_running</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="79" column="14" bodyfile="src/pybricks/EvoParameters.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1StopWatch_1a45300b04d162c37af04681c5f4f32015" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::StopWatch::StopWatch</definition>
+        <argsstring>()</argsstring>
+        <name>StopWatch</name>
+        <qualifiedname>evolib::StopWatch::StopWatch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="56" column="9" bodyfile="src/pybricks/EvoParameters.h" bodystart="56" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1StopWatch_1a1beb695784f2e4d27cf37e4a74e1b962" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t evolib::StopWatch::time</definition>
+        <argsstring>() const</argsstring>
+        <name>time</name>
+        <qualifiedname>evolib::StopWatch::time</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="57" column="18" bodyfile="src/pybricks/EvoParameters.h" bodystart="57" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1StopWatch_1a67038b9a7c26e11a50fd8f5fa99777d9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::StopWatch::pause</definition>
+        <argsstring>()</argsstring>
+        <name>pause</name>
+        <qualifiedname>evolib::StopWatch::pause</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="58" column="14" bodyfile="src/pybricks/EvoParameters.h" bodystart="58" bodyend="62"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1StopWatch_1ad7bef72e32c39de1b29684ffd55f2e52" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::StopWatch::resume</definition>
+        <argsstring>()</argsstring>
+        <name>resume</name>
+        <qualifiedname>evolib::StopWatch::resume</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="63" column="14" bodyfile="src/pybricks/EvoParameters.h" bodystart="63" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1StopWatch_1a349dd290755b679c6bbf517ce148f134" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::StopWatch::reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <qualifiedname>evolib::StopWatch::reset</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Back to 0. Keeps running or stays paused. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoParameters.h" line="71" column="14" bodyfile="src/pybricks/EvoParameters.h" bodystart="71" bodyend="75"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Measures time in milliseconds. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoParameters.h" line="53" column="5" bodyfile="src/pybricks/EvoParameters.h" bodystart="54" bodyend="80"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1StopWatch_1af5052ca3f86c69888c04430872065727" prot="private" virt="non-virtual"><scope>evolib::StopWatch</scope><name>_running</name></member>
+      <member refid="classevolib_1_1StopWatch_1a3e5c7c630d83b15b8b39ce87467a49cf" prot="private" virt="non-virtual"><scope>evolib::StopWatch</scope><name>_start</name></member>
+      <member refid="classevolib_1_1StopWatch_1a9ccff4998fad9ce3ef0c0c562b90972f" prot="private" virt="non-virtual"><scope>evolib::StopWatch</scope><name>_stopped</name></member>
+      <member refid="classevolib_1_1StopWatch_1a67038b9a7c26e11a50fd8f5fa99777d9" prot="public" virt="non-virtual"><scope>evolib::StopWatch</scope><name>pause</name></member>
+      <member refid="classevolib_1_1StopWatch_1a349dd290755b679c6bbf517ce148f134" prot="public" virt="non-virtual"><scope>evolib::StopWatch</scope><name>reset</name></member>
+      <member refid="classevolib_1_1StopWatch_1ad7bef72e32c39de1b29684ffd55f2e52" prot="public" virt="non-virtual"><scope>evolib::StopWatch</scope><name>resume</name></member>
+      <member refid="classevolib_1_1StopWatch_1a45300b04d162c37af04681c5f4f32015" prot="public" virt="non-virtual"><scope>evolib::StopWatch</scope><name>StopWatch</name></member>
+      <member refid="classevolib_1_1StopWatch_1a1beb695784f2e4d27cf37e4a74e1b962" prot="public" virt="non-virtual"><scope>evolib::StopWatch</scope><name>time</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

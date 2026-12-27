@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1generator_1_1promise__type" kind="struct" language="C++" prot="public">
+    <compoundname>ghostl::generator::promise_type</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structghostl_1_1generator_1_1promise__type_1a6283e353a2cc1662ba9ddb9b6d7e2bdf" prot="public" static="no" mutable="no">
+        <type>T</type>
+        <definition>T ghostl::generator&lt; T &gt;::promise_type::value</definition>
+        <argsstring></argsstring>
+        <name>value</name>
+        <qualifiedname>ghostl::generator::promise_type::value</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="48" column="15" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="48" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1generator_1_1promise__type_1ace6c3062e57101f7851e2e221a1de065" prot="public" static="no" mutable="no">
+        <type>std::exception_ptr</type>
+        <definition>std::exception_ptr ghostl::generator&lt; T &gt;::promise_type::exception</definition>
+        <argsstring></argsstring>
+        <name>exception</name>
+        <qualifiedname>ghostl::generator::promise_type::exception</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="49" column="32" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1generator_1_1promise__type_1af6bff73e97aad4df19aba158e534ee9d" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>generator</type>
+        <definition>generator ghostl::generator&lt; T &gt;::promise_type::get_return_object</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>get_return_object</name>
+        <qualifiedname>ghostl::generator::promise_type::get_return_object</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="32" column="23" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="32" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1_1promise__type_1a1830346c73ba94aac0b9a5773d733584" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::suspend_always</type>
+        <definition>std::suspend_always ghostl::generator&lt; T &gt;::promise_type::initial_suspend</definition>
+        <argsstring>() const</argsstring>
+        <name>initial_suspend</name>
+        <qualifiedname>ghostl::generator::promise_type::initial_suspend</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="36" column="33" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="36" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1_1promise__type_1ab97fb34e3e48ffb1c609ea06fbde01ff" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>std::suspend_always</type>
+        <definition>std::suspend_always ghostl::generator&lt; T &gt;::promise_type::final_suspend</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>final_suspend</name>
+        <qualifiedname>ghostl::generator::promise_type::final_suspend</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="37" column="33" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="37" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1_1promise__type_1acaeb357ccb5059659c9afd9ca2b8443d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::generator&lt; T &gt;::promise_type::unhandled_exception</definition>
+        <argsstring>()</argsstring>
+        <name>unhandled_exception</name>
+        <qualifiedname>ghostl::generator::promise_type::unhandled_exception</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="38" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="38" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1_1promise__type_1af6abf5fad7821c2cc57caff2ed626842" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename C</type>
+          </param>
+        </templateparamlist>
+        <type>std::suspend_always</type>
+        <definition>std::suspend_always ghostl::generator&lt; T &gt;::promise_type::yield_value</definition>
+        <argsstring>(C &amp;&amp;from)</argsstring>
+        <name>yield_value</name>
+        <qualifiedname>ghostl::generator::promise_type::yield_value</qualifiedname>
+        <param>
+          <type>C &amp;&amp;</type>
+          <declname>from</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="41" column="33" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="41" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1generator_1_1promise__type_1a5f591c0ab7efeebbb3a81d058e06305a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ghostl::generator&lt; T &gt;::promise_type::return_void</definition>
+        <argsstring>() const</argsstring>
+        <name>return_void</name>
+        <qualifiedname>ghostl::generator::promise_type::return_void</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="46" column="18" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="46" bodyend="46"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/generator.h" line="30" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/generator.h" bodystart="31" bodyend="50"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1generator_1_1promise__type_1ace6c3062e57101f7851e2e221a1de065" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>exception</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1ab97fb34e3e48ffb1c609ea06fbde01ff" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>final_suspend</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1af6bff73e97aad4df19aba158e534ee9d" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>get_return_object</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1a1830346c73ba94aac0b9a5773d733584" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>initial_suspend</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1a5f591c0ab7efeebbb3a81d058e06305a" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>return_void</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1acaeb357ccb5059659c9afd9ca2b8443d" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>unhandled_exception</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1a6283e353a2cc1662ba9ddb9b6d7e2bdf" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>value</name></member>
+      <member refid="structghostl_1_1generator_1_1promise__type_1af6abf5fad7821c2cc57caff2ed626842" prot="public" virt="non-virtual"><scope>ghostl::generator::promise_type</scope><name>yield_value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

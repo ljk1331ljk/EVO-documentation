@@ -1,0 +1,615 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Adafruit__BNO055_8h" kind="file" language="C++">
+    <compoundname>Adafruit_BNO055.h</compoundname>
+    <includes local="yes">Arduino.h</includes>
+    <includes refid="imumaths_8h" local="yes">../utility/imumaths.h</includes>
+    <includes refid="Adafruit__I2CDevice_8h" local="yes">Adafruit_I2CDevice.h</includes>
+    <includes refid="Adafruit__Sensor_8h" local="yes">Adafruit_Sensor.h</includes>
+    <includedby refid="EvoIMU_8h" local="yes">src/sensors/EvoIMU.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/helper/AdafruitSensors/Adafruit_BNO055.h</label>
+        <link refid="Adafruit__BNO055_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>Adafruit_I2CDevice.h</label>
+        <link refid="Adafruit__I2CDevice_8h_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>Adafruit_Sensor.h</label>
+        <link refid="Adafruit__Sensor_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>../utility/imumaths.h</label>
+        <link refid="imumaths_8h_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>matrix.h</label>
+        <link refid="matrix_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>quaternion.h</label>
+        <link refid="quaternion_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>vector.h</label>
+        <link refid="vector_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Arduino.h</label>
+      </node>
+      <node id="12">
+        <label>Wire.h</label>
+      </node>
+      <node id="8">
+        <label>math.h</label>
+      </node>
+      <node id="5">
+        <label>stdint.h</label>
+      </node>
+      <node id="10">
+        <label>stdlib.h</label>
+      </node>
+      <node id="6">
+        <label>string.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="4">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="3">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/helper/AdafruitSensors/Adafruit_BNO055.h</label>
+        <link refid="Adafruit__BNO055_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/robotics/EvoMotorPair.h</label>
+        <link refid="EvoMotorPair_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>src/sensors/EvoIMU.h</label>
+        <link refid="EvoIMU_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structadafruit__bno055__offsets__t" prot="public">adafruit_bno055_offsets_t</innerclass>
+    <innerclass refid="classAdafruit__BNO055" prot="public">Adafruit_BNO055</innerclass>
+    <innerclass refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t" prot="public">Adafruit_BNO055::adafruit_bno055_rev_info_t</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Adafruit__BNO055_8h_1ac3cdd930d950b35e2041e394d5f44693" prot="public" static="no">
+        <name>BNO055_ADDRESS_A</name>
+        <initializer>(0x28)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>BNO055 Address A </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_BNO055.h" line="32" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_BNO055.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__BNO055_8h_1aa141fc6fa09b855e6bda7e792bf54e21" prot="public" static="no">
+        <name>BNO055_ADDRESS_B</name>
+        <initializer>(0x29)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>BNO055 Address B </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_BNO055.h" line="34" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_BNO055.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__BNO055_8h_1a5d61e3776e3b3017ed5e2d84ed9ec578" prot="public" static="no">
+        <name>BNO055_ID</name>
+        <initializer>(0xA0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>BNO055 ID </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_BNO055.h" line="36" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_BNO055.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Adafruit__BNO055_8h_1a419d749dedf96924ff95aad0c457eb0e" prot="public" static="no">
+        <name>NUM_BNO055_OFFSET_REGISTERS</name>
+        <initializer>(22)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Offsets registers </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_BNO055.h" line="39" column="9" bodyfile="src/helper/AdafruitSensors/Adafruit_BNO055.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" prot="public" static="no" strong="no">
+        <type></type>
+        <name>adafruit_bno055_opmode_t</name>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5aa31c8eb1dcc62e7dc3e6499eaf8944b8" prot="public">
+          <name>OPERATION_MODE_CONFIG</name>
+          <initializer>= 0X00</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a53a4602c31de70810f22b5e4eba4f072" prot="public">
+          <name>OPERATION_MODE_ACCONLY</name>
+          <initializer>= 0X01</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a36d673166e0c9d451c9d715a56668260" prot="public">
+          <name>OPERATION_MODE_MAGONLY</name>
+          <initializer>= 0X02</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a395bb3b2689101581ca369ac2eaebb41" prot="public">
+          <name>OPERATION_MODE_GYRONLY</name>
+          <initializer>= 0X03</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a2b2be0aa89dc17e0403db5fc02f64ca3" prot="public">
+          <name>OPERATION_MODE_ACCMAG</name>
+          <initializer>= 0X04</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a5ea69ff995bc9161fb7a7b2fc6c746c8" prot="public">
+          <name>OPERATION_MODE_ACCGYRO</name>
+          <initializer>= 0X05</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a4012fbf9aae4670c00e6a6314d9ce474" prot="public">
+          <name>OPERATION_MODE_MAGGYRO</name>
+          <initializer>= 0X06</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a93920e184bae7532db922c6713ffda4e" prot="public">
+          <name>OPERATION_MODE_AMG</name>
+          <initializer>= 0X07</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5abc588dfc0c9cf6c7939618d10b3891e7" prot="public">
+          <name>OPERATION_MODE_IMUPLUS</name>
+          <initializer>= 0X08</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5ad4441b53cd291468803579ae85334e2e" prot="public">
+          <name>OPERATION_MODE_COMPASS</name>
+          <initializer>= 0X09</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a5a15b75b6a35eff39a0163042901bccb" prot="public">
+          <name>OPERATION_MODE_M4G</name>
+          <initializer>= 0X0A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a01202040d4fe809e7764b80abd1e41e1" prot="public">
+          <name>OPERATION_MODE_NDOF_FMC_OFF</name>
+          <initializer>= 0X0B</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5a7aff545bcd830cb1c07c238464cc205d" prot="public">
+          <name>OPERATION_MODE_NDOF</name>
+          <initializer>= 0X0C</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Operation mode settings </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_BNO055.h" line="62" column="1" bodyfile="src/helper/AdafruitSensors/Adafruit_BNO055.h" bodystart="63" bodyend="77"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>This is a library for the BNO055 orientation sensor</para>
+<para>Designed specifically to work with the Adafruit BNO055 Breakout.</para>
+<para>Pick one up today in the adafruit shop! ---<mdash/>&gt; <ulink url="https://www.adafruit.com/product/2472">https://www.adafruit.com/product/2472</ulink></para>
+<para>These sensors use I2C to communicate, 2 pins are required to interface.</para>
+<para>Adafruit invests time and resources providing this open source code, please support Adafruit andopen-source hardware by purchasing products from Adafruit!</para>
+<para>K.Townsend (Adafruit Industries)</para>
+<para>MIT license, all text above must be included in any redistribution </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__ADAFRUIT_BNO055_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__ADAFRUIT_BNO055_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Arduino.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../utility/imumaths.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Adafruit_I2CDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;Adafruit_Sensor.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Adafruit__BNO055_8h_1ac3cdd930d950b35e2041e394d5f44693" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BNO055_ADDRESS_A<sp/>(0x28)</highlight></codeline>
+<codeline lineno="34" refid="Adafruit__BNO055_8h_1aa141fc6fa09b855e6bda7e792bf54e21" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BNO055_ADDRESS_B<sp/>(0x29)</highlight></codeline>
+<codeline lineno="36" refid="Adafruit__BNO055_8h_1a5d61e3776e3b3017ed5e2d84ed9ec578" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BNO055_ID<sp/>(0xA0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Adafruit__BNO055_8h_1a419d749dedf96924ff95aad0c457eb0e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NUM_BNO055_OFFSET_REGISTERS<sp/>(22)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="structadafruit__bno055__offsets__t" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="44" refid="structadafruit__bno055__offsets__t_1a780dba7b02a272e404f7b106447917c1" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1a780dba7b02a272e404f7b106447917c1" kindref="member">accel_offset_x</ref>;<sp/></highlight></codeline>
+<codeline lineno="45" refid="structadafruit__bno055__offsets__t_1aece1106c578d9d3b12c11817d301414f" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1aece1106c578d9d3b12c11817d301414f" kindref="member">accel_offset_y</ref>;<sp/></highlight></codeline>
+<codeline lineno="46" refid="structadafruit__bno055__offsets__t_1a1896c9286039905a69dc86bfca3940bc" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1a1896c9286039905a69dc86bfca3940bc" kindref="member">accel_offset_z</ref>;<sp/></highlight></codeline>
+<codeline lineno="48" refid="structadafruit__bno055__offsets__t_1a0f424e0edf4c5dbfd876a936d5707548" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1a0f424e0edf4c5dbfd876a936d5707548" kindref="member">mag_offset_x</ref>;<sp/></highlight></codeline>
+<codeline lineno="49" refid="structadafruit__bno055__offsets__t_1ad5fb6f2cb2b5fc0f213a451f45c08786" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1ad5fb6f2cb2b5fc0f213a451f45c08786" kindref="member">mag_offset_y</ref>;<sp/></highlight></codeline>
+<codeline lineno="50" refid="structadafruit__bno055__offsets__t_1ae459af922307a2d61c7775f50f2c9dcc" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1ae459af922307a2d61c7775f50f2c9dcc" kindref="member">mag_offset_z</ref>;<sp/></highlight></codeline>
+<codeline lineno="52" refid="structadafruit__bno055__offsets__t_1ac2fdd217eb5429fa19419b5fe07c315c" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1ac2fdd217eb5429fa19419b5fe07c315c" kindref="member">gyro_offset_x</ref>;<sp/></highlight></codeline>
+<codeline lineno="53" refid="structadafruit__bno055__offsets__t_1aa7c8de9501cb39de5252d54cc4a6fa28" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1aa7c8de9501cb39de5252d54cc4a6fa28" kindref="member">gyro_offset_y</ref>;<sp/></highlight></codeline>
+<codeline lineno="54" refid="structadafruit__bno055__offsets__t_1ae5c2c41cd0ec245931e563cd0986e3c1" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1ae5c2c41cd0ec245931e563cd0986e3c1" kindref="member">gyro_offset_z</ref>;<sp/></highlight></codeline>
+<codeline lineno="56" refid="structadafruit__bno055__offsets__t_1a5b7cb188b0937e4218caddc3fd5b43cd" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1a5b7cb188b0937e4218caddc3fd5b43cd" kindref="member">accel_radius</ref>;<sp/></highlight></codeline>
+<codeline lineno="58" refid="structadafruit__bno055__offsets__t_1ad0a4020e407ba70f2802f04c5fd840b6" refkind="member"><highlight class="normal"><sp/><sp/>int16_t<sp/><ref refid="structadafruit__bno055__offsets__t_1ad0a4020e407ba70f2802f04c5fd840b6" kindref="member">mag_radius</ref>;<sp/></highlight></codeline>
+<codeline lineno="59"><highlight class="normal">}<sp/><ref refid="structadafruit__bno055__offsets__t" kindref="compound">adafruit_bno055_offsets_t</ref>;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/>OPERATION_MODE_CONFIG<sp/>=<sp/>0X00,</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/>OPERATION_MODE_ACCONLY<sp/>=<sp/>0X01,</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/>OPERATION_MODE_MAGONLY<sp/>=<sp/>0X02,</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/>OPERATION_MODE_GYRONLY<sp/>=<sp/>0X03,</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/>OPERATION_MODE_ACCMAG<sp/>=<sp/>0X04,</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/>OPERATION_MODE_ACCGYRO<sp/>=<sp/>0X05,</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/>OPERATION_MODE_MAGGYRO<sp/>=<sp/>0X06,</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/>OPERATION_MODE_AMG<sp/>=<sp/>0X07,</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/>OPERATION_MODE_IMUPLUS<sp/>=<sp/>0X08,</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/>OPERATION_MODE_COMPASS<sp/>=<sp/>0X09,</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/>OPERATION_MODE_M4G<sp/>=<sp/>0X0A,</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/>OPERATION_MODE_NDOF_FMC_OFF<sp/>=<sp/>0X0B,</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/>OPERATION_MODE_NDOF<sp/>=<sp/>0X0C</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">}<sp/><ref refid="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" kindref="member">adafruit_bno055_opmode_t</ref>;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="classAdafruit__BNO055" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="classAdafruit__Sensor" kindref="compound">Adafruit_Sensor</ref></highlight></codeline>
+<codeline lineno="84"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="87" refid="classAdafruit__BNO055_1a37bdd791ec4916fb29933a5b78be0485" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Page<sp/>id<sp/>register<sp/>definition<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_PAGE_ID_ADDR<sp/>=<sp/>0X07,</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>PAGE0<sp/>REGISTER<sp/>DEFINITION<sp/>START*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_CHIP_ID_ADDR<sp/>=<sp/>0x00,</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_REV_ID_ADDR<sp/>=<sp/>0x01,</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_REV_ID_ADDR<sp/>=<sp/>0x02,</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_REV_ID_ADDR<sp/>=<sp/>0x03,</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SW_REV_ID_LSB_ADDR<sp/>=<sp/>0x04,</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SW_REV_ID_MSB_ADDR<sp/>=<sp/>0x05,</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_BL_REV_ID_ADDR<sp/>=<sp/>0X06,</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Accel<sp/>data<sp/>register<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_DATA_X_LSB_ADDR<sp/>=<sp/>0X08,</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_DATA_X_MSB_ADDR<sp/>=<sp/>0X09,</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_DATA_Y_LSB_ADDR<sp/>=<sp/>0X0A,</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_DATA_Y_MSB_ADDR<sp/>=<sp/>0X0B,</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_DATA_Z_LSB_ADDR<sp/>=<sp/>0X0C,</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_ACCEL_DATA_Z_MSB_ADDR<sp/>=<sp/>0X0D,</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Mag<sp/>data<sp/>register<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_DATA_X_LSB_ADDR<sp/>=<sp/>0X0E,</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_DATA_X_MSB_ADDR<sp/>=<sp/>0X0F,</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_DATA_Y_LSB_ADDR<sp/>=<sp/>0X10,</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_DATA_Y_MSB_ADDR<sp/>=<sp/>0X11,</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_DATA_Z_LSB_ADDR<sp/>=<sp/>0X12,</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_MAG_DATA_Z_MSB_ADDR<sp/>=<sp/>0X13,</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Gyro<sp/>data<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_DATA_X_LSB_ADDR<sp/>=<sp/>0X14,</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_DATA_X_MSB_ADDR<sp/>=<sp/>0X15,</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_DATA_Y_LSB_ADDR<sp/>=<sp/>0X16,</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_DATA_Y_MSB_ADDR<sp/>=<sp/>0X17,</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_DATA_Z_LSB_ADDR<sp/>=<sp/>0X18,</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GYRO_DATA_Z_MSB_ADDR<sp/>=<sp/>0X19,</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Euler<sp/>data<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_EULER_H_LSB_ADDR<sp/>=<sp/>0X1A,</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_EULER_H_MSB_ADDR<sp/>=<sp/>0X1B,</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_EULER_R_LSB_ADDR<sp/>=<sp/>0X1C,</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_EULER_R_MSB_ADDR<sp/>=<sp/>0X1D,</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_EULER_P_LSB_ADDR<sp/>=<sp/>0X1E,</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_EULER_P_MSB_ADDR<sp/>=<sp/>0X1F,</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Quaternion<sp/>data<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_W_LSB_ADDR<sp/>=<sp/>0X20,</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_W_MSB_ADDR<sp/>=<sp/>0X21,</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_X_LSB_ADDR<sp/>=<sp/>0X22,</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_X_MSB_ADDR<sp/>=<sp/>0X23,</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_Y_LSB_ADDR<sp/>=<sp/>0X24,</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_Y_MSB_ADDR<sp/>=<sp/>0X25,</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_Z_LSB_ADDR<sp/>=<sp/>0X26,</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_QUATERNION_DATA_Z_MSB_ADDR<sp/>=<sp/>0X27,</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Linear<sp/>acceleration<sp/>data<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_LINEAR_ACCEL_DATA_X_LSB_ADDR<sp/>=<sp/>0X28,</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_LINEAR_ACCEL_DATA_X_MSB_ADDR<sp/>=<sp/>0X29,</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_LINEAR_ACCEL_DATA_Y_LSB_ADDR<sp/>=<sp/>0X2A,</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_LINEAR_ACCEL_DATA_Y_MSB_ADDR<sp/>=<sp/>0X2B,</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_LINEAR_ACCEL_DATA_Z_LSB_ADDR<sp/>=<sp/>0X2C,</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_LINEAR_ACCEL_DATA_Z_MSB_ADDR<sp/>=<sp/>0X2D,</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Gravity<sp/>data<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GRAVITY_DATA_X_LSB_ADDR<sp/>=<sp/>0X2E,</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GRAVITY_DATA_X_MSB_ADDR<sp/>=<sp/>0X2F,</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GRAVITY_DATA_Y_LSB_ADDR<sp/>=<sp/>0X30,</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GRAVITY_DATA_Y_MSB_ADDR<sp/>=<sp/>0X31,</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GRAVITY_DATA_Z_LSB_ADDR<sp/>=<sp/>0X32,</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_GRAVITY_DATA_Z_MSB_ADDR<sp/>=<sp/>0X33,</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Temperature<sp/>data<sp/>register<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_TEMP_ADDR<sp/>=<sp/>0X34,</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Status<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_CALIB_STAT_ADDR<sp/>=<sp/>0X35,</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SELFTEST_RESULT_ADDR<sp/>=<sp/>0X36,</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_INTR_STAT_ADDR<sp/>=<sp/>0X37,</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SYS_CLK_STAT_ADDR<sp/>=<sp/>0X38,</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SYS_STAT_ADDR<sp/>=<sp/>0X39,</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SYS_ERR_ADDR<sp/>=<sp/>0X3A,</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Unit<sp/>selection<sp/>register<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_UNIT_SEL_ADDR<sp/>=<sp/>0X3B,</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Mode<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_OPR_MODE_ADDR<sp/>=<sp/>0X3D,</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_PWR_MODE_ADDR<sp/>=<sp/>0X3E,</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SYS_TRIGGER_ADDR<sp/>=<sp/>0X3F,</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_TEMP_SOURCE_ADDR<sp/>=<sp/>0X40,</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Axis<sp/>remap<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_AXIS_MAP_CONFIG_ADDR<sp/>=<sp/>0X41,</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_AXIS_MAP_SIGN_ADDR<sp/>=<sp/>0X42,</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SIC<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_0_LSB_ADDR<sp/>=<sp/>0X43,</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_0_MSB_ADDR<sp/>=<sp/>0X44,</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_1_LSB_ADDR<sp/>=<sp/>0X45,</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_1_MSB_ADDR<sp/>=<sp/>0X46,</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_2_LSB_ADDR<sp/>=<sp/>0X47,</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_2_MSB_ADDR<sp/>=<sp/>0X48,</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_3_LSB_ADDR<sp/>=<sp/>0X49,</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_3_MSB_ADDR<sp/>=<sp/>0X4A,</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_4_LSB_ADDR<sp/>=<sp/>0X4B,</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_4_MSB_ADDR<sp/>=<sp/>0X4C,</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_5_LSB_ADDR<sp/>=<sp/>0X4D,</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_5_MSB_ADDR<sp/>=<sp/>0X4E,</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_6_LSB_ADDR<sp/>=<sp/>0X4F,</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_6_MSB_ADDR<sp/>=<sp/>0X50,</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_7_LSB_ADDR<sp/>=<sp/>0X51,</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_7_MSB_ADDR<sp/>=<sp/>0X52,</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_8_LSB_ADDR<sp/>=<sp/>0X53,</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>BNO055_SIC_MATRIX_8_MSB_ADDR<sp/>=<sp/>0X54,</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Accelerometer<sp/>Offset<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_OFFSET_X_LSB_ADDR<sp/>=<sp/>0X55,</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_OFFSET_X_MSB_ADDR<sp/>=<sp/>0X56,</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_OFFSET_Y_LSB_ADDR<sp/>=<sp/>0X57,</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_OFFSET_Y_MSB_ADDR<sp/>=<sp/>0X58,</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_OFFSET_Z_LSB_ADDR<sp/>=<sp/>0X59,</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_OFFSET_Z_MSB_ADDR<sp/>=<sp/>0X5A,</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Magnetometer<sp/>Offset<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_OFFSET_X_LSB_ADDR<sp/>=<sp/>0X5B,</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_OFFSET_X_MSB_ADDR<sp/>=<sp/>0X5C,</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_OFFSET_Y_LSB_ADDR<sp/>=<sp/>0X5D,</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_OFFSET_Y_MSB_ADDR<sp/>=<sp/>0X5E,</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_OFFSET_Z_LSB_ADDR<sp/>=<sp/>0X5F,</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_OFFSET_Z_MSB_ADDR<sp/>=<sp/>0X60,</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Gyroscope<sp/>Offset<sp/>register<sp/>s*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>GYRO_OFFSET_X_LSB_ADDR<sp/>=<sp/>0X61,</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/>GYRO_OFFSET_X_MSB_ADDR<sp/>=<sp/>0X62,</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>GYRO_OFFSET_Y_LSB_ADDR<sp/>=<sp/>0X63,</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/>GYRO_OFFSET_Y_MSB_ADDR<sp/>=<sp/>0X64,</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/>GYRO_OFFSET_Z_LSB_ADDR<sp/>=<sp/>0X65,</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>GYRO_OFFSET_Z_MSB_ADDR<sp/>=<sp/>0X66,</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Radius<sp/>registers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_RADIUS_LSB_ADDR<sp/>=<sp/>0X67,</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/>ACCEL_RADIUS_MSB_ADDR<sp/>=<sp/>0X68,</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_RADIUS_LSB_ADDR<sp/>=<sp/>0X69,</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>MAG_RADIUS_MSB_ADDR<sp/>=<sp/>0X6A</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/>}<sp/><ref refid="classAdafruit__BNO055_1a37bdd791ec4916fb29933a5b78be0485" kindref="member">adafruit_bno055_reg_t</ref>;</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237" refid="classAdafruit__BNO055_1ae61dcad8ce3c5e6ffd701011cf75ca4a" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>POWER_MODE_NORMAL<sp/>=<sp/>0X00,</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/>POWER_MODE_LOWPOWER<sp/>=<sp/>0X01,</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/>POWER_MODE_SUSPEND<sp/>=<sp/>0X02</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/>}<sp/><ref refid="classAdafruit__BNO055_1ae61dcad8ce3c5e6ffd701011cf75ca4a" kindref="member">adafruit_bno055_powermode_t</ref>;</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="245" refid="classAdafruit__BNO055_1a14148c0000d1f13e4438c6dca1e386f2" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P0<sp/>=<sp/>0x21,</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P1<sp/>=<sp/>0x24,<sp/></highlight><highlight class="comment">//<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P2<sp/>=<sp/>0x24,</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P3<sp/>=<sp/>0x21,</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P4<sp/>=<sp/>0x24,</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P5<sp/>=<sp/>0x21,</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P6<sp/>=<sp/>0x21,</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_CONFIG_P7<sp/>=<sp/>0x24</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/>}<sp/><ref refid="classAdafruit__BNO055_1a14148c0000d1f13e4438c6dca1e386f2" kindref="member">adafruit_bno055_axis_remap_config_t</ref>;</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="258" refid="classAdafruit__BNO055_1a2456a57a97fb940f07b08319580b2e2f" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P0<sp/>=<sp/>0x04,</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P1<sp/>=<sp/>0x00,<sp/></highlight><highlight class="comment">//<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P2<sp/>=<sp/>0x06,</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P3<sp/>=<sp/>0x02,</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P4<sp/>=<sp/>0x03,</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P5<sp/>=<sp/>0x01,</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P6<sp/>=<sp/>0x07,</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/>REMAP_SIGN_P7<sp/>=<sp/>0x05</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/>}<sp/><ref refid="classAdafruit__BNO055_1a2456a57a97fb940f07b08319580b2e2f" kindref="member">adafruit_bno055_axis_remap_sign_t</ref>;</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight></codeline>
+<codeline lineno="271" refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t" refkind="compound"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="273" refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1ad16ef1827302a09c31bcb264ff4579e7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1ad16ef1827302a09c31bcb264ff4579e7" kindref="member">accel_rev</ref>;<sp/></highlight></codeline>
+<codeline lineno="274" refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1ae6ce4bc850654ade8d9978a1354e0532" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1ae6ce4bc850654ade8d9978a1354e0532" kindref="member">mag_rev</ref>;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="275" refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1aa93ab742ae73adbec81c47195da38c8c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1aa93ab742ae73adbec81c47195da38c8c" kindref="member">gyro_rev</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="276" refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1a2699cc1023a026c17db56f6e2fe289ac" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1a2699cc1023a026c17db56f6e2fe289ac" kindref="member">sw_rev</ref>;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="277" refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1a17b2372a03dfcb8eaf9a8fab9d511e48" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t_1a17b2372a03dfcb8eaf9a8fab9d511e48" kindref="member">bl_rev</ref>;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/>}<sp/><ref refid="structAdafruit__BNO055_1_1adafruit__bno055__rev__info__t" kindref="compound">adafruit_bno055_rev_info_t</ref>;</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight></codeline>
+<codeline lineno="281" refid="classAdafruit__BNO055_1aca6c5acffc9a752e5309ff2bb21f3e25" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/>VECTOR_ACCELEROMETER<sp/>=<sp/>BNO055_ACCEL_DATA_X_LSB_ADDR,</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/>VECTOR_MAGNETOMETER<sp/>=<sp/>BNO055_MAG_DATA_X_LSB_ADDR,</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><sp/><sp/><sp/><sp/>VECTOR_GYROSCOPE<sp/>=<sp/>BNO055_GYRO_DATA_X_LSB_ADDR,</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/>VECTOR_EULER<sp/>=<sp/>BNO055_EULER_H_LSB_ADDR,</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/>VECTOR_LINEARACCEL<sp/>=<sp/>BNO055_LINEAR_ACCEL_DATA_X_LSB_ADDR,</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/>VECTOR_GRAVITY<sp/>=<sp/>BNO055_GRAVITY_DATA_X_LSB_ADDR</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/>}<sp/><ref refid="classAdafruit__BNO055_1aca6c5acffc9a752e5309ff2bb21f3e25" kindref="member">adafruit_vector_type_t</ref>;</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref>(int32_t<sp/>sensorID<sp/>=<sp/>-1,<sp/>uint8_t<sp/>address<sp/>=<sp/><ref refid="Adafruit__BNO055_8h_1ac3cdd930d950b35e2041e394d5f44693" kindref="member">BNO055_ADDRESS_A</ref>,</highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>TwoWire<sp/>*theWire<sp/>=<sp/>&amp;Wire);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin(<ref refid="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" kindref="member">adafruit_bno055_opmode_t</ref><sp/>mode<sp/>=<sp/>OPERATION_MODE_NDOF);</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setMode(<ref refid="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" kindref="member">adafruit_bno055_opmode_t</ref><sp/>mode);</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" kindref="member">adafruit_bno055_opmode_t</ref><sp/>getMode();</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setAxisRemap(<ref refid="classAdafruit__BNO055_1a14148c0000d1f13e4438c6dca1e386f2" kindref="member">adafruit_bno055_axis_remap_config_t</ref><sp/>remapcode);</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setAxisSign(<ref refid="classAdafruit__BNO055_1a2456a57a97fb940f07b08319580b2e2f" kindref="member">adafruit_bno055_axis_remap_sign_t</ref><sp/>remapsign);</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>getRevInfo(adafruit_bno055_rev_info_t<sp/>*);</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setExtCrystalUse(</highlight><highlight class="keywordtype">boolean</highlight><highlight class="normal"><sp/>usextal);</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>getSystemStatus(uint8_t<sp/>*system_status,<sp/>uint8_t<sp/>*self_test_result,</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>*system_error);</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>getCalibration(uint8_t<sp/>*system,<sp/>uint8_t<sp/>*gyro,<sp/>uint8_t<sp/>*accel,</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>*mag);</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/>evo_imumaths::Vector&lt;3&gt;<sp/>getVector(<ref refid="classAdafruit__BNO055_1aca6c5acffc9a752e5309ff2bb21f3e25" kindref="member">adafruit_vector_type_t</ref><sp/>vector_type);</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/>evo_imumaths::Quaternion<sp/>getQuat();</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/>int8_t<sp/>getTemp();</highlight></codeline>
+<codeline lineno="309"><highlight class="normal"></highlight></codeline>
+<codeline lineno="310"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">/*<sp/>Adafruit_Sensor<sp/>implementation<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="311" refid="classAdafruit__BNO055_1a8c91811617bd61d7c130ae8b79dd58ee" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classAdafruit__BNO055_1a8c91811617bd61d7c130ae8b79dd58ee" kindref="member">getEvent</ref>(<ref refid="structsensors__event__t" kindref="compound">sensors_event_t</ref><sp/>*);</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classAdafruit__BNO055_1a8c91811617bd61d7c130ae8b79dd58ee" kindref="member">getEvent</ref>(<ref refid="structsensors__event__t" kindref="compound">sensors_event_t</ref><sp/>*,<sp/><ref refid="classAdafruit__BNO055_1aca6c5acffc9a752e5309ff2bb21f3e25" kindref="member">adafruit_vector_type_t</ref>);</highlight></codeline>
+<codeline lineno="313" refid="classAdafruit__BNO055_1a1a0849285f6cebde09b4812d9683010c" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classAdafruit__BNO055_1a1a0849285f6cebde09b4812d9683010c" kindref="member">getSensor</ref>(<ref refid="structsensor__t" kindref="compound">sensor_t</ref><sp/>*);</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">/*<sp/>Functions<sp/>to<sp/>deal<sp/>with<sp/>raw<sp/>calibration<sp/>data<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="316"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>getSensorOffsets(uint8_t<sp/>*calibData);</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>getSensorOffsets(<ref refid="structadafruit__bno055__offsets__t" kindref="compound">adafruit_bno055_offsets_t</ref><sp/>&amp;offsets_type);</highlight></codeline>
+<codeline lineno="318"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setSensorOffsets(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*calibData);</highlight></codeline>
+<codeline lineno="319"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setSensorOffsets(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structadafruit__bno055__offsets__t" kindref="compound">adafruit_bno055_offsets_t</ref><sp/>&amp;offsets_type);</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>isFullyCalibrated();</highlight></codeline>
+<codeline lineno="321"><highlight class="normal"></highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">/*<sp/>Power<sp/>managments<sp/>functions<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="323"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>enterSuspendMode();</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>enterNormalMode();</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"></highlight></codeline>
+<codeline lineno="326"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal"><sp/>read8(<ref refid="classAdafruit__BNO055_1a37bdd791ec4916fb29933a5b78be0485" kindref="member">adafruit_bno055_reg_t</ref>);</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>readLen(<ref refid="classAdafruit__BNO055_1a37bdd791ec4916fb29933a5b78be0485" kindref="member">adafruit_bno055_reg_t</ref>,<sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal"><sp/>*buffer,<sp/>uint8_t<sp/>len);</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>write8(<ref refid="classAdafruit__BNO055_1a37bdd791ec4916fb29933a5b78be0485" kindref="member">adafruit_bno055_reg_t</ref>,<sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal"><sp/>value);</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"></highlight></codeline>
+<codeline lineno="331"><highlight class="normal"><sp/><sp/><ref refid="classAdafruit__I2CDevice" kindref="compound">Adafruit_I2CDevice</ref><sp/>*i2c_dev<sp/>=<sp/>NULL;<sp/></highlight></codeline>
+<codeline lineno="332"><highlight class="normal"></highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/>int32_t<sp/>_sensorID;</highlight></codeline>
+<codeline lineno="334"><highlight class="normal"><sp/><sp/><ref refid="Adafruit__BNO055_8h_1ae17c9a069a2744d4dd4b0c67923618b5" kindref="member">adafruit_bno055_opmode_t</ref><sp/>_mode;</highlight></codeline>
+<codeline lineno="335"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"></highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/helper/AdafruitSensors/Adafruit_BNO055.h"/>
+  </compounddef>
+</doxygen>

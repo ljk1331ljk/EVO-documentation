@@ -1,0 +1,625 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="EvoX1EV2Protocol_8h" kind="file" language="C++">
+    <compoundname>EvoX1EV2Protocol.h</compoundname>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">stddef.h</includes>
+    <includedby refid="EvoX1EV2_8h" local="yes">src/EvoX1EV2.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>src/helper/EvoX1EV2Protocol.h</label>
+        <link refid="EvoX1EV2Protocol_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="4">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="3">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>src/EvoX1EV2.h</label>
+        <link refid="EvoX1EV2_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/controllers/SelectedController.h</label>
+        <link refid="SelectedController_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>src/helper/EvoBQ25887.h</label>
+        <link refid="EvoBQ25887_8h_source"/>
+      </node>
+      <node id="7">
+        <label>src/helper/EvoHC05.h</label>
+        <link refid="EvoHC05_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>src/helper/EvoPWMDriver.h</label>
+        <link refid="EvoPWMDriver_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>src/helper/EvoSensorPort.h</label>
+        <link refid="EvoSensorPort_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/helper/EvoX1EV2Protocol.h</label>
+        <link refid="EvoX1EV2Protocol_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>src/motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>src/motors/EvoServo.h</label>
+        <link refid="EvoServo_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>src/pybricks/EvoHub.h</label>
+        <link refid="EvoHub_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>src/pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>src/robotics/EvoMotion.h</label>
+        <link refid="EvoMotion_8h"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>src/robotics/EvoMotorPair.h</label>
+        <link refid="EvoMotorPair_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>src/robotics/EvoTrace.h</label>
+        <link refid="EvoTrace_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>src/sensors/EV3ColorSensor.h</label>
+        <link refid="EV3ColorSensor_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>src/sensors/EV3TouchSensor.h</label>
+        <link refid="EV3TouchSensor_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1abd6f16ae4a317cb9d3ebd92046a3a82e" prot="public" static="no">
+        <name>EVO_FRAME_SIZE</name>
+        <initializer>288</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="9" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="9" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1ab069f37a1a28f97400fbb424bd548884" prot="public" static="no">
+        <name>EVO_PAYLOAD_SIZE</name>
+        <initializer>256</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="10" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1a1eb843ca822a85b5597978c0cb7fc22e" prot="public" static="no">
+        <name>EVO_MOTOR_PORTS</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="11" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1a706d53ef316f205b8d941f08052ffcae" prot="public" static="no">
+        <name>EVO_MOTOR_MASK</name>
+        <initializer>0x3fu</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="12" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1a6d20b4f161c02d8f0834faa6b777d852" prot="public" static="no">
+        <name>EVO_CAP_MOTOR_BATCH</name>
+        <initializer>1u</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="13" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1a28cfcfb9c5e4660f95ad766bf70f0bc2" prot="public" static="no">
+        <name>EVO_CAP_SLOW_DECAY</name>
+        <initializer>2u</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="14" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1a9689686b70a9765a64dc2395b550ebac" prot="public" static="no">
+        <name>EVO_DUTY_BRAKE</name>
+        <initializer>INT32_MIN</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="15" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1a014affbedb83d055b005652f568e26c0" prot="public" static="no">
+        <name>EVO_PROTOCOL_VERSION</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="16" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="EvoX1EV2Protocol_8h_1ae662aff1a1204fa5c2ba0cc771b5140b" prot="public" static="no">
+        <name>EVO_FRAME_MAGIC</name>
+        <initializer>0x32564f45u</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="17" column="9" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9" prot="public" static="no" strong="no">
+        <type></type>
+        <name>EvoCommand</name>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9ad757c29421d2d76ab19dfbf24fd006dd" prot="public">
+          <name>EVO_INFO</name>
+          <initializer>=1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9a989777fd7e4e055872286b90dc31b70f" prot="public">
+          <name>EVO_MOTOR</name>
+          <initializer>=2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9ab12d9c705f2eae46a498ea60ea912e54" prot="public">
+          <name>EVO_COUNTS</name>
+          <initializer>=3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9a990baf1d0c9af7ed718761c1173a5548" prot="public">
+          <name>EVO_ZERO</name>
+          <initializer>=4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9aa1d4fdf0c064e83d4ed7b7560cbe6e7b" prot="public">
+          <name>EVO_STOP</name>
+          <initializer>=5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9a1a9d82d0205fdae53c6e80cb4bc4fb47" prot="public">
+          <name>EVO_CONFIRM</name>
+          <initializer>=6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9a8d636f70e1ae39579b68ddfa8f4e5e74" prot="public">
+          <name>EVO_MOTOR_BATCH</name>
+          <initializer>=7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9a8818c20c919056bd59196f1621c6d432" prot="public">
+          <name>EVO_SLOW_DECAY</name>
+          <initializer>=8</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9af5ed3ef60e4ec75dd29f23bd2f17b212" prot="public">
+          <name>EVO_UPDATE_BEGIN</name>
+          <initializer>=16</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9a9e08d1c657a70f17a0708cd20ac8d99a" prot="public">
+          <name>EVO_UPDATE_DATA</name>
+          <initializer>=17</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9ac019e7b48dc0db19eb18b02d7df81a8f" prot="public">
+          <name>EVO_UPDATE_COMMIT</name>
+          <initializer>=18</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a939431dd6aa8a0a0898b2a1ea073d9f9ab71aeb0afc862b423d1d4c68865554a5" prot="public">
+          <name>EVO_UPDATE_ABORT</name>
+          <initializer>=19</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="18" column="1" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="18" bodyend="20"/>
+      </memberdef>
+      <memberdef kind="enum" id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8" prot="public" static="no" strong="no">
+        <type></type>
+        <name>EvoStatus</name>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8aee83f2195f1a26caeda9764cfb31154d" prot="public">
+          <name>EVO_OK</name>
+          <initializer>=0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8a596a1d6f5c562ec5e16afb0b4796ee6a" prot="public">
+          <name>EVO_BAD_FRAME</name>
+          <initializer>=1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8ad1c9275ea218c07ed87c73d81fabb430" prot="public">
+          <name>EVO_BAD_ARGUMENT</name>
+          <initializer>=2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8a716f14c06a27c13dded5599976c485d4" prot="public">
+          <name>EVO_BAD_STATE</name>
+          <initializer>=3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8acd235726dc20cd369bc0f6edcede5148" prot="public">
+          <name>EVO_FLASH_ERROR</name>
+          <initializer>=4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoX1EV2Protocol_8h_1a031ef11e6e91c9f1afc5487c25d184a8a519111cb081ef09d4bce748d43cfb1b4" prot="public">
+          <name>EVO_BAD_IMAGE</name>
+          <initializer>=5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="21" column="1" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="21" bodyend="22"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1ad82e58c65256a8f57906176e3b44581a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>static uint16_t evo_get16</definition>
+        <argsstring>(const uint8_t *p)</argsstring>
+        <name>evo_get16</name>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="23" column="24" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="23" bodyend="23"/>
+      </memberdef>
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1ad3a3d9cd7f1857787c6225c33b39c669" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t evo_get32</definition>
+        <argsstring>(const uint8_t *p)</argsstring>
+        <name>evo_get32</name>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="24" column="24" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="24" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1a50099647fb6749fd047be96d75383434" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void evo_put16</definition>
+        <argsstring>(uint8_t *p, uint16_t v)</argsstring>
+        <name>evo_put16</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="25" column="20" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="25" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1a8d73ffe0ff22b3cb68b502ec9f345bbb" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void evo_put32</definition>
+        <argsstring>(uint8_t *p, uint32_t v)</argsstring>
+        <name>evo_put32</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="26" column="20" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="26" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1a1290c1d023adb002123f1d0c1a38f29c" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t evo_crc_update</definition>
+        <argsstring>(uint32_t crc, const uint8_t *p, size_t n)</argsstring>
+        <name>evo_crc_update</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>crc</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="27" column="24" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="27" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1aa45b4b91068d85cf2fc4e456e03a6ab3" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t evo_crc</definition>
+        <argsstring>(const uint8_t *p, size_t n)</argsstring>
+        <name>evo_crc</name>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="30" column="24" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="30" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="EvoX1EV2Protocol_8h_1a636e5b786faa447b1b025d3f2ec9e6d7" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int evo_frame_valid</definition>
+        <argsstring>(const uint8_t *p)</argsstring>
+        <name>evo_frame_valid</name>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/EvoX1EV2Protocol.h" line="31" column="19" bodyfile="src/helper/EvoX1EV2Protocol.h" bodystart="31" bodyend="34"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>EVO_X1EV2_PROTOCOL_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_X1EV2_PROTOCOL_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Wire<sp/>format:<sp/>little<sp/>endian,<sp/>fixed<sp/>288-byte<sp/>request<sp/>and<sp/>response<sp/>frames.</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>0:<sp/>magic,<sp/>4:<sp/>version,<sp/>5:<sp/>command,<sp/>6:<sp/>sequence,<sp/>8:<sp/>argument,</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>12:<sp/>length,<sp/>14:<sp/>status,<sp/>16:<sp/>payload<sp/>(256<sp/>bytes),<sp/>284:<sp/>frame<sp/>CRC32.<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_FRAME_SIZE<sp/>288</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_PAYLOAD_SIZE<sp/>256</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_MOTOR_PORTS<sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_MOTOR_MASK<sp/>0x3fu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_CAP_MOTOR_BATCH<sp/>1u</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_CAP_SLOW_DECAY<sp/>2u</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_DUTY_BRAKE<sp/>INT32_MIN</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_PROTOCOL_VERSION<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_FRAME_MAGIC<sp/>0x32564f45u</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>EvoCommand<sp/>{<sp/>EVO_INFO=1,<sp/>EVO_MOTOR=2,<sp/>EVO_COUNTS=3,<sp/>EVO_ZERO=4,</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>EVO_STOP=5,<sp/>EVO_CONFIRM=6,<sp/>EVO_MOTOR_BATCH=7,<sp/>EVO_SLOW_DECAY=8,<sp/>EVO_UPDATE_BEGIN=16,<sp/>EVO_UPDATE_DATA=17,</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>EVO_UPDATE_COMMIT=18,<sp/>EVO_UPDATE_ABORT=19<sp/>};</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>EvoStatus<sp/>{<sp/>EVO_OK=0,<sp/>EVO_BAD_FRAME=1,<sp/>EVO_BAD_ARGUMENT=2,</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/>EVO_BAD_STATE=3,<sp/>EVO_FLASH_ERROR=4,<sp/>EVO_BAD_IMAGE=5<sp/>};</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint16_t<sp/>evo_get16(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*p)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>p[0]<sp/>|<sp/>((uint16_t)p[1]&lt;&lt;8);<sp/>}</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>evo_get32(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*p)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>evo_get16(p)<sp/>|<sp/>((uint32_t)evo_get16(p+2)&lt;&lt;16);<sp/>}</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>evo_put16(uint8_t<sp/>*p,uint16_t<sp/>v)<sp/>{<sp/>p[0]=(uint8_t)v;p[1]=(uint8_t)(v&gt;&gt;8);<sp/>}</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>evo_put32(uint8_t<sp/>*p,uint32_t<sp/>v)<sp/>{<sp/>evo_put16(p,(uint16_t)v);evo_put16(p+2,(uint16_t)(v&gt;&gt;16));<sp/>}</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>evo_crc_update(uint32_t<sp/>crc,</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*p,</highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n)<sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(n--)<sp/>{<sp/>crc^=*p++;</highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/>i=0;i&lt;8;i++)<sp/>crc=(crc&gt;&gt;1)^((0u-(crc&amp;1u))&amp;0xedb88320u);<sp/>}<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>crc;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>evo_crc(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*p,</highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>~evo_crc_update(0xffffffffu,p,n);<sp/>}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>evo_frame_valid(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*p)<sp/>{</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>evo_get32(p)==EVO_FRAME_MAGIC<sp/>&amp;&amp;<sp/>p[4]==EVO_PROTOCOL_VERSION<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>evo_get16(p+12)&lt;=EVO_PAYLOAD_SIZE<sp/>&amp;&amp;<sp/>evo_get32(p+284)==evo_crc(p,284);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/helper/EvoX1EV2Protocol.h"/>
+  </compounddef>
+</doxygen>

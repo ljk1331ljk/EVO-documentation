@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1details_1_1final__task" kind="struct" language="C++" prot="public" final="yes">
+    <compoundname>ghostl::details::final_task</compoundname>
+    <innerclass refid="structghostl_1_1details_1_1final__task_1_1promise__type" prot="public">ghostl::details::final_task::promise_type</innerclass>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structghostl_1_1details_1_1final__task_1a695fe45190a06e1b11effe61157b60af" prot="public" static="no" mutable="no">
+        <type>std::coroutine_handle&lt; promise_type &gt;</type>
+        <definition>std::coroutine_handle&lt;promise_type&gt; ghostl::details::final_task::coroutine</definition>
+        <argsstring></argsstring>
+        <name>coroutine</name>
+        <qualifiedname>ghostl::details::final_task::coroutine</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="45" column="35" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1aa12e4f01685a17eced2dd353c657147e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::details::final_task::final_task</definition>
+        <argsstring>()=default</argsstring>
+        <name>final_task</name>
+        <qualifiedname>ghostl::details::final_task::final_task</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="43" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1details_1_1final__task_1a038d62e2fa8dadac8bb171d446189a03" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::details::final_task::final_task</definition>
+        <argsstring>(std::coroutine_handle&lt; promise_type &gt; &amp;&amp;handle)</argsstring>
+        <name>final_task</name>
+        <qualifiedname>ghostl::details::final_task::final_task</qualifiedname>
+        <param>
+          <type>std::coroutine_handle&lt; promise_type &gt; &amp;&amp;</type>
+          <declname>handle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="44" column="13" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="44" bodyend="44"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/run_task.h" line="30" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/run_task.h" bodystart="31" bodyend="46"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1details_1_1final__task_1a695fe45190a06e1b11effe61157b60af" prot="public" virt="non-virtual"><scope>ghostl::details::final_task</scope><name>coroutine</name></member>
+      <member refid="structghostl_1_1details_1_1final__task_1aa12e4f01685a17eced2dd353c657147e" prot="public" virt="non-virtual"><scope>ghostl::details::final_task</scope><name>final_task</name></member>
+      <member refid="structghostl_1_1details_1_1final__task_1a038d62e2fa8dadac8bb171d446189a03" prot="public" virt="non-virtual"><scope>ghostl::details::final_task</scope><name>final_task</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,504 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classAdafruit__TCS34725" kind="class" language="C++" prot="public">
+    <compoundname>Adafruit_TCS34725</compoundname>
+    <includes refid="Adafruit__TCS34725_8h" local="no">Adafruit_TCS34725.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classAdafruit__TCS34725_1ae82f0da6ab7ef5f0015ef4f6d0f2f6e2" prot="private" static="no" mutable="no">
+        <type><ref refid="classAdafruit__I2CDevice" kindref="compound">Adafruit_I2CDevice</ref> *</type>
+        <definition>Adafruit_I2CDevice* Adafruit_TCS34725::i2c_dev</definition>
+        <argsstring></argsstring>
+        <name>i2c_dev</name>
+        <qualifiedname>Adafruit_TCS34725::i2c_dev</qualifiedname>
+        <initializer>= NULL</initializer>
+        <briefdescription>
+<para>Pointer to I2C bus interface. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="225" column="22" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="225" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__TCS34725_1ae9368bc77b501044f034d5d9ad3266ba" prot="private" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean Adafruit_TCS34725::_tcs34725Initialised</definition>
+        <argsstring></argsstring>
+        <name>_tcs34725Initialised</name>
+        <qualifiedname>Adafruit_TCS34725::_tcs34725Initialised</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="226" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="226" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__TCS34725_1ae614cd13b99a10b8e05ec78cab05c700" prot="private" static="no" mutable="no">
+        <type><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref></type>
+        <definition>tcs34725Gain_t Adafruit_TCS34725::_tcs34725Gain</definition>
+        <argsstring></argsstring>
+        <name>_tcs34725Gain</name>
+        <qualifiedname>Adafruit_TCS34725::_tcs34725Gain</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="227" column="18" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="227" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classAdafruit__TCS34725_1aec0173cedb63271e4b8823fa7cda068f" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_TCS34725::_tcs34725IntegrationTime</definition>
+        <argsstring></argsstring>
+        <name>_tcs34725IntegrationTime</name>
+        <qualifiedname>Adafruit_TCS34725::_tcs34725IntegrationTime</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="228" column="11" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="228" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a143394a3795979f36026d8b2697c2ec8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>Adafruit_TCS34725::Adafruit_TCS34725</definition>
+        <argsstring>(uint8_t=TCS34725_INTEGRATIONTIME_2_4MS, tcs34725Gain_t=TCS34725_GAIN_1X)</argsstring>
+        <name>Adafruit_TCS34725</name>
+        <qualifiedname>Adafruit_TCS34725::Adafruit_TCS34725</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <defval><ref refid="Adafruit__TCS34725_8h_1aa54c5952f64643a186797f9645de84c2" kindref="member">TCS34725_INTEGRATIONTIME_2_4MS</ref></defval>
+        </param>
+        <param>
+          <type><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref></type>
+          <defval><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9aae1a2aedc525bdbeefa83efdf1e6bdafa" kindref="member">TCS34725_GAIN_1X</ref></defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="200" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a99e1e22f906323f87f679973712cc2c1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean Adafruit_TCS34725::begin</definition>
+        <argsstring>(uint8_t addr=TCS34725_ADDRESS, TwoWire *theWire=&amp;Wire)</argsstring>
+        <name>begin</name>
+        <qualifiedname>Adafruit_TCS34725::begin</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>addr</declname>
+          <defval><ref refid="Adafruit__TCS34725_8h_1a7820ab2667efabd476bda3a28ff7cbe9" kindref="member">TCS34725_ADDRESS</ref></defval>
+        </param>
+        <param>
+          <type>TwoWire *</type>
+          <declname>theWire</declname>
+          <defval>&amp;Wire</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="203" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a040d24cd2ddd903180afedf3fe250f45" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean Adafruit_TCS34725::init</definition>
+        <argsstring>()</argsstring>
+        <name>init</name>
+        <qualifiedname>Adafruit_TCS34725::init</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="204" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a8e3e61e4c831cc0fbf5a2e8ac8d41a88" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::setIntegrationTime</definition>
+        <argsstring>(uint8_t it)</argsstring>
+        <name>setIntegrationTime</name>
+        <qualifiedname>Adafruit_TCS34725::setIntegrationTime</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>it</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="206" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a6be06315a9d33f76e44550f574f023a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::setGain</definition>
+        <argsstring>(tcs34725Gain_t gain)</argsstring>
+        <name>setGain</name>
+        <qualifiedname>Adafruit_TCS34725::setGain</qualifiedname>
+        <param>
+          <type><ref refid="Adafruit__TCS34725_8h_1a23611ba111ac38012551332ee7189f9a" kindref="member">tcs34725Gain_t</ref></type>
+          <declname>gain</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="207" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1abd9946a9baab1e0c76248cfe1864ea27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::getRawData</definition>
+        <argsstring>(uint16_t *r, uint16_t *g, uint16_t *b, uint16_t *c)</argsstring>
+        <name>getRawData</name>
+        <qualifiedname>Adafruit_TCS34725::getRawData</qualifiedname>
+        <param>
+          <type>uint16_t *</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="208" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a00117af3b2ae21c8597e1e72d9171fe1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::getRGB</definition>
+        <argsstring>(float *r, float *g, float *b)</argsstring>
+        <name>getRGB</name>
+        <qualifiedname>Adafruit_TCS34725::getRGB</qualifiedname>
+        <param>
+          <type>float *</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>float *</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>float *</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="209" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a25e1eb0a66a2b0a5948ab4eac4ccb4c9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::getRawDataOneShot</definition>
+        <argsstring>(uint16_t *r, uint16_t *g, uint16_t *b, uint16_t *c)</argsstring>
+        <name>getRawDataOneShot</name>
+        <qualifiedname>Adafruit_TCS34725::getRawDataOneShot</qualifiedname>
+        <param>
+          <type>uint16_t *</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="210" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a9c6c7ab8a84a47a65ff04a125bcfee92" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_TCS34725::calculateColorTemperature</definition>
+        <argsstring>(uint16_t r, uint16_t g, uint16_t b)</argsstring>
+        <name>calculateColorTemperature</name>
+        <qualifiedname>Adafruit_TCS34725::calculateColorTemperature</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="211" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a65a2c75789602c5e16dc9630301545a8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_TCS34725::calculateColorTemperature_dn40</definition>
+        <argsstring>(uint16_t r, uint16_t g, uint16_t b, uint16_t c)</argsstring>
+        <name>calculateColorTemperature_dn40</name>
+        <qualifiedname>Adafruit_TCS34725::calculateColorTemperature_dn40</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="212" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a10b9be546ee3bdf04e0380161aad589b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_TCS34725::calculateLux</definition>
+        <argsstring>(uint16_t r, uint16_t g, uint16_t b)</argsstring>
+        <name>calculateLux</name>
+        <qualifiedname>Adafruit_TCS34725::calculateLux</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="214" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1afc43981a0036665a59a35e9ec82991d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::write8</definition>
+        <argsstring>(uint8_t reg, uint8_t value)</argsstring>
+        <name>write8</name>
+        <qualifiedname>Adafruit_TCS34725::write8</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>reg</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="215" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a3ffafbdd475d6baf9abda8dd067b5319" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t Adafruit_TCS34725::read8</definition>
+        <argsstring>(uint8_t reg)</argsstring>
+        <name>read8</name>
+        <qualifiedname>Adafruit_TCS34725::read8</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>reg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="216" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a6b9b65ff0f1e57797a1c05a43fd25385" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t Adafruit_TCS34725::read16</definition>
+        <argsstring>(uint8_t reg)</argsstring>
+        <name>read16</name>
+        <qualifiedname>Adafruit_TCS34725::read16</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>reg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="217" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1ae477b116ac93cf075be20637207aee57" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::setInterrupt</definition>
+        <argsstring>(boolean flag)</argsstring>
+        <name>setInterrupt</name>
+        <qualifiedname>Adafruit_TCS34725::setInterrupt</qualifiedname>
+        <param>
+          <type>boolean</type>
+          <declname>flag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="218" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a17343c640950262b5feeb79a16e2e7ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::clearInterrupt</definition>
+        <argsstring>()</argsstring>
+        <name>clearInterrupt</name>
+        <qualifiedname>Adafruit_TCS34725::clearInterrupt</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="219" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1ac17b2447df066e30d1e64fe764f88770" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::setIntLimits</definition>
+        <argsstring>(uint16_t l, uint16_t h)</argsstring>
+        <name>setIntLimits</name>
+        <qualifiedname>Adafruit_TCS34725::setIntLimits</qualifiedname>
+        <param>
+          <type>uint16_t</type>
+          <declname>l</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>h</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="220" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a8058dc918b20e4831b7ad9cde0850849" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::enable</definition>
+        <argsstring>()</argsstring>
+        <name>enable</name>
+        <qualifiedname>Adafruit_TCS34725::enable</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="221" column="8"/>
+      </memberdef>
+      <memberdef kind="function" id="classAdafruit__TCS34725_1a72b65191e34302c04099ea260534fc68" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void Adafruit_TCS34725::disable</definition>
+        <argsstring>()</argsstring>
+        <name>disable</name>
+        <qualifiedname>Adafruit_TCS34725::disable</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="222" column="8"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Class that stores state and functions for interacting with TCS34725 Color Sensor. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/AdafruitSensors/Adafruit_TCS34725.h" line="197" column="1" bodyfile="src/helper/AdafruitSensors/Adafruit_TCS34725.h" bodystart="198" bodyend="229"/>
+    <listofallmembers>
+      <member refid="classAdafruit__TCS34725_1ae614cd13b99a10b8e05ec78cab05c700" prot="private" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>_tcs34725Gain</name></member>
+      <member refid="classAdafruit__TCS34725_1ae9368bc77b501044f034d5d9ad3266ba" prot="private" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>_tcs34725Initialised</name></member>
+      <member refid="classAdafruit__TCS34725_1aec0173cedb63271e4b8823fa7cda068f" prot="private" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>_tcs34725IntegrationTime</name></member>
+      <member refid="classAdafruit__TCS34725_1a143394a3795979f36026d8b2697c2ec8" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>Adafruit_TCS34725</name></member>
+      <member refid="classAdafruit__TCS34725_1a99e1e22f906323f87f679973712cc2c1" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>begin</name></member>
+      <member refid="classAdafruit__TCS34725_1a9c6c7ab8a84a47a65ff04a125bcfee92" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>calculateColorTemperature</name></member>
+      <member refid="classAdafruit__TCS34725_1a65a2c75789602c5e16dc9630301545a8" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>calculateColorTemperature_dn40</name></member>
+      <member refid="classAdafruit__TCS34725_1a10b9be546ee3bdf04e0380161aad589b" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>calculateLux</name></member>
+      <member refid="classAdafruit__TCS34725_1a17343c640950262b5feeb79a16e2e7ac" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>clearInterrupt</name></member>
+      <member refid="classAdafruit__TCS34725_1a72b65191e34302c04099ea260534fc68" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>disable</name></member>
+      <member refid="classAdafruit__TCS34725_1a8058dc918b20e4831b7ad9cde0850849" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>enable</name></member>
+      <member refid="classAdafruit__TCS34725_1abd9946a9baab1e0c76248cfe1864ea27" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>getRawData</name></member>
+      <member refid="classAdafruit__TCS34725_1a25e1eb0a66a2b0a5948ab4eac4ccb4c9" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>getRawDataOneShot</name></member>
+      <member refid="classAdafruit__TCS34725_1a00117af3b2ae21c8597e1e72d9171fe1" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>getRGB</name></member>
+      <member refid="classAdafruit__TCS34725_1ae82f0da6ab7ef5f0015ef4f6d0f2f6e2" prot="private" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>i2c_dev</name></member>
+      <member refid="classAdafruit__TCS34725_1a040d24cd2ddd903180afedf3fe250f45" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>init</name></member>
+      <member refid="classAdafruit__TCS34725_1a6b9b65ff0f1e57797a1c05a43fd25385" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>read16</name></member>
+      <member refid="classAdafruit__TCS34725_1a3ffafbdd475d6baf9abda8dd067b5319" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>read8</name></member>
+      <member refid="classAdafruit__TCS34725_1a6be06315a9d33f76e44550f574f023a5" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>setGain</name></member>
+      <member refid="classAdafruit__TCS34725_1a8e3e61e4c831cc0fbf5a2e8ac8d41a88" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>setIntegrationTime</name></member>
+      <member refid="classAdafruit__TCS34725_1ae477b116ac93cf075be20637207aee57" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>setInterrupt</name></member>
+      <member refid="classAdafruit__TCS34725_1ac17b2447df066e30d1e64fe764f88770" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>setIntLimits</name></member>
+      <member refid="classAdafruit__TCS34725_1afc43981a0036665a59a35e9ec82991d9" prot="public" virt="non-virtual"><scope>Adafruit_TCS34725</scope><name>write8</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

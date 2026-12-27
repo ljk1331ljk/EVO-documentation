@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structghostl_1_1when__any_3_01void_01_4" kind="struct" language="C++" prot="public" final="yes">
+    <compoundname>ghostl::when_any&lt; void &gt;</compoundname>
+    <templateparamlist>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="structghostl_1_1when__any_3_01void_01_4_1a7aa01c9d6e47fa6f7d5b46ea591fc8f9" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; std::vector&lt; ghostl::run_task&lt;&gt; &gt; &gt;</type>
+        <definition>std::shared_ptr&lt;std::vector&lt;ghostl::run_task&lt;&gt; &gt; &gt; ghostl::when_any&lt; void &gt;::continuations</definition>
+        <argsstring></argsstring>
+        <name>continuations</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::continuations</qualifiedname>
+        <initializer>{
+            std::make_shared&lt;std::vector&lt;ghostl::run_task&lt;&gt;&gt;&gt;() }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="116" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="116" bodyend="117"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1when__any_3_01void_01_4_1a9d996794c08ee0bc34f74ddb1824f00e" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; std::atomic&lt; bool &gt; &gt;</type>
+        <definition>std::shared_ptr&lt;std::atomic&lt;bool&gt; &gt; ghostl::when_any&lt; void &gt;::completed</definition>
+        <argsstring></argsstring>
+        <name>completed</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::completed</qualifiedname>
+        <initializer>{
+            std::make_shared&lt;std::atomic&lt;bool&gt;&gt;(false) }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="118" column="25" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="118" bodyend="119"/>
+      </memberdef>
+      <memberdef kind="variable" id="structghostl_1_1when__any_3_01void_01_4_1ae90210a400800ec612eeb9ecdbea5e80" prot="private" static="no" mutable="no">
+        <type>ghostl::task_completion_source</type>
+        <definition>ghostl::task_completion_source ghostl::when_any&lt; void &gt;::tcs</definition>
+        <argsstring></argsstring>
+        <name>tcs</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::tcs</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="120" column="10" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="120" bodyend="120"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a069bad11ab9fc6924c6f7e6c3c410f13" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static auto ghostl::when_any&lt; void &gt;::continuation</definition>
+        <argsstring>(std::shared_ptr&lt; std::atomic&lt; bool &gt; &gt; completed, ghostl::task_completion_source&lt;&gt; tcs) -&gt; void</argsstring>
+        <name>continuation</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::continuation</qualifiedname>
+        <param>
+          <type>std::shared_ptr&lt; std::atomic&lt; bool &gt; &gt;</type>
+          <declname>completed</declname>
+        </param>
+        <param>
+          <type>ghostl::task_completion_source&lt;&gt;</type>
+          <declname>tcs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="78" column="21" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="78" bodyend="86"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a7fea2bb88cdd5f200de52400afa63a6b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::when_any&lt; void &gt;::when_any</definition>
+        <argsstring>()=delete</argsstring>
+        <name>when_any</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::when_any</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="88" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1ae0edc673c0740993ce554f8fe1ee1b0a" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename C</type>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>ghostl::when_any&lt; void &gt;::when_any</definition>
+        <argsstring>(C &amp;&amp;_tasks)</argsstring>
+        <name>when_any</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::when_any</qualifiedname>
+        <param>
+          <type>C &amp;&amp;</type>
+          <declname>_tasks</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="89" column="29" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="89" bodyend="105"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a10b19e198f04ee9c265d3e601149c31e" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename C</type>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>ghostl::when_any&lt; void &gt;::when_any</definition>
+        <argsstring>(const C &amp;tasks)=delete</argsstring>
+        <name>when_any</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::when_any</qualifiedname>
+        <param>
+          <type>const C &amp;</type>
+          <declname>tasks</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="106" column="29"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a88062ce6a62b6d701d7808d60b7590ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::when_any&lt; void &gt;::when_any</definition>
+        <argsstring>(const when_any &amp;other)=delete</argsstring>
+        <name>when_any</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::when_any</qualifiedname>
+        <param>
+          <type>const when_any &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="107" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a4c14326ac37f96600fd2f5a8d432d2f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::when_any&lt; void &gt;::when_any</definition>
+        <argsstring>(when_any &amp;&amp;other)=delete</argsstring>
+        <name>when_any</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::when_any</qualifiedname>
+        <param>
+          <type>when_any &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="108" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a68ae7f12dfedd8dbe8d78ee2dbfa6c4e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ghostl::when_any&lt; void &gt;::~when_any</definition>
+        <argsstring>()</argsstring>
+        <name>~when_any</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::~when_any</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="109" column="9" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="109" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1afbaa51bdf50d4da0b75042850d0d302b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>when_any &amp;</type>
+        <definition>when_any &amp; ghostl::when_any&lt; void &gt;::operator=</definition>
+        <argsstring>(when_any &amp;other)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::operator=</qualifiedname>
+        <param>
+          <type>when_any &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="110" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a6ede22b9f9751b8b925072aba16cbdd2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>when_any &amp;</type>
+        <definition>when_any &amp; ghostl::when_any&lt; void &gt;::operator=</definition>
+        <argsstring>(when_any &amp;&amp;other)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::operator=</qualifiedname>
+        <param>
+          <type>when_any &amp;&amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="111" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="structghostl_1_1when__any_3_01void_01_4_1a8f671b864fd931a3b05f194240ffc655" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto ghostl::when_any&lt; void &gt;::operator()</definition>
+        <argsstring>()</argsstring>
+        <name>operator()</name>
+        <qualifiedname>ghostl::when_any&lt; void &gt;::operator()</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="112" column="14" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="112" bodyend="114"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/when_any.h" line="76" column="5" bodyfile="src/helper/SoftwareSerial/ghostl/when_any.h" bodystart="77" bodyend="121"/>
+    <listofallmembers>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a9d996794c08ee0bc34f74ddb1824f00e" prot="private" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>completed</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a069bad11ab9fc6924c6f7e6c3c410f13" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>continuation</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a7aa01c9d6e47fa6f7d5b46ea591fc8f9" prot="private" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>continuations</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a8f671b864fd931a3b05f194240ffc655" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>operator()</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1afbaa51bdf50d4da0b75042850d0d302b" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a6ede22b9f9751b8b925072aba16cbdd2" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>operator=</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1ae90210a400800ec612eeb9ecdbea5e80" prot="private" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>tcs</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a7fea2bb88cdd5f200de52400afa63a6b" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>when_any</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1ae0edc673c0740993ce554f8fe1ee1b0a" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>when_any</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a10b19e198f04ee9c265d3e601149c31e" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>when_any</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a88062ce6a62b6d701d7808d60b7590ea" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>when_any</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a4c14326ac37f96600fd2f5a8d432d2f1" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>when_any</name></member>
+      <member refid="structghostl_1_1when__any_3_01void_01_4_1a68ae7f12dfedd8dbe8d78ee2dbfa6c4e" prot="public" virt="non-virtual"><scope>ghostl::when_any&lt; void &gt;</scope><name>~when_any</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

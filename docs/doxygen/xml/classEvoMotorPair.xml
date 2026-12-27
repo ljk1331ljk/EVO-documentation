@@ -1,0 +1,1831 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoMotorPair" kind="class" language="C++" prot="public">
+    <compoundname>EvoMotorPair</compoundname>
+    <includes refid="EvoMotorPair_8h" local="no">EvoMotorPair.h</includes>
+    <innerclass refid="structEvoMotorPair_1_1Settings" prot="public">EvoMotorPair::Settings</innerclass>
+    <innerclass refid="structEvoMotorPair_1_1State" prot="public">EvoMotorPair::State</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEvoMotorPair_1a7ab51dc6a7e8011ad0ff505c58de5152" prot="private" static="no" mutable="no">
+        <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> *</type>
+        <definition>EvoMotor* EvoMotorPair::_m1</definition>
+        <argsstring></argsstring>
+        <name>_m1</name>
+        <qualifiedname>EvoMotorPair::_m1</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="36" column="14" bodyfile="src/robotics/EvoMotorPair.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a23cdf06bdf897c50ba10450c4f1b6170" prot="private" static="no" mutable="no">
+        <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> *</type>
+        <definition>EvoMotor* EvoMotorPair::_m2</definition>
+        <argsstring></argsstring>
+        <name>_m2</name>
+        <qualifiedname>EvoMotorPair::_m2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="37" column="14" bodyfile="src/robotics/EvoMotorPair.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1ad0d873f08adce48fa7a6c5a35a68bfa6" prot="private" static="no" mutable="no">
+        <type><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref> *</type>
+        <definition>EvoIMU* EvoMotorPair::_imu</definition>
+        <argsstring></argsstring>
+        <name>_imu</name>
+        <qualifiedname>EvoMotorPair::_imu</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="38" column="12" bodyfile="src/robotics/EvoMotorPair.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1acf479d8b4235c9d489a411d6f0e74125" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::_imuAvailable</definition>
+        <argsstring></argsstring>
+        <name>_imuAvailable</name>
+        <qualifiedname>EvoMotorPair::_imuAvailable</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="39" column="10" bodyfile="src/robotics/EvoMotorPair.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a2bba1817542e6c5cde2e004e02f255fa" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::_useImu</definition>
+        <argsstring></argsstring>
+        <name>_useImu</name>
+        <qualifiedname>EvoMotorPair::_useImu</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="39" column="25" bodyfile="src/robotics/EvoMotorPair.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a3b7b3401abd6508a1b902313c9fab322" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_startSpeed</definition>
+        <argsstring></argsstring>
+        <name>_startSpeed</name>
+        <qualifiedname>EvoMotorPair::_startSpeed</qualifiedname>
+        <initializer>= 800</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="40" column="9" bodyfile="src/robotics/EvoMotorPair.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1ab01b44155b99cd6349ef3b1d3be4dc43" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_endSpeed</definition>
+        <argsstring></argsstring>
+        <name>_endSpeed</name>
+        <qualifiedname>EvoMotorPair::_endSpeed</qualifiedname>
+        <initializer>= 800</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="40" column="22" bodyfile="src/robotics/EvoMotorPair.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a0b19a535362febacdc75c80ff946f00a" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_accel</definition>
+        <argsstring></argsstring>
+        <name>_accel</name>
+        <qualifiedname>EvoMotorPair::_accel</qualifiedname>
+        <initializer>= 10000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="40" column="33" bodyfile="src/robotics/EvoMotorPair.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1af5fb520db67deca4655d231b7c1ef6b1" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_decel</definition>
+        <argsstring></argsstring>
+        <name>_decel</name>
+        <qualifiedname>EvoMotorPair::_decel</qualifiedname>
+        <initializer>= 10000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="40" column="41" bodyfile="src/robotics/EvoMotorPair.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a9caf3d109e0dcce83affbc3e4bae448b" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_kpSync</definition>
+        <argsstring></argsstring>
+        <name>_kpSync</name>
+        <qualifiedname>EvoMotorPair::_kpSync</qualifiedname>
+        <initializer>= 70</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="41" column="9" bodyfile="src/robotics/EvoMotorPair.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a15ccb4f4c82f7187f6d32b0f788079a3" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_kiSync</definition>
+        <argsstring></argsstring>
+        <name>_kiSync</name>
+        <qualifiedname>EvoMotorPair::_kiSync</qualifiedname>
+        <initializer>= 5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="41" column="18" bodyfile="src/robotics/EvoMotorPair.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1adb2e5d5d1438bcd576cb4d61f854f1c8" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_kdSync</definition>
+        <argsstring></argsstring>
+        <name>_kdSync</name>
+        <qualifiedname>EvoMotorPair::_kdSync</qualifiedname>
+        <initializer>= 800</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="41" column="27" bodyfile="src/robotics/EvoMotorPair.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a1d3564a74210de4f040bfa30d332585d" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_kpGyro</definition>
+        <argsstring></argsstring>
+        <name>_kpGyro</name>
+        <qualifiedname>EvoMotorPair::_kpGyro</qualifiedname>
+        <initializer>= 70</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="42" column="11" bodyfile="src/robotics/EvoMotorPair.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a0fb2c8ed03a0798b5b1e6d7cdca8b9c2" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_kiGyro</definition>
+        <argsstring></argsstring>
+        <name>_kiGyro</name>
+        <qualifiedname>EvoMotorPair::_kiGyro</qualifiedname>
+        <initializer>= 10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="42" column="20" bodyfile="src/robotics/EvoMotorPair.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1aa2e089a186bcecd562d4f3cb01cbd988" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_kdGyro</definition>
+        <argsstring></argsstring>
+        <name>_kdGyro</name>
+        <qualifiedname>EvoMotorPair::_kdGyro</qualifiedname>
+        <initializer>= 1200</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="42" column="29" bodyfile="src/robotics/EvoMotorPair.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1ab683472495e9e19e5c3b336597a337f5" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_kpIMU</definition>
+        <argsstring></argsstring>
+        <name>_kpIMU</name>
+        <qualifiedname>EvoMotorPair::_kpIMU</qualifiedname>
+        <initializer>= 10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="43" column="9" bodyfile="src/robotics/EvoMotorPair.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a6fa7453ea3aa730dedf66e1d0b2a8447" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoMotorPair::_kdIMU</definition>
+        <argsstring></argsstring>
+        <name>_kdIMU</name>
+        <qualifiedname>EvoMotorPair::_kdIMU</qualifiedname>
+        <initializer>= 50</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="43" column="17" bodyfile="src/robotics/EvoMotorPair.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1ab7a1037a7d8a192e1f863796d1c080ed" prot="private" static="no" mutable="no">
+        <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+        <definition>MotorStop EvoMotorPair::_stopBehavior</definition>
+        <argsstring></argsstring>
+        <name>_stopBehavior</name>
+        <qualifiedname>EvoMotorPair::_stopBehavior</qualifiedname>
+        <initializer>= <ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">MotorStop::BRAKE</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="44" column="15" bodyfile="src/robotics/EvoMotorPair.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a93599ee71d10bf06d53a100c85a6084e" prot="private" static="no" mutable="no">
+        <type>EvoMotionGroup</type>
+        <definition>EvoMotionGroup EvoMotorPair::_group</definition>
+        <argsstring></argsstring>
+        <name>_group</name>
+        <qualifiedname>EvoMotorPair::_group</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="62" column="20" bodyfile="src/robotics/EvoMotorPair.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a458e58bc34898b60f775bc3d9ce0da6f" prot="private" static="no" mutable="no">
+        <type>EvoHeading *</type>
+        <definition>EvoHeading* EvoMotorPair::_gyro</definition>
+        <argsstring></argsstring>
+        <name>_gyro</name>
+        <qualifiedname>EvoMotorPair::_gyro</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="63" column="16" bodyfile="src/robotics/EvoMotorPair.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1ab62861af4d47245e12b2140c25290bc0" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_wheel</definition>
+        <argsstring></argsstring>
+        <name>_wheel</name>
+        <qualifiedname>EvoMotorPair::_wheel</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="64" column="11" bodyfile="src/robotics/EvoMotorPair.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a5173b8e9f8947a7e35c4cb5367a8d8fb" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_track</definition>
+        <argsstring></argsstring>
+        <name>_track</name>
+        <qualifiedname>EvoMotorPair::_track</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="64" column="19" bodyfile="src/robotics/EvoMotorPair.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a1ae17e3bac64ce02f05eb99010be4817" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_trim</definition>
+        <argsstring></argsstring>
+        <name>_trim</name>
+        <qualifiedname>EvoMotorPair::_trim</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="64" column="27" bodyfile="src/robotics/EvoMotorPair.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a33b51c8d135c9e1e0de9f2ce81219d2f" prot="private" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::_mmPerDegree</definition>
+        <argsstring></argsstring>
+        <name>_mmPerDegree</name>
+        <qualifiedname>EvoMotorPair::_mmPerDegree</qualifiedname>
+        <initializer>= 1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="64" column="34" bodyfile="src/robotics/EvoMotorPair.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1aea1a107da09e6ca5e3e0d57b95e43d1b" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double EvoMotorPair::_distance</definition>
+        <argsstring></argsstring>
+        <name>_distance</name>
+        <qualifiedname>EvoMotorPair::_distance</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="65" column="12" bodyfile="src/robotics/EvoMotorPair.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1ae8ea2168a67cd938c2499cd633e2110f" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double EvoMotorPair::_angle</definition>
+        <argsstring></argsstring>
+        <name>_angle</name>
+        <qualifiedname>EvoMotorPair::_angle</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="65" column="23" bodyfile="src/robotics/EvoMotorPair.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoMotorPair_1a721506f6966e156f7329c0f5249aea92" prot="private" static="no" mutable="no">
+        <type><ref refid="structEvoMotorPair_1_1Settings" kindref="compound">Settings</ref></type>
+        <definition>Settings EvoMotorPair::_settings</definition>
+        <argsstring></argsstring>
+        <name>_settings</name>
+        <qualifiedname>EvoMotorPair::_settings</qualifiedname>
+        <initializer>{330, {400, 300}, 0, 0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="66" column="14" bodyfile="src/robotics/EvoMotorPair.h" bodystart="66" bodyend="66"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classEvoMotorPair_1a6ad91a64a246e0667d5a3ef348fa534c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::ready</definition>
+        <argsstring>()</argsstring>
+        <name>ready</name>
+        <qualifiedname>EvoMotorPair::ready</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="67" column="10" bodyfile="src/robotics/EvoMotorPair.h" bodystart="67" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a980c61f41f276c19d0b47d2ff0a73ef7" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::haltControlled</definition>
+        <argsstring>(MotorStop how)</argsstring>
+        <name>haltControlled</name>
+        <qualifiedname>EvoMotorPair::haltControlled</qualifiedname>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>how</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="68" column="10" bodyfile="src/robotics/EvoMotorPair.h" bodystart="68" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ab6d688269333731496b0fdc71fec2087" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::path</definition>
+        <argsstring>(float c, float h, MotorStop then, bool wait)</argsstring>
+        <name>path</name>
+        <qualifiedname>EvoMotorPair::path</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>h</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>then</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>wait</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="69" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a419f7a7bd775d66bb640e3b41eab0513" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>EvoMotionGroup::Limits</type>
+        <definition>EvoMotionGroup::Limits EvoMotorPair::straightLimits</definition>
+        <argsstring>() const</argsstring>
+        <name>straightLimits</name>
+        <qualifiedname>EvoMotorPair::straightLimits</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="70" column="28"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a868429d48be4758dbdeb6d28b371193f" prot="private" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>EvoMotionGroup::Limits</type>
+        <definition>EvoMotionGroup::Limits EvoMotorPair::turnLimits</definition>
+        <argsstring>() const</argsstring>
+        <name>turnLimits</name>
+        <qualifiedname>EvoMotorPair::turnLimits</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="71" column="28"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoMotorPair_1aef708232a438d769d1c9a68f90b98bf3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoMotorPair::EvoMotorPair</definition>
+        <argsstring>(EvoMotor *m1, EvoMotor *m2, EvoIMU *imu=nullptr)</argsstring>
+        <name>EvoMotorPair</name>
+        <qualifiedname>EvoMotorPair::EvoMotorPair</qualifiedname>
+        <param>
+          <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> *</type>
+          <declname>m1</declname>
+        </param>
+        <param>
+          <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> *</type>
+          <declname>m2</declname>
+        </param>
+        <param>
+          <type><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref> *</type>
+          <declname>imu</declname>
+          <defval>nullptr</defval>
+        </param>
+        <briefdescription>
+<para>Constructor to initialize a motor pair. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>m1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the first <ref refid="classEvoMotor" kindref="compound">EvoMotor</ref>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>m2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the second <ref refid="classEvoMotor" kindref="compound">EvoMotor</ref>. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>imu</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="classEvoIMU" kindref="compound">EvoIMU</ref> sensor. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="80" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1afc70569ac585af5b1322bace74db3f61" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoMotorPair::EvoMotorPair</definition>
+        <argsstring>(EvoMotor &amp;left, EvoMotor &amp;right, float wheel_diameter, float axle_track, float trim=0)</argsstring>
+        <name>EvoMotorPair</name>
+        <qualifiedname>EvoMotorPair::EvoMotorPair</qualifiedname>
+        <param>
+          <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> &amp;</type>
+          <declname>left</declname>
+        </param>
+        <param>
+          <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> &amp;</type>
+          <declname>right</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>wheel_diameter</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>axle_track</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>trim</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+<para>Constructor for a robot that drives in mm and degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>left</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Left motor. Flip the motors so that both drive forward. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>right</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Right motor, of the same type. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>wheel_diameter</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>In mm. Decrease it if the robot drives too short. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>axle_track</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Distance between the wheels in mm. Increase it if the robot turns too little. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>trim</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Left wheel travel per turn over the right, minus 1. Raise it if the robot drifts right going forward. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="90" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ab73850fe5727199da6bb98777782d8ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::set_robot</definition>
+        <argsstring>(float wheel_diameter, float axle_track, float trim=0)</argsstring>
+        <name>set_robot</name>
+        <qualifiedname>EvoMotorPair::set_robot</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>wheel_diameter</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>axle_track</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>trim</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+<para>Describes the robot, if the constructor did not. See there for the values. Call it before the first move. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="93" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a69567b6a6aa870dbe5831f59a05f3c30" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>EvoMotorPair::begin</qualifiedname>
+        <briefdescription>
+<para>Optional: checks the board, motors and robot values now instead of at the first move. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="96" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::straight</definition>
+        <argsstring>(float distance, MotorStop then=HOLD, bool wait=true)</argsstring>
+        <name>straight</name>
+        <qualifiedname>EvoMotorPair::straight</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>distance</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>then</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref></defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>wait</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+<para>Drives straight for a distance in mm. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="99" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::turn</definition>
+        <argsstring>(float angle, MotorStop then=HOLD, bool wait=true, bool absolute=false)</argsstring>
+        <name>turn</name>
+        <qualifiedname>EvoMotorPair::turn</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>angle</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>then</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref></defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>wait</declname>
+          <defval>true</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>absolute</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+<para>Turns in place by an angle, or to a heading if absolute. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="101" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a5153597781f5c231943033ba206a147e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::arc</definition>
+        <argsstring>(float radius, float angle, MotorStop then=HOLD, bool wait=true)</argsstring>
+        <name>arc</name>
+        <qualifiedname>EvoMotorPair::arc</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>radius</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>angle</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>then</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref></defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>wait</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+<para>Drives along a circle, to the right for a positive radius. A negative angle drives it in reverse. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="103" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ad0aa9bbc982c0f742aad458c30a68542" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::arc_distance</definition>
+        <argsstring>(float radius, float distance, MotorStop then=HOLD, bool wait=true)</argsstring>
+        <name>arc_distance</name>
+        <qualifiedname>EvoMotorPair::arc_distance</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>radius</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>distance</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>then</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref></defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>wait</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+<para>The same, for a distance in mm along the circle. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="105" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ab0b1fb5fb5bd2b4cd8cc87ea1c8d3744" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::drive</definition>
+        <argsstring>(float speed, float turn_rate)</argsstring>
+        <name>drive</name>
+        <qualifiedname>EvoMotorPair::drive</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>speed</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>turn_rate</declname>
+        </param>
+        <briefdescription>
+<para>Keeps driving until the next command. Speed in mm/s, turn rate in deg/s. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="107" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a15020dd3c956c13f07d0531c99a9979d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::use_gyro</definition>
+        <argsstring>(EvoHeading &amp;gyro)</argsstring>
+        <name>use_gyro</name>
+        <qualifiedname>EvoMotorPair::use_gyro</qualifiedname>
+        <param>
+          <type>EvoHeading &amp;</type>
+          <declname>gyro</declname>
+        </param>
+        <briefdescription>
+<para>Sets the gyro, for example an IMU, and uses it for the heading of the moves above from now on. Stops the robot. Keep it still. The gyro must lie flat with its top up. A move ends with an error if the gyro stops answering. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="114" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ad98f1eab029d0e31780ab48ecf36206e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::use_gyro</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>use_gyro</name>
+        <qualifiedname>EvoMotorPair::use_gyro</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+<para>Turns the gyro off, or on again after it was set. Stops the robot. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="116" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1af2307c9c689b5038f2ca7e067a17d6fc" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::done</definition>
+        <argsstring>() const</argsstring>
+        <name>done</name>
+        <qualifiedname>EvoMotorPair::done</qualifiedname>
+        <briefdescription>
+<para>True when no <ref refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" kindref="member">straight()</ref>, <ref refid="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" kindref="member">turn()</ref> or <ref refid="classEvoMotorPair_1a5153597781f5c231943033ba206a147e" kindref="member">arc()</ref> is running. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="119" column="10" bodyfile="src/robotics/EvoMotorPair.h" bodystart="119" bodyend="119"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a8dd0d4a0b499e74f423e39645f419124" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::stalled</definition>
+        <argsstring>() const</argsstring>
+        <name>stalled</name>
+        <qualifiedname>EvoMotorPair::stalled</qualifiedname>
+        <briefdescription>
+<para>True while a wheel cannot turn with all the power it may use. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="121" column="10" bodyfile="src/robotics/EvoMotorPair.h" bodystart="121" bodyend="121"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ad724ba48380200330b41120453fd7df0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoMotorPair::distance</definition>
+        <argsstring>()</argsstring>
+        <name>distance</name>
+        <qualifiedname>EvoMotorPair::distance</qualifiedname>
+        <briefdescription>
+<para>Distance driven in mm, from the encoders. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="123" column="11" bodyfile="src/robotics/EvoMotorPair.h" bodystart="123" bodyend="123"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1aa8586179acd21e87a995c8cd9953d0d7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoMotorPair::angle</definition>
+        <argsstring>()</argsstring>
+        <name>angle</name>
+        <qualifiedname>EvoMotorPair::angle</qualifiedname>
+        <briefdescription>
+<para>Heading in degrees, clockwise positive, without wrapping at 360. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="125" column="11" bodyfile="src/robotics/EvoMotorPair.h" bodystart="125" bodyend="125"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1adb2f2322b225b33703cbeac59ffc10b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structEvoMotorPair_1_1State" kindref="compound">State</ref></type>
+        <definition>State EvoMotorPair::state</definition>
+        <argsstring>()</argsstring>
+        <name>state</name>
+        <qualifiedname>EvoMotorPair::state</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="126" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a153d0624fe329ef8583539c7ca423714" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoMotorPair::reset</definition>
+        <argsstring>(float distance=0, float angle=0)</argsstring>
+        <name>reset</name>
+        <qualifiedname>EvoMotorPair::reset</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>distance</declname>
+          <defval>0</defval>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>angle</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+<para>Stops, then sets the distance and angle. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="128" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ab02e19be6e78fcd6f7e2e8e83d43b0b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::settings</definition>
+        <argsstring>(float straight_speed, evolib::Acceleration straight_acceleration, float turn_rate, evolib::Acceleration turn_acceleration)</argsstring>
+        <name>settings</name>
+        <qualifiedname>EvoMotorPair::settings</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>straight_speed</declname>
+        </param>
+        <param>
+          <type><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref></type>
+          <declname>straight_acceleration</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>turn_rate</declname>
+        </param>
+        <param>
+          <type><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref></type>
+          <declname>turn_acceleration</declname>
+        </param>
+        <briefdescription>
+<para>Speeds for <ref refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" kindref="member">straight()</ref> and turns, in mm and degrees. Accelerations take one value, or {acceleration, deceleration}. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="131" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1aba9850a4b75c9c2e101da0aaa59b3ec6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::settings</definition>
+        <argsstring>(float straight_speed, evolib::Acceleration straight_acceleration)</argsstring>
+        <name>settings</name>
+        <qualifiedname>EvoMotorPair::settings</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>straight_speed</declname>
+        </param>
+        <param>
+          <type><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref></type>
+          <declname>straight_acceleration</declname>
+        </param>
+        <briefdescription>
+<para>The same. Turns follow at 60 % of the wheel speed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="133" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a55ad1b911b831eaa1d200ab581206284" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="structEvoMotorPair_1_1Settings" kindref="compound">Settings</ref></type>
+        <definition>Settings EvoMotorPair::settings</definition>
+        <argsstring>() const</argsstring>
+        <name>settings</name>
+        <qualifiedname>EvoMotorPair::settings</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="134" column="14" bodyfile="src/robotics/EvoMotorPair.h" bodystart="134" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a86dc9f7d1bbe5305bb91d293996df986" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * EvoMotorPair::last_error</definition>
+        <argsstring>() const</argsstring>
+        <name>last_error</name>
+        <qualifiedname>EvoMotorPair::last_error</qualifiedname>
+        <briefdescription>
+<para>Why the last of these moves failed, or an empty string. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="137" column="16" bodyfile="src/robotics/EvoMotorPair.h" bodystart="137" bodyend="137"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a12bd3ff5feccaba71f2c3ed5794f9738" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setStartSpeed</definition>
+        <argsstring>(int startSpeed)</argsstring>
+        <name>setStartSpeed</name>
+        <qualifiedname>EvoMotorPair::setStartSpeed</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>startSpeed</declname>
+        </param>
+        <briefdescription>
+<para>Sets the start speed for the motors. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>startSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The minimum speed value. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="143" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a31fae85cfb6691e0dc6f0fa172596930" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setEndSpeed</definition>
+        <argsstring>(int endSpeed)</argsstring>
+        <name>setEndSpeed</name>
+        <qualifiedname>EvoMotorPair::setEndSpeed</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>endSpeed</declname>
+        </param>
+        <briefdescription>
+<para>Sets the end speed for the motors. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>endSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The minimum speed value. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="149" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a534d198d8dd8a88165e6046b10a4129d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setAcceleration</definition>
+        <argsstring>(int accel)</argsstring>
+        <name>setAcceleration</name>
+        <qualifiedname>EvoMotorPair::setAcceleration</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>accel</declname>
+        </param>
+        <briefdescription>
+<para>Sets the acceleration parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>accel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The acceleration factor. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="155" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a66a6406b87f93aa83a82ba624deff5b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EvoMotorPair::getAcceleration</definition>
+        <argsstring>()</argsstring>
+        <name>getAcceleration</name>
+        <qualifiedname>EvoMotorPair::getAcceleration</qualifiedname>
+        <briefdescription>
+<para>Gets the current acceleration parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The acceleration factor. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="161" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a8a08bc1caa99b4d3ea4be1fea4d1e0e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setDeceleration</definition>
+        <argsstring>(int decel)</argsstring>
+        <name>setDeceleration</name>
+        <qualifiedname>EvoMotorPair::setDeceleration</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>decel</declname>
+        </param>
+        <briefdescription>
+<para>Sets the deceleration parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>decel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The deceleration factor. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="167" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a826d8ccc97415a49a20cf0ff05589237" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EvoMotorPair::getDeceleration</definition>
+        <argsstring>()</argsstring>
+        <name>getDeceleration</name>
+        <qualifiedname>EvoMotorPair::getDeceleration</qualifiedname>
+        <briefdescription>
+<para>Gets the current deceleration parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The deceleration factor. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="173" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a6d90a7fa42fa6421c0aa86969355739e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setSyncPID</definition>
+        <argsstring>(int kp, int ki, int kd)</argsstring>
+        <name>setSyncPID</name>
+        <qualifiedname>EvoMotorPair::setSyncPID</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>kp</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>ki</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>kd</declname>
+        </param>
+        <briefdescription>
+<para>Sets the proportional-integral-derivative (PID) control parameters for the motor pairing. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>kp</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The proportional gain. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ki</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The integral gain. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>kd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The derivative gain. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="181" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a0172d6f068a822010dd33fea9b3178c4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setGyroPID</definition>
+        <argsstring>(float kp, float ki, float kd)</argsstring>
+        <name>setGyroPID</name>
+        <qualifiedname>EvoMotorPair::setGyroPID</qualifiedname>
+        <param>
+          <type>float</type>
+          <declname>kp</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>ki</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>kd</declname>
+        </param>
+        <briefdescription>
+<para>Sets the proportional-integral-derivative (PID) control parameters for the gyro. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>kp</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The proportional gain. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ki</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The integral gain. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>kd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The derivative gain. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="189" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a5f47b78b2570b985168738231503b657" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::setStopBehavior</definition>
+        <argsstring>(MotorStop stopBehavior)</argsstring>
+        <name>setStopBehavior</name>
+        <qualifiedname>EvoMotorPair::setStopBehavior</qualifiedname>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>stopBehavior</declname>
+        </param>
+        <briefdescription>
+<para>Sets the stopping behavior for the motors. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>stopBehavior</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The stopping behavior (HOLD, BRAKE, or COAST). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="195" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a9c137b67db89843a4c980869381bbc04" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::move</definition>
+        <argsstring>(int leftSpeed, int rightSpeed)</argsstring>
+        <name>move</name>
+        <qualifiedname>EvoMotorPair::move</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>leftSpeed</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>rightSpeed</declname>
+        </param>
+        <briefdescription>
+<para>Moves the motors at the specified speeds. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>leftSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the left motor. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rightSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the right motor. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="202" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ac03d1987fc790fdad52fa87fafe3b81d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::moveDegrees</definition>
+        <argsstring>(int leftSpeed, int rightSpeed, int degrees, MotorStop stopBehaviour=MotorStop::BRAKE)</argsstring>
+        <name>moveDegrees</name>
+        <qualifiedname>EvoMotorPair::moveDegrees</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>leftSpeed</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>rightSpeed</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>degrees</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>stopBehaviour</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">MotorStop::BRAKE</ref></defval>
+        </param>
+        <briefdescription>
+<para>Moves the motors a specified number of degrees. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>leftSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the left motor. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rightSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the right motor. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>degrees</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of degrees to move. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>stopBehaviour</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The stopping behavior after movement (HOLD, BRAKE, or COAST) Default is hold. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="211" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a0f089901a5633de1f59e785b10101068" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::moveTime</definition>
+        <argsstring>(int leftSpeed, int rightSpeed, int timems, int slowdowntime=200, MotorStop stopBehaviour=MotorStop::BRAKE)</argsstring>
+        <name>moveTime</name>
+        <qualifiedname>EvoMotorPair::moveTime</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>leftSpeed</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>rightSpeed</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>timems</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>slowdowntime</declname>
+          <defval>200</defval>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>stopBehaviour</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">MotorStop::BRAKE</ref></defval>
+        </param>
+        <briefdescription>
+<para>Moves the motors for a specified duration. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>leftSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the left motor. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rightSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the right motor. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>timems</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Duration in milliseconds. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>slowdowntime</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Duration where the motors start to slow down. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>stopBehaviour</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The stopping behavior after movement (HOLD, BRAKE, or COAST) Default is hold. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="221" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a15b3977f170678ebc5463330a62610bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::StraightDegreesIMU</definition>
+        <argsstring>(int motorSpeed, int degrees, int heading=-1, MotorStop stopBehaviour=MotorStop::BRAKE)</argsstring>
+        <name>StraightDegreesIMU</name>
+        <qualifiedname>EvoMotorPair::StraightDegreesIMU</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>motorSpeed</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>degrees</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>heading</declname>
+          <defval>-1</defval>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>stopBehaviour</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">MotorStop::BRAKE</ref></defval>
+        </param>
+        <briefdescription>
+<para>Moves the motors following a Condition with the IMU. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>motorSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Speed for the motors. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>degrees</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of degrees to move. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>heading</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The target heading angle. If -1, the current heading is maintained. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>stopBehaviour</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The stopping behavior after movement (HOLD, BRAKE, or COAST) Default is hold. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="230" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a12fe3a63e7149826a76c9a23bf66823b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::spotTurnGyro</definition>
+        <argsstring>(int motorSpeed, float heading, bool reset=true, MotorStop stopBehaviour=MotorStop::BRAKE)</argsstring>
+        <name>spotTurnGyro</name>
+        <qualifiedname>EvoMotorPair::spotTurnGyro</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>motorSpeed</declname>
+        </param>
+        <param>
+          <type>float</type>
+          <declname>heading</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>reset</declname>
+          <defval>true</defval>
+        </param>
+        <param>
+          <type><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></type>
+          <declname>stopBehaviour</declname>
+          <defval><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">MotorStop::BRAKE</ref></defval>
+        </param>
+        <briefdescription>
+<para>Performs a spot turn to a specific heading using the IMU. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>motorSpeed</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The speed of the turn. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>heading</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The target heading angle. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Settign true will reset the IMU heading. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>stopBehaviour</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The stopping behavior after movement (HOLD, BRAKE, or COAST). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="239" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a09a7a656ec866361942f14f4879f6d5b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::stop</definition>
+        <argsstring>()</argsstring>
+        <name>stop</name>
+        <qualifiedname>EvoMotorPair::stop</qualifiedname>
+        <briefdescription>
+<para>Stops both motors based on the stop behavior. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="244" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1afdf62d2c9f4b1a41d94f3b2bfb83f7b0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::brake</definition>
+        <argsstring>()</argsstring>
+        <name>brake</name>
+        <qualifiedname>EvoMotorPair::brake</qualifiedname>
+        <briefdescription>
+<para>Applies braking to both motors. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="249" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1ab78b6f84726c6c2bc6fcc4a7ef5acde6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::coast</definition>
+        <argsstring>()</argsstring>
+        <name>coast</name>
+        <qualifiedname>EvoMotorPair::coast</qualifiedname>
+        <briefdescription>
+<para>Coasts both motors to a stop. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="254" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a6033775b123161d6f3bc9388deab4bb4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::hold</definition>
+        <argsstring>()</argsstring>
+        <name>hold</name>
+        <qualifiedname>EvoMotorPair::hold</qualifiedname>
+        <briefdescription>
+<para>Holds the current position of both motors. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="259" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoMotorPair_1a5cbf5869e56fc874ca0ae5f4495b7b0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoMotorPair::resetAngle</definition>
+        <argsstring>()</argsstring>
+        <name>resetAngle</name>
+        <qualifiedname>EvoMotorPair::resetAngle</qualifiedname>
+        <briefdescription>
+<para>Resets both motor angles to zero. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="264" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Two motors that drive a robot. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>There are two sets of functions, which can be mixed:<itemizedlist>
+<listitem><para><ref refid="classEvoMotorPair_1a9c137b67db89843a4c980869381bbc04" kindref="member">move()</ref>, <ref refid="classEvoMotorPair_1ac03d1987fc790fdad52fa87fafe3b81d" kindref="member">moveDegrees()</ref>, <ref refid="classEvoMotorPair_1a0f089901a5633de1f59e785b10101068" kindref="member">moveTime()</ref>, <ref refid="classEvoMotorPair_1a15b3977f170678ebc5463330a62610bf" kindref="member">StraightDegreesIMU()</ref> and <ref refid="classEvoMotorPair_1a12fe3a63e7149826a76c9a23bf66823b" kindref="member">spotTurnGyro()</ref> take motor power.</para>
+</listitem><listitem><para><ref refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" kindref="member">straight()</ref>, <ref refid="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" kindref="member">turn()</ref>, <ref refid="classEvoMotorPair_1a5153597781f5c231943033ba206a147e" kindref="member">arc()</ref> and <ref refid="classEvoMotorPair_1ab0b1fb5fb5bd2b4cd8cc87ea1c8d3744" kindref="member">drive()</ref> take mm, mm/s and degrees, like a Pybricks DriveBase. Positive is forward and to the right. They follow an S-curve and take the heading from the wheel encoders, or from a gyro after <ref refid="classEvoMotorPair_1a15020dd3c956c13f07d0531c99a9979d" kindref="member">use_gyro()</ref>. They need an <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> with RP2354B firmware 1.3 and two motors of a type with a profile. Otherwise they return false, and <ref refid="classEvoMotorPair_1a86dc9f7d1bbe5305bb91d293996df986" kindref="member">last_error()</ref> says why.</para>
+</listitem></itemizedlist>
+</para>
+<para><programlisting><codeline><highlight class="normal"><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref><sp/>evo;</highlight></codeline>
+<codeline><highlight class="normal"><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref><sp/>left(M2,<sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3acdf7d1f8d17af59753b15aa556450add" kindref="member">EVOMotor200</ref>,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">),<sp/>right(M1,<sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3acdf7d1f8d17af59753b15aa556450add" kindref="member">EVOMotor200</ref>);</highlight></codeline>
+<codeline><highlight class="normal"><ref refid="classEvoMotorPair" kindref="compound">EvoMotorPair</ref><sp/>robot(left,<sp/>right,<sp/>64,<sp/>124);<sp/></highlight><highlight class="comment">//<sp/>wheel<sp/>diameter,<sp/>wheel<sp/>spacing<sp/>in<sp/>mm</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setup()<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>evo.begin();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>robot.settings(330,<sp/>{400,<sp/>300});<sp/></highlight><highlight class="comment">//<sp/>top<sp/>speed,<sp/>{acceleration,<sp/>deceleration}</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>robot.straight(500);</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>robot.turn(90);</highlight></codeline>
+<codeline><highlight class="normal">}</highlight></codeline>
+</programlisting> </para>
+    </detaileddescription>
+    <location file="src/robotics/EvoMotorPair.h" line="33" column="1" bodyfile="src/robotics/EvoMotorPair.h" bodystart="34" bodyend="265"/>
+    <listofallmembers>
+      <member refid="classEvoMotorPair_1a0b19a535362febacdc75c80ff946f00a" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_accel</name></member>
+      <member refid="classEvoMotorPair_1ae8ea2168a67cd938c2499cd633e2110f" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_angle</name></member>
+      <member refid="classEvoMotorPair_1af5fb520db67deca4655d231b7c1ef6b1" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_decel</name></member>
+      <member refid="classEvoMotorPair_1aea1a107da09e6ca5e3e0d57b95e43d1b" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_distance</name></member>
+      <member refid="classEvoMotorPair_1ab01b44155b99cd6349ef3b1d3be4dc43" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_endSpeed</name></member>
+      <member refid="classEvoMotorPair_1a93599ee71d10bf06d53a100c85a6084e" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_group</name></member>
+      <member refid="classEvoMotorPair_1a458e58bc34898b60f775bc3d9ce0da6f" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_gyro</name></member>
+      <member refid="classEvoMotorPair_1ad0d873f08adce48fa7a6c5a35a68bfa6" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_imu</name></member>
+      <member refid="classEvoMotorPair_1acf479d8b4235c9d489a411d6f0e74125" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_imuAvailable</name></member>
+      <member refid="classEvoMotorPair_1aa2e089a186bcecd562d4f3cb01cbd988" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kdGyro</name></member>
+      <member refid="classEvoMotorPair_1a6fa7453ea3aa730dedf66e1d0b2a8447" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kdIMU</name></member>
+      <member refid="classEvoMotorPair_1adb2e5d5d1438bcd576cb4d61f854f1c8" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kdSync</name></member>
+      <member refid="classEvoMotorPair_1a0fb2c8ed03a0798b5b1e6d7cdca8b9c2" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kiGyro</name></member>
+      <member refid="classEvoMotorPair_1a15ccb4f4c82f7187f6d32b0f788079a3" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kiSync</name></member>
+      <member refid="classEvoMotorPair_1a1d3564a74210de4f040bfa30d332585d" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kpGyro</name></member>
+      <member refid="classEvoMotorPair_1ab683472495e9e19e5c3b336597a337f5" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kpIMU</name></member>
+      <member refid="classEvoMotorPair_1a9caf3d109e0dcce83affbc3e4bae448b" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_kpSync</name></member>
+      <member refid="classEvoMotorPair_1a7ab51dc6a7e8011ad0ff505c58de5152" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_m1</name></member>
+      <member refid="classEvoMotorPair_1a23cdf06bdf897c50ba10450c4f1b6170" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_m2</name></member>
+      <member refid="classEvoMotorPair_1a33b51c8d135c9e1e0de9f2ce81219d2f" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_mmPerDegree</name></member>
+      <member refid="classEvoMotorPair_1a721506f6966e156f7329c0f5249aea92" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_settings</name></member>
+      <member refid="classEvoMotorPair_1a3b7b3401abd6508a1b902313c9fab322" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_startSpeed</name></member>
+      <member refid="classEvoMotorPair_1ab7a1037a7d8a192e1f863796d1c080ed" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_stopBehavior</name></member>
+      <member refid="classEvoMotorPair_1a5173b8e9f8947a7e35c4cb5367a8d8fb" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_track</name></member>
+      <member refid="classEvoMotorPair_1a1ae17e3bac64ce02f05eb99010be4817" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_trim</name></member>
+      <member refid="classEvoMotorPair_1a2bba1817542e6c5cde2e004e02f255fa" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_useImu</name></member>
+      <member refid="classEvoMotorPair_1ab62861af4d47245e12b2140c25290bc0" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>_wheel</name></member>
+      <member refid="classEvoMotorPair_1aa8586179acd21e87a995c8cd9953d0d7" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>angle</name></member>
+      <member refid="classEvoMotorPair_1a5153597781f5c231943033ba206a147e" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>arc</name></member>
+      <member refid="classEvoMotorPair_1ad0aa9bbc982c0f742aad458c30a68542" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>arc_distance</name></member>
+      <member refid="classEvoMotorPair_1a69567b6a6aa870dbe5831f59a05f3c30" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>begin</name></member>
+      <member refid="classEvoMotorPair_1afdf62d2c9f4b1a41d94f3b2bfb83f7b0" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>brake</name></member>
+      <member refid="classEvoMotorPair_1ab78b6f84726c6c2bc6fcc4a7ef5acde6" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>coast</name></member>
+      <member refid="classEvoMotorPair_1ad724ba48380200330b41120453fd7df0" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>distance</name></member>
+      <member refid="classEvoMotorPair_1af2307c9c689b5038f2ca7e067a17d6fc" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>done</name></member>
+      <member refid="classEvoMotorPair_1ab0b1fb5fb5bd2b4cd8cc87ea1c8d3744" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>drive</name></member>
+      <member refid="classEvoMotorPair_1aef708232a438d769d1c9a68f90b98bf3" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>EvoMotorPair</name></member>
+      <member refid="classEvoMotorPair_1afc70569ac585af5b1322bace74db3f61" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>EvoMotorPair</name></member>
+      <member refid="classEvoMotorPair_1a66a6406b87f93aa83a82ba624deff5b4" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>getAcceleration</name></member>
+      <member refid="classEvoMotorPair_1a826d8ccc97415a49a20cf0ff05589237" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>getDeceleration</name></member>
+      <member refid="classEvoMotorPair_1a980c61f41f276c19d0b47d2ff0a73ef7" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>haltControlled</name></member>
+      <member refid="classEvoMotorPair_1a6033775b123161d6f3bc9388deab4bb4" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>hold</name></member>
+      <member refid="classEvoMotorPair_1a86dc9f7d1bbe5305bb91d293996df986" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>last_error</name></member>
+      <member refid="classEvoMotorPair_1a9c137b67db89843a4c980869381bbc04" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>move</name></member>
+      <member refid="classEvoMotorPair_1ac03d1987fc790fdad52fa87fafe3b81d" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>moveDegrees</name></member>
+      <member refid="classEvoMotorPair_1a0f089901a5633de1f59e785b10101068" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>moveTime</name></member>
+      <member refid="classEvoMotorPair_1ab6d688269333731496b0fdc71fec2087" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>path</name></member>
+      <member refid="classEvoMotorPair_1a6ad91a64a246e0667d5a3ef348fa534c" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>ready</name></member>
+      <member refid="classEvoMotorPair_1a153d0624fe329ef8583539c7ca423714" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>reset</name></member>
+      <member refid="classEvoMotorPair_1a5cbf5869e56fc874ca0ae5f4495b7b0e" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>resetAngle</name></member>
+      <member refid="classEvoMotorPair_1ab73850fe5727199da6bb98777782d8ea" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>set_robot</name></member>
+      <member refid="classEvoMotorPair_1a534d198d8dd8a88165e6046b10a4129d" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setAcceleration</name></member>
+      <member refid="classEvoMotorPair_1a8a08bc1caa99b4d3ea4be1fea4d1e0e3" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setDeceleration</name></member>
+      <member refid="classEvoMotorPair_1a31fae85cfb6691e0dc6f0fa172596930" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setEndSpeed</name></member>
+      <member refid="classEvoMotorPair_1a0172d6f068a822010dd33fea9b3178c4" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setGyroPID</name></member>
+      <member refid="classEvoMotorPair_1a12bd3ff5feccaba71f2c3ed5794f9738" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setStartSpeed</name></member>
+      <member refid="classEvoMotorPair_1a5f47b78b2570b985168738231503b657" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setStopBehavior</name></member>
+      <member refid="classEvoMotorPair_1a6d90a7fa42fa6421c0aa86969355739e" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>setSyncPID</name></member>
+      <member refid="classEvoMotorPair_1ab02e19be6e78fcd6f7e2e8e83d43b0b4" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>settings</name></member>
+      <member refid="classEvoMotorPair_1aba9850a4b75c9c2e101da0aaa59b3ec6" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>settings</name></member>
+      <member refid="classEvoMotorPair_1a55ad1b911b831eaa1d200ab581206284" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>settings</name></member>
+      <member refid="classEvoMotorPair_1a12fe3a63e7149826a76c9a23bf66823b" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>spotTurnGyro</name></member>
+      <member refid="classEvoMotorPair_1a8dd0d4a0b499e74f423e39645f419124" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>stalled</name></member>
+      <member refid="classEvoMotorPair_1adb2f2322b225b33703cbeac59ffc10b8" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>state</name></member>
+      <member refid="classEvoMotorPair_1a09a7a656ec866361942f14f4879f6d5b" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>stop</name></member>
+      <member refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>straight</name></member>
+      <member refid="classEvoMotorPair_1a15b3977f170678ebc5463330a62610bf" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>StraightDegreesIMU</name></member>
+      <member refid="classEvoMotorPair_1a419f7a7bd775d66bb640e3b41eab0513" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>straightLimits</name></member>
+      <member refid="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>turn</name></member>
+      <member refid="classEvoMotorPair_1a868429d48be4758dbdeb6d28b371193f" prot="private" virt="non-virtual"><scope>EvoMotorPair</scope><name>turnLimits</name></member>
+      <member refid="classEvoMotorPair_1a15020dd3c956c13f07d0531c99a9979d" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>use_gyro</name></member>
+      <member refid="classEvoMotorPair_1ad98f1eab029d0e31780ab48ecf36206e" prot="public" virt="non-virtual"><scope>EvoMotorPair</scope><name>use_gyro</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

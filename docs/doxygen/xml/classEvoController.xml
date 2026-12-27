@@ -1,0 +1,759 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoController" kind="class" language="C++" prot="public">
+    <compoundname>EvoController</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">EvoBoardDisplay</basecompoundref>
+    <derivedcompoundref refid="classEvoX1E" prot="public" virt="non-virtual">EvoX1E</derivedcompoundref>
+    <derivedcompoundref refid="classEvoX1EV2" prot="public" virt="non-virtual">EvoX1EV2</derivedcompoundref>
+    <derivedcompoundref refid="classEvoX1P" prot="public" virt="non-virtual">EvoX1P</derivedcompoundref>
+    <includes refid="EvoController_8h" local="no">EvoController.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoController_1a6d5ae59ffe96c457732616edcea9b5d1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>EvoController::begin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="12" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a21e41c2cb694aaf4778c79e581391524" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * EvoController::getControllerName</definition>
+        <argsstring>() const</argsstring>
+        <name>getControllerName</name>
+        <qualifiedname>EvoController::getControllerName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="14" column="16"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1af92859d985067f30ab6f166604907765" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>EvoControllerId</type>
+        <definition>EvoControllerId EvoController::getControllerId</definition>
+        <argsstring>() const</argsstring>
+        <name>getControllerId</name>
+        <qualifiedname>EvoController::getControllerId</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="15" column="21"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoController::getMotorCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getMotorCount</name>
+        <qualifiedname>EvoController::getMotorCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="16" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoController::getServoCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getServoCount</name>
+        <qualifiedname>EvoController::getServoCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="17" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1aef4d86b7deba8cab6e44e61c505b822d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoController::getGPIOCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getGPIOCount</name>
+        <qualifiedname>EvoController::getGPIOCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="18" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1adb2afa66ed91b818ac330ce5c179304d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoController::getButtonCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getButtonCount</name>
+        <qualifiedname>EvoController::getButtonCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="19" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoController::getI2CChannelCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getI2CChannelCount</name>
+        <qualifiedname>EvoController::getI2CChannelCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="20" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ac1621de89a3c4638eeab072be58f9182" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasRGBLed</definition>
+        <argsstring>() const</argsstring>
+        <name>hasRGBLed</name>
+        <qualifiedname>EvoController::hasRGBLed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="22" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a9a0ac6659647f2a179facdeeedcde5c3" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasDisplay</definition>
+        <argsstring>() const</argsstring>
+        <name>hasDisplay</name>
+        <qualifiedname>EvoController::hasDisplay</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="23" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a48d6694d1baabbbc05edbe0bdfe9f8ea" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasBuzzer</definition>
+        <argsstring>() const</argsstring>
+        <name>hasBuzzer</name>
+        <qualifiedname>EvoController::hasBuzzer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="24" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a2f54e636edc5f7dc20b9d281b68ed001" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasEV3SensorPorts</definition>
+        <argsstring>() const</argsstring>
+        <name>hasEV3SensorPorts</name>
+        <qualifiedname>EvoController::hasEV3SensorPorts</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="25" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a03a2a69e425623218e93a1f14b107e37" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasBatteryCharger</definition>
+        <argsstring>() const</argsstring>
+        <name>hasBatteryCharger</name>
+        <qualifiedname>EvoController::hasBatteryCharger</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="26" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a3edc48c20d71bd74fe2daccf99397766" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasI2CMultiplexer</definition>
+        <argsstring>() const</argsstring>
+        <name>hasI2CMultiplexer</name>
+        <qualifiedname>EvoController::hasI2CMultiplexer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="27" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ae786d4fe27f717419ab1dd2064eb08c1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasHC05</definition>
+        <argsstring>() const</argsstring>
+        <name>hasHC05</name>
+        <qualifiedname>EvoController::hasHC05</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="28" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a037ff4e5b8cd4f3fe5fa24f6f791a65a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasPWMMultiplexer</definition>
+        <argsstring>() const</argsstring>
+        <name>hasPWMMultiplexer</name>
+        <qualifiedname>EvoController::hasPWMMultiplexer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="29" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ad34ba27ea5b738951f58ef018d66780b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasBootLed</definition>
+        <argsstring>() const</argsstring>
+        <name>hasBootLed</name>
+        <qualifiedname>EvoController::hasBootLed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="30" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a2705a943ef7617460f32efe20d7da75c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasShutdownPin</definition>
+        <argsstring>() const</argsstring>
+        <name>hasShutdownPin</name>
+        <qualifiedname>EvoController::hasShutdownPin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="31" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a80ea81a7db77eb39b1645ed720e035b4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoController::hasNSleepPin</definition>
+        <argsstring>() const</argsstring>
+        <name>hasNSleepPin</name>
+        <qualifiedname>EvoController::hasNSleepPin</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="32" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a66fd6814e06b22cd1b666d17ea71dfad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoController::getBattery</definition>
+        <argsstring>()</argsstring>
+        <name>getBattery</name>
+        <qualifiedname>EvoController::getBattery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="34" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a6efea07fdc807b9a54624650d1b31374" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoController::getTopBattery</definition>
+        <argsstring>()</argsstring>
+        <name>getTopBattery</name>
+        <qualifiedname>EvoController::getTopBattery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="35" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a537a870e65507db4c9e3336f99fd1940" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoController::getBottomBattery</definition>
+        <argsstring>()</argsstring>
+        <name>getBottomBattery</name>
+        <qualifiedname>EvoController::getBottomBattery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="36" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1abb7e84d86333d4e245d4fc2c4d512d9b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForButton</definition>
+        <argsstring>()</argsstring>
+        <name>waitForButton</name>
+        <qualifiedname>EvoController::waitForButton</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="38" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a2130699e00f6e8f20b7d953ef6344303" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForPress</definition>
+        <argsstring>(int debounceMs=0)</argsstring>
+        <name>waitForPress</name>
+        <qualifiedname>EvoController::waitForPress</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="39" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a3bac9c661b6d507454f9a44ff53c3458" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForRelease</definition>
+        <argsstring>(int debounceMs=0)</argsstring>
+        <name>waitForRelease</name>
+        <qualifiedname>EvoController::waitForRelease</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="40" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1acfd8c456210f51062e9ca7d18b211302" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForBump</definition>
+        <argsstring>(int debounceMs=0)</argsstring>
+        <name>waitForBump</name>
+        <qualifiedname>EvoController::waitForBump</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="41" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a859e12687f36e2bf921e9a29b43cd399" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForPress</definition>
+        <argsstring>(uint8_t buttonNumber, int debounceMs)</argsstring>
+        <name>waitForPress</name>
+        <qualifiedname>EvoController::waitForPress</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>buttonNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="42" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a01bd57f91644b063031d2627ccb5af94" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForRelease</definition>
+        <argsstring>(uint8_t buttonNumber, int debounceMs)</argsstring>
+        <name>waitForRelease</name>
+        <qualifiedname>EvoController::waitForRelease</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>buttonNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="43" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1aa82d81b1162745d8c315090807f8ec1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForBump</definition>
+        <argsstring>(uint8_t buttonNumber, int debounceMs)</argsstring>
+        <name>waitForBump</name>
+        <qualifiedname>EvoController::waitForBump</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>buttonNumber</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="44" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ad4d9c134f75aa171108d2b46c4ca5fbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>ButtonState</type>
+        <definition>ButtonState EvoController::getButton</definition>
+        <argsstring>(uint8_t buttonNumber=1)</argsstring>
+        <name>getButton</name>
+        <qualifiedname>EvoController::getButton</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>buttonNumber</declname>
+          <defval>1</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="45" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1aae41fd074592299f8e8162c4a7b8c9b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForPress</definition>
+        <argsstring>(evolib::Button::Name button, int debounceMs=50)</argsstring>
+        <name>waitForPress</name>
+        <qualifiedname>EvoController::waitForPress</qualifiedname>
+        <param>
+          <type>evolib::Button::Name</type>
+          <declname>button</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+          <defval>50</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The same by name: Button::LEFT, Button::CENTER or Button::RIGHT. The button has to keep its state for debounceMs. A button that the board does not have counts as released, and waiting for it returns at once. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="50" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a7dd61f3e1f403b592f18356b3a1c0ec4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForRelease</definition>
+        <argsstring>(evolib::Button::Name button, int debounceMs=50)</argsstring>
+        <name>waitForRelease</name>
+        <qualifiedname>EvoController::waitForRelease</qualifiedname>
+        <param>
+          <type>evolib::Button::Name</type>
+          <declname>button</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+          <defval>50</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="51" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a091064f9d880af3cb77b16088f2d95cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::waitForBump</definition>
+        <argsstring>(evolib::Button::Name button, int debounceMs=50)</argsstring>
+        <name>waitForBump</name>
+        <qualifiedname>EvoController::waitForBump</qualifiedname>
+        <param>
+          <type>evolib::Button::Name</type>
+          <declname>button</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>debounceMs</declname>
+          <defval>50</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="52" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a21a80b7d2fba3ee8690509c2cdbad366" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>ButtonState</type>
+        <definition>ButtonState EvoController::getButton</definition>
+        <argsstring>(evolib::Button::Name button)</argsstring>
+        <name>getButton</name>
+        <qualifiedname>EvoController::getButton</qualifiedname>
+        <param>
+          <type>evolib::Button::Name</type>
+          <declname>button</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="53" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ab2453aeb27661c640af4d5063bae20cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::playTone</definition>
+        <argsstring>(unsigned int frequency, int duration=-1, bool blocking=true)</argsstring>
+        <name>playTone</name>
+        <qualifiedname>EvoController::playTone</qualifiedname>
+        <param>
+          <type>unsigned int</type>
+          <declname>frequency</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>duration</declname>
+          <defval>-1</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>blocking</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="55" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1ae61cabdb921dc65bfb0037ff290ca55a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::stopTone</definition>
+        <argsstring>()</argsstring>
+        <name>stopTone</name>
+        <qualifiedname>EvoController::stopTone</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="56" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1af933d270b1aa7ae967263826da7fc5aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::setRGB</definition>
+        <argsstring>(int r, int g, int b)</argsstring>
+        <name>setRGB</name>
+        <qualifiedname>EvoController::setRGB</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Color of the light on the board, 0 to 255 each. Boards without a light ignore it. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="59" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a513a387cb5b71b044581226a7eaf71f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoController::setRGB</definition>
+        <argsstring>(uint8_t number, int r, int g, int b)</argsstring>
+        <name>setRGB</name>
+        <qualifiedname>EvoController::setRGB</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>number</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>g</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Color of one light, numbered from 1. The other lights keep their color. On the <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref>, with its text upright: 1 bottom left, 2 top left, 3 top right, 4 bottom right. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="62" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoController::getRGBCount</definition>
+        <argsstring>() const</argsstring>
+        <name>getRGBCount</name>
+        <qualifiedname>EvoController::getRGBCount</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>How many lights the board has: 4 on the <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="64" column="13"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>What every EVO board can do. The display functions are in EvoBoardDisplay. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>EvoController</label>
+        <link refid="classEvoController"/>
+      </node>
+      <node id="2">
+        <label>EvoX1EV2</label>
+        <link refid="classEvoX1EV2"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="src/controllers/EvoController.h" line="9" column="1" bodyfile="src/controllers/EvoController.h" bodystart="10" bodyend="65"/>
+    <listofallmembers>
+      <member refid="classEvoController_1a6d5ae59ffe96c457732616edcea9b5d1" prot="public" virt="non-virtual"><scope>EvoController</scope><name>begin</name></member>
+      <member refid="classEvoBoardDisplay_1a293220040d3c14d9ba01a33d9ae6eb03" prot="protected" virt="non-virtual"><scope>EvoController</scope><name>beginDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a65dc1e029a7c11d48fc395226c03718d" prot="public" virt="non-virtual"><scope>EvoController</scope><name>clearDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a4968eeb104e61b32dfbacf61b6e009eb" prot="public" virt="non-virtual"><scope>EvoController</scope><name>display</name></member>
+      <member refid="classEvoBoardDisplay_1a64e7c33c7ee676c05ca4cc135e534aa5" prot="public" virt="non-virtual"><scope>EvoController</scope><name>drawCircle</name></member>
+      <member refid="classEvoBoardDisplay_1a83fcd34d56ed3e8d7511e8860fa3e31d" prot="public" virt="non-virtual"><scope>EvoController</scope><name>drawDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a6b17667579a6c4fc4494878b5cef9c9e" prot="public" virt="non-virtual"><scope>EvoController</scope><name>drawLine</name></member>
+      <member refid="classEvoBoardDisplay_1aba98b1abbb617fd221d28b0f8da605b4" prot="public" virt="non-virtual"><scope>EvoController</scope><name>drawPixel</name></member>
+      <member refid="classEvoBoardDisplay_1a64433509170990ab9660e4c6f23fc3b6" prot="public" virt="non-virtual"><scope>EvoController</scope><name>drawRect</name></member>
+      <member refid="classEvoBoardDisplay_1ab07cd85a33759f9bc64aa4691a5a9b75" prot="public" virt="non-virtual"><scope>EvoController</scope><name>drawTriangle</name></member>
+      <member refid="classEvoBoardDisplay_1a25afa7ca90c1fbf06e2837992a44b23a" prot="public" virt="non-virtual"><scope>EvoController</scope><name>flipDisplayOrientation</name></member>
+      <member refid="classEvoController_1a66fd6814e06b22cd1b666d17ea71dfad" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getBattery</name></member>
+      <member refid="classEvoController_1a537a870e65507db4c9e3336f99fd1940" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getBottomBattery</name></member>
+      <member refid="classEvoController_1ad4d9c134f75aa171108d2b46c4ca5fbe" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getButton</name></member>
+      <member refid="classEvoController_1a21a80b7d2fba3ee8690509c2cdbad366" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getButton</name></member>
+      <member refid="classEvoController_1adb2afa66ed91b818ac330ce5c179304d" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getButtonCount</name></member>
+      <member refid="classEvoController_1af92859d985067f30ab6f166604907765" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getControllerId</name></member>
+      <member refid="classEvoController_1a21e41c2cb694aaf4778c79e581391524" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getControllerName</name></member>
+      <member refid="classEvoController_1aef4d86b7deba8cab6e44e61c505b822d" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getGPIOCount</name></member>
+      <member refid="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getI2CChannelCount</name></member>
+      <member refid="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getMotorCount</name></member>
+      <member refid="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getRGBCount</name></member>
+      <member refid="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getServoCount</name></member>
+      <member refid="classEvoController_1a6efea07fdc807b9a54624650d1b31374" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getTopBattery</name></member>
+      <member refid="classEvoController_1a03a2a69e425623218e93a1f14b107e37" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasBatteryCharger</name></member>
+      <member refid="classEvoController_1ad34ba27ea5b738951f58ef018d66780b" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasBootLed</name></member>
+      <member refid="classEvoController_1a48d6694d1baabbbc05edbe0bdfe9f8ea" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasBuzzer</name></member>
+      <member refid="classEvoController_1a9a0ac6659647f2a179facdeeedcde5c3" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasDisplay</name></member>
+      <member refid="classEvoController_1a2f54e636edc5f7dc20b9d281b68ed001" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasEV3SensorPorts</name></member>
+      <member refid="classEvoController_1ae786d4fe27f717419ab1dd2064eb08c1" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasHC05</name></member>
+      <member refid="classEvoController_1a3edc48c20d71bd74fe2daccf99397766" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasI2CMultiplexer</name></member>
+      <member refid="classEvoController_1a80ea81a7db77eb39b1645ed720e035b4" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasNSleepPin</name></member>
+      <member refid="classEvoController_1a037ff4e5b8cd4f3fe5fa24f6f791a65a" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasPWMMultiplexer</name></member>
+      <member refid="classEvoController_1ac1621de89a3c4638eeab072be58f9182" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasRGBLed</name></member>
+      <member refid="classEvoController_1a2705a943ef7617460f32efe20d7da75c" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasShutdownPin</name></member>
+      <member refid="classEvoController_1ab2453aeb27661c640af4d5063bae20cd" prot="public" virt="non-virtual"><scope>EvoController</scope><name>playTone</name></member>
+      <member refid="classEvoBoardDisplay_1a1e059c61da23ea0f9ddebb5b6bfd3dde" prot="public" virt="non-virtual"><scope>EvoController</scope><name>scanI2CChannel</name></member>
+      <member refid="classEvoBoardDisplay_1a2fa6c6cbe032d1d60a64fa5773252468" prot="public" virt="non-virtual"><scope>EvoController</scope><name>selectDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a2f90d95c32ef83fd96515b91fc845a71" prot="public" virt="non-virtual"><scope>EvoController</scope><name>selectI2CChannel</name></member>
+      <member refid="classEvoBoardDisplay_1a362c298b9ed331cca5797e84ad3bb8e5" prot="public" virt="non-virtual"><scope>EvoController</scope><name>setFontSize</name></member>
+      <member refid="classEvoController_1af933d270b1aa7ae967263826da7fc5aa" prot="public" virt="non-virtual"><scope>EvoController</scope><name>setRGB</name></member>
+      <member refid="classEvoController_1a513a387cb5b71b044581226a7eaf71f7" prot="public" virt="non-virtual"><scope>EvoController</scope><name>setRGB</name></member>
+      <member refid="classEvoController_1ae61cabdb921dc65bfb0037ff290ca55a" prot="public" virt="non-virtual"><scope>EvoController</scope><name>stopTone</name></member>
+      <member refid="classEvoController_1acfd8c456210f51062e9ca7d18b211302" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForBump</name></member>
+      <member refid="classEvoController_1aa82d81b1162745d8c315090807f8ec1e" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForBump</name></member>
+      <member refid="classEvoController_1a091064f9d880af3cb77b16088f2d95cf" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForBump</name></member>
+      <member refid="classEvoController_1abb7e84d86333d4e245d4fc2c4d512d9b" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForButton</name></member>
+      <member refid="classEvoController_1a2130699e00f6e8f20b7d953ef6344303" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForPress</name></member>
+      <member refid="classEvoController_1a859e12687f36e2bf921e9a29b43cd399" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForPress</name></member>
+      <member refid="classEvoController_1aae41fd074592299f8e8162c4a7b8c9b9" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForPress</name></member>
+      <member refid="classEvoController_1a3bac9c661b6d507454f9a44ff53c3458" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForRelease</name></member>
+      <member refid="classEvoController_1a01bd57f91644b063031d2627ccb5af94" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForRelease</name></member>
+      <member refid="classEvoController_1a7dd61f3e1f403b592f18356b3a1c0ec4" prot="public" virt="non-virtual"><scope>EvoController</scope><name>waitForRelease</name></member>
+      <member refid="classEvoBoardDisplay_1a51fa8e690074b9de07da341254c2f444" prot="public" virt="non-virtual"><scope>EvoController</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a49caf7c060bd2cf388eb9bc32cc06e03" prot="public" virt="non-virtual"><scope>EvoController</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a8055b5996c45f822d3995b9553c0e9b3" prot="public" virt="non-virtual"><scope>EvoController</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1aa514e77f7091d64fcba9121877f454d3" prot="public" virt="non-virtual"><scope>EvoController</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1ac96391ca2cf13bbfde7f6313ace4b730" prot="public" virt="non-virtual"><scope>EvoController</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a68383ca3debbfe99ec0b0e69a1aac8cb" prot="public" virt="non-virtual"><scope>EvoController</scope><name>writeToDisplay</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

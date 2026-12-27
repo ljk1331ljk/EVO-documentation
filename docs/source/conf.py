@@ -6,11 +6,11 @@
 # sys.path.insert(0, os.path.abspath('..'))
 
 project = 'EVO'
-copyright = '2024, TribalStudioz'
+copyright = '2024-2026, TribalStudioz'
 author = 'Lai Jun Kang'
 
-release = '0.1'
-version = '0.1.0'
+release = '2.0.0'
+version = '2.0.0'
 
 # -- General configuration
 

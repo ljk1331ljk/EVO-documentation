@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_22bf29733f3ee80dcbd7204142c643fe" kind="dir">
+    <compoundname>src/helper/AdafruitSensors</compoundname>
+    <innerfile refid="Adafruit__BNO055_8h">Adafruit_BNO055.h</innerfile>
+    <innerfile refid="Adafruit__I2CDevice_8h">Adafruit_I2CDevice.h</innerfile>
+    <innerfile refid="Adafruit__NeoPixel_8h">Adafruit_NeoPixel.h</innerfile>
+    <innerfile refid="Adafruit__PWMServoDriver_8h">Adafruit_PWMServoDriver.h</innerfile>
+    <innerfile refid="Adafruit__Sensor_8h">Adafruit_Sensor.h</innerfile>
+    <innerfile refid="Adafruit__TCS34725_8h">Adafruit_TCS34725.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/AdafruitSensors/"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classcircular__queue__mp" kind="class" language="C++" prot="public">
+    <compoundname>circular_queue_mp</compoundname>
+    <basecompoundref refid="classcircular__queue" prot="protected" virt="non-virtual">circular_queue&lt; T, void &gt;</basecompoundref>
+    <includes refid="circular__queue__mp_8h" local="no">circular_queue_mp.h</includes>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+      <param>
+        <type>typename ForEachArg</type>
+        <defval>void</defval>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="classcircular__queue__mp_1a5fbc589dd2a86879ad779bb7fcef88b3" prot="protected" static="no" mutable="no">
+        <type>std::atomic&lt; size_t &gt;</type>
+        <definition>std::atomic&lt;size_t&gt; circular_queue_mp&lt; T, ForEachArg &gt;::m_inPos_mp</definition>
+        <argsstring></argsstring>
+        <name>m_inPos_mp</name>
+        <qualifiedname>circular_queue_mp::m_inPos_mp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="124" column="17" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcircular__queue__mp_1a2476692e5fc1d9f21d2b7b5ced10dc0b" prot="protected" static="no" mutable="no">
+        <type>std::atomic&lt; int &gt;</type>
+        <definition>std::atomic&lt;int&gt; circular_queue_mp&lt; T, ForEachArg &gt;::m_concurrent_mp</definition>
+        <argsstring></argsstring>
+        <name>m_concurrent_mp</name>
+        <qualifiedname>circular_queue_mp::m_concurrent_mp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="125" column="17" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcircular__queue__mp_1a7d1efadf9ac36a7ed9be1b5ef0ff3450" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>circular_queue_mp&lt; T, ForEachArg &gt;::circular_queue_mp</definition>
+        <argsstring>()</argsstring>
+        <name>circular_queue_mp</name>
+        <qualifiedname>circular_queue_mp::circular_queue_mp</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="40" column="5" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="40" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a5e7be99506b1445a35137acda7235782" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>circular_queue_mp&lt; T, ForEachArg &gt;::circular_queue_mp</definition>
+        <argsstring>(const size_t capacity)</argsstring>
+        <name>circular_queue_mp</name>
+        <qualifiedname>circular_queue_mp::circular_queue_mp</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>capacity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="45" column="5" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="45" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1ab4f029862b161ffb5bcffc348b4c590a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>circular_queue_mp&lt; T, ForEachArg &gt;::circular_queue_mp</definition>
+        <argsstring>(circular_queue_mp&lt; T, ForEachArg &gt; &amp;&amp;cq)</argsstring>
+        <name>circular_queue_mp</name>
+        <qualifiedname>circular_queue_mp::circular_queue_mp</qualifiedname>
+        <param>
+          <type><ref refid="classcircular__queue__mp" kindref="compound">circular_queue_mp</ref>&lt; T, ForEachArg &gt; &amp;&amp;</type>
+          <declname>cq</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="50" column="5" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="50" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a30d7630880211941e486ac2a5f4aeeda" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classcircular__queue__mp" kindref="compound">circular_queue_mp</ref> &amp;</type>
+        <definition>circular_queue_mp &amp; circular_queue_mp&lt; T, ForEachArg &gt;::operator=</definition>
+        <argsstring>(circular_queue_mp &amp;&amp;cq)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>circular_queue_mp::operator=</qualifiedname>
+        <param>
+          <type><ref refid="classcircular__queue__mp" kindref="compound">circular_queue_mp</ref> &amp;&amp;</type>
+          <declname>cq</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="55" column="23" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="55" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a722c741361b77d11dcd087ce31c2dd61" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classcircular__queue__mp" kindref="compound">circular_queue_mp</ref> &amp;</type>
+        <definition>circular_queue_mp &amp; circular_queue_mp&lt; T, ForEachArg &gt;::operator=</definition>
+        <argsstring>(const circular_queue_mp &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>circular_queue_mp::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="classcircular__queue__mp" kindref="compound">circular_queue_mp</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="61" column="23"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a3244905dc9df276250dc9b094a00da1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; circular_queue_mp&lt; T, ForEachArg &gt;::pushpeek</definition>
+        <argsstring>()=delete</argsstring>
+        <name>pushpeek</name>
+        <qualifiedname>circular_queue_mp::pushpeek</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="71" column="7"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a50ac4a669a095f65a43b72b467ddc4a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool circular_queue_mp&lt; T, ForEachArg &gt;::push</definition>
+        <argsstring>()=delete</argsstring>
+        <name>push</name>
+        <qualifiedname>circular_queue_mp::push</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="72" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1ab2b3610133b1a92ac900e13a8d045d18" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t IRAM_ATTR</type>
+        <definition>size_t IRAM_ATTR circular_queue_mp&lt; T, ForEachArg &gt;::available</definition>
+        <argsstring>() const ALWAYS_INLINE_ATTR</argsstring>
+        <name>available</name>
+        <qualifiedname>circular_queue_mp::available</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="74" column="29" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="74" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a1db14a64f0d4fc6131458f4d9d6eaee5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t IRAM_ATTR</type>
+        <definition>size_t IRAM_ATTR circular_queue_mp&lt; T, ForEachArg &gt;::available_for_push</definition>
+        <argsstring>() const ALWAYS_INLINE_ATTR</argsstring>
+        <name>available_for_push</name>
+        <qualifiedname>circular_queue_mp::available_for_push</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="78" column="29" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="78" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1af12ecc181b998c937fa6b11379da2878" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool circular_queue_mp&lt; T, ForEachArg &gt;::capacity</definition>
+        <argsstring>(const size_t cap)</argsstring>
+        <name>capacity</name>
+        <qualifiedname>circular_queue_mp::capacity</qualifiedname>
+        <param>
+          <type>const size_t</type>
+          <declname>cap</declname>
+        </param>
+        <briefdescription>
+<para>Resize the queue. The available elements in the queue are preserved. This is not lock-free and concurrent producer or consumer access will lead to corruption. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>True if the new capacity could accommodate the present elements in the queue, otherwise nothing is done and false is returned. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="90" column="10" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="129" bodyend="137"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a1bb45a1e07b90b2f4ee531fbcc192bb3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool IRAM_ATTR circular_queue_mp&lt; T, ForEachArg &gt;::push</definition>
+        <argsstring>(T &amp;&amp;val)</argsstring>
+        <name>push</name>
+        <qualifiedname>circular_queue_mp::push</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Move the rvalue parameter into the queue, guarded for multiple concurrent producers. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>true if the queue accepted the value, false if the queue was full. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="98" column="10" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="140" bodyend="221"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a8d179c0a74a7e070be6ce9b3c31530ec" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool IRAM_ATTR</type>
+        <definition>bool IRAM_ATTR circular_queue_mp&lt; T, ForEachArg &gt;::push</definition>
+        <argsstring>(const T &amp;val) ALWAYS_INLINE_ATTR</argsstring>
+        <name>push</name>
+        <qualifiedname>circular_queue_mp::push</qualifiedname>
+        <param>
+          <type>const T &amp;</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+<para>Push a copy of the parameter into the queue, guarded for multiple concurrent producers. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>true if the queue accepted the value, false if the queue was full. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="106" column="27" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="106" bodyend="110"/>
+      </memberdef>
+      <memberdef kind="function" id="classcircular__queue__mp_1a55371c8f4d47d1b57a7a17f27fd8f0be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t circular_queue_mp&lt; T, ForEachArg &gt;::push_n</definition>
+        <argsstring>(const T *buffer, size_t size)</argsstring>
+        <name>push_n</name>
+        <qualifiedname>circular_queue_mp::push_n</qualifiedname>
+        <param>
+          <type>const T *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>Push copies of multiple elements from a buffer into the queue, in order, beginning at buffer&apos;s head. This is safe for multiple producers. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The number of elements actually copied into the queue, counted from the buffer head. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="120" column="12" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="225" bodyend="308"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Instance class for a multi-producer, single-consumer circular queue / ring buffer (FIFO). This implementation is lock-free between producers and consumer for the available(), <ref refid="classcircular__queue_1ab51c0d60c4398df3245977f12cf45c89" kindref="member">peek()</ref>, <ref refid="classcircular__queue_1a510912b13f5e9f7837ff3df10eea823b" kindref="member">pop()</ref>, and push() type functions. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>circular_queue&lt; T, ForEachArg &gt;</label>
+        <link refid="classcircular__queue"/>
+      </node>
+      <node id="1">
+        <label>circular_queue_mp&lt; T, ForEachArg &gt;</label>
+        <link refid="classcircular__queue__mp"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>circular_queue&lt; T, ForEachArg &gt;</label>
+        <link refid="classcircular__queue"/>
+      </node>
+      <node id="1">
+        <label>circular_queue_mp&lt; T, ForEachArg &gt;</label>
+        <link refid="classcircular__queue__mp"/>
+        <childnode refid="2" relation="protected-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/helper/SoftwareSerial/circular_queue_mp.h" line="37" column="1" bodyfile="src/helper/SoftwareSerial/circular_queue_mp.h" bodystart="38" bodyend="126"/>
+    <listofallmembers>
+      <member refid="classcircular__queue__mp_1ab2b3610133b1a92ac900e13a8d045d18" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>available</name></member>
+      <member refid="classcircular__queue__mp_1a1db14a64f0d4fc6131458f4d9d6eaee5" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>available_for_push</name></member>
+      <member refid="classcircular__queue__mp_1af12ecc181b998c937fa6b11379da2878" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>capacity</name></member>
+      <member refid="classcircular__queue_1aa71a78f3f2f70538d193f2c0273f6f19" prot="protected" virt="non-virtual" ambiguityscope="circular_queue::"><scope>circular_queue_mp</scope><name>capacity</name></member>
+      <member refid="classcircular__queue_1ab4f5704abe6d2fe7fe94b50f39452430" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue</name></member>
+      <member refid="classcircular__queue_1a6bdf11a16a5c6acc0bbd324bf9c72ae4" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue</name></member>
+      <member refid="classcircular__queue_1a996c2963ff26f135a9ef9d39e84f2de5" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue</name></member>
+      <member refid="classcircular__queue_1aec944bbea607bb5134e3ff8da509eeff" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue</name></member>
+      <member refid="classcircular__queue__mp_1a7d1efadf9ac36a7ed9be1b5ef0ff3450" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue_mp</name></member>
+      <member refid="classcircular__queue__mp_1a5e7be99506b1445a35137acda7235782" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue_mp</name></member>
+      <member refid="classcircular__queue__mp_1ab4f029862b161ffb5bcffc348b4c590a" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>circular_queue_mp</name></member>
+      <member refid="classcircular__queue_1a961986265ab3694a8d89af177b88ece1" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>flush</name></member>
+      <member refid="classcircular__queue_1a25fdf3ebe3b875c39fcfe4b6a2bb02c9" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>for_each</name></member>
+      <member refid="classcircular__queue_1aea5c8e9cde6ad67d0e77b1c5499d5d96" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>for_each_rev_requeue</name></member>
+      <member refid="classcircular__queue_1a9e73a870fce40fdee7841d09a3cd628f" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>m_buffer</name></member>
+      <member refid="classcircular__queue_1acf31ef42ec94255b2f40f7101c36ada4" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>m_bufSize</name></member>
+      <member refid="classcircular__queue__mp_1a2476692e5fc1d9f21d2b7b5ced10dc0b" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>m_concurrent_mp</name></member>
+      <member refid="classcircular__queue_1ab1863bcdf48683a4a895089f03e2b1ce" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>m_inPos</name></member>
+      <member refid="classcircular__queue__mp_1a5fbc589dd2a86879ad779bb7fcef88b3" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>m_inPos_mp</name></member>
+      <member refid="classcircular__queue_1afc6a18882d66d777b6c865da135d17eb" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>m_outPos</name></member>
+      <member refid="classcircular__queue__mp_1a30d7630880211941e486ac2a5f4aeeda" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>operator=</name></member>
+      <member refid="classcircular__queue__mp_1a722c741361b77d11dcd087ce31c2dd61" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>operator=</name></member>
+      <member refid="classcircular__queue_1a16af35e1eda62b1e0a62a73deca7cb23" prot="protected" virt="non-virtual" ambiguityscope="circular_queue::"><scope>circular_queue_mp</scope><name>operator=</name></member>
+      <member refid="classcircular__queue_1a29927c3d42260ced4e76c734dff0d4d8" prot="protected" virt="non-virtual" ambiguityscope="circular_queue::"><scope>circular_queue_mp</scope><name>operator=</name></member>
+      <member refid="classcircular__queue_1ab51c0d60c4398df3245977f12cf45c89" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>peek</name></member>
+      <member refid="classcircular__queue_1a510912b13f5e9f7837ff3df10eea823b" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>pop</name></member>
+      <member refid="classcircular__queue_1aa2b3b67ab2b368efac7e343aa62d12ab" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>pop_n</name></member>
+      <member refid="classcircular__queue__mp_1a50ac4a669a095f65a43b72b467ddc4a1" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>push</name></member>
+      <member refid="classcircular__queue__mp_1a1bb45a1e07b90b2f4ee531fbcc192bb3" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>push</name></member>
+      <member refid="classcircular__queue__mp_1a8d179c0a74a7e070be6ce9b3c31530ec" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>push</name></member>
+      <member refid="classcircular__queue__mp_1a55371c8f4d47d1b57a7a17f27fd8f0be" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>push_n</name></member>
+      <member refid="classcircular__queue__mp_1a3244905dc9df276250dc9b094a00da1e" prot="public" virt="non-virtual"><scope>circular_queue_mp</scope><name>pushpeek</name></member>
+      <member refid="classcircular__queue_1a37c0a147a61b860f6363f8d1936bfdbd" prot="protected" virt="non-virtual"><scope>circular_queue_mp</scope><name>~circular_queue</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

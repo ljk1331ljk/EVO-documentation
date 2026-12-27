@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator" kind="class" language="C++" prot="public">
+    <compoundname>delegate::detail::MultiDelegatePImpl::iterator</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">std::iterator&lt; std::forward_iterator_tag, Delegate &gt;</basecompoundref>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a5bb518457ed386731bd6a1c397030a5f" prot="public" static="no" mutable="no">
+        <type>Node_t *</type>
+        <definition>Node_t* delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::current</definition>
+        <argsstring></argsstring>
+        <name>current</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::current</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="228" column="24" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="228" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a3b202c46bb5c1d8ec927d692cb873eb6" prot="public" static="no" mutable="no">
+        <type>Node_t *</type>
+        <definition>Node_t* delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::prev</definition>
+        <argsstring></argsstring>
+        <name>prev</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::prev</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="229" column="24" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="229" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1aa30cad1f853f215bf2181fc77539a5ab" prot="public" static="no" mutable="no">
+        <type>const Node_t *</type>
+        <definition>const Node_t* delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::stop</definition>
+        <argsstring></argsstring>
+        <name>stop</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::stop</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="230" column="30" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="230" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a127a985e93d9e9d7f7709151b6e78304" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::iterator</definition>
+        <argsstring>(MultiDelegatePImpl &amp;md)</argsstring>
+        <name>iterator</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::iterator</qualifiedname>
+        <param>
+          <type>MultiDelegatePImpl &amp;</type>
+          <declname>md</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="232" column="17" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="232" bodyend="232"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a32bbea692988388d0e84fc0be1b38f6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::iterator</definition>
+        <argsstring>()=default</argsstring>
+        <name>iterator</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::iterator</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="233" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a655793effcb959ac8bdc109a4629d333" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::iterator</definition>
+        <argsstring>(const iterator &amp;)=default</argsstring>
+        <name>iterator</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::iterator</qualifiedname>
+        <param>
+          <type>const iterator &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="234" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a906613cb48da6fd7cd9a6c2180c06a69" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>iterator &amp;</type>
+        <definition>iterator &amp; delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator=</definition>
+        <argsstring>(const iterator &amp;)=default</argsstring>
+        <name>operator=</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator=</qualifiedname>
+        <param>
+          <type>const iterator &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="235" column="26"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1ad135ae5e85d07fafe7c5fc4686fae5d2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>iterator &amp;</type>
+        <definition>iterator &amp; delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator=</definition>
+        <argsstring>(iterator &amp;&amp;)=default</argsstring>
+        <name>operator=</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator=</qualifiedname>
+        <param>
+          <type>iterator &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="236" column="26"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1af389ff89aad86c0ab36edd0c838009a0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator bool</definition>
+        <argsstring>() const</argsstring>
+        <name>operator bool</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator bool</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="237" column="17" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="237" bodyend="240"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1acaab022f162634f6245bea63664bc327" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator==</definition>
+        <argsstring>(const iterator &amp;rhs) const</argsstring>
+        <name>operator==</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator==</qualifiedname>
+        <param>
+          <type>const iterator &amp;</type>
+          <declname>rhs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="241" column="22" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="241" bodyend="244"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1aba133ad1d1b12bdc92e175d70c4e0cb9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator!=</definition>
+        <argsstring>(const iterator &amp;rhs) const</argsstring>
+        <name>operator!=</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator!=</qualifiedname>
+        <param>
+          <type>const iterator &amp;</type>
+          <declname>rhs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="245" column="22" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="245" bodyend="248"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a1f4abc1f45213c795564cc8c0b5920b4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Delegate &amp;</type>
+        <definition>Delegate &amp; delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator*</definition>
+        <argsstring>() const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator*</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="249" column="26" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="249" bodyend="252"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a6c78ce3e798312d9a271f66f36da21a8" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Delegate *</type>
+        <definition>Delegate * delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator-&gt;</definition>
+        <argsstring>() const</argsstring>
+        <name>operator-&gt;</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator-&gt;</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="253" column="26" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="253" bodyend="256"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a76129510f4620aedc7df81e3f898e178" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>iterator &amp;</type>
+        <definition>iterator &amp; delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator++</definition>
+        <argsstring>()</argsstring>
+        <name>operator++</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator++</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="257" column="26" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="257" bodyend="267"/>
+      </memberdef>
+      <memberdef kind="function" id="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1ac3788d8fc125d00044239a9b74370269" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>iterator &amp;</type>
+        <definition>iterator &amp; delegate::detail::MultiDelegatePImpl&lt; Delegate, R, ISQUEUE, QUEUE_CAPACITY, P &gt;::iterator::operator++</definition>
+        <argsstring>(int)</argsstring>
+        <name>operator++</name>
+        <qualifiedname>delegate::detail::MultiDelegatePImpl::iterator::operator++</qualifiedname>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="268" column="26" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="268" bodyend="273"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/MultiDelegate.h" line="225" column="13" bodyfile="src/helper/SoftwareSerial/MultiDelegate.h" bodystart="226" bodyend="274"/>
+    <listofallmembers>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a5bb518457ed386731bd6a1c397030a5f" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>current</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a127a985e93d9e9d7f7709151b6e78304" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>iterator</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a32bbea692988388d0e84fc0be1b38f6d" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>iterator</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a655793effcb959ac8bdc109a4629d333" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>iterator</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1af389ff89aad86c0ab36edd0c838009a0" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator bool</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1aba133ad1d1b12bdc92e175d70c4e0cb9" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator!=</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a1f4abc1f45213c795564cc8c0b5920b4" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator*</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a76129510f4620aedc7df81e3f898e178" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator++</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1ac3788d8fc125d00044239a9b74370269" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator++</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a6c78ce3e798312d9a271f66f36da21a8" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator-&gt;</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a906613cb48da6fd7cd9a6c2180c06a69" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator=</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1ad135ae5e85d07fafe7c5fc4686fae5d2" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator=</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1acaab022f162634f6245bea63664bc327" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>operator==</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1a3b202c46bb5c1d8ec927d692cb873eb6" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>prev</name></member>
+      <member refid="classdelegate_1_1detail_1_1MultiDelegatePImpl_1_1iterator_1aa30cad1f853f215bf2181fc77539a5ab" prot="public" virt="non-virtual"><scope>delegate::detail::MultiDelegatePImpl::iterator</scope><name>stop</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

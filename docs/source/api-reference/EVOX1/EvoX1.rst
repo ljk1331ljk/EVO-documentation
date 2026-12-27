@@ -1,25 +1,25 @@
 Board
 =====
 
-.. doxygenclass:: EVOX1
+.. doxygenclass:: EvoController
    :project: API
 
 .. rubric:: Initialisation & Setup
 
-.. doxygenfunction:: EVOX1::begin
+.. doxygenfunction:: EvoController::begin
    :project: API
 
 I2C Control Functions
 ---------------------
 
-.. doxygenfunction:: EVOX1::selectI2CChannel
+.. doxygenfunction:: EvoBoardDisplay::selectI2CChannel
    :project: API
 
-.. doxygenfunction:: EVOX1::scanI2CChannel
+.. doxygenfunction:: EvoBoardDisplay::scanI2CChannel
    :project: API
 
-I2C Scanner Example
-^^^^^^^^^^^^^^^^^^^
+Example
+^^^^^^^
 
 .. code-block:: cpp
    :linenos:
@@ -77,20 +77,20 @@ I2C Scanner Example
 Battery Control Functions
 -------------------------
 
-.. doxygenfunction:: EVOX1::getTopBattery
+.. doxygenfunction:: EvoController::getTopBattery
    :project: API
 
-.. doxygenfunction:: EVOX1::getBottomBattery
+.. doxygenfunction:: EvoController::getBottomBattery
    :project: API
 
-.. doxygenfunction:: EVOX1::getBattery
+.. doxygenfunction:: EvoController::getBattery
    :project: API
 
 .. note::
    Battery values are returned in **volts**. Make sure to scale appropriately if using raw ADCs elsewhere.
 
-Battery Example
-^^^^^^^^^^^^^^^
+Example
+^^^^^^^
 
 .. code-block:: cpp
    :linenos:
@@ -117,19 +117,40 @@ Battery Example
 Button Control Functions
 ------------------------
 
-.. doxygenfunction:: EVOX1::waitForButton
+.. doxygenfunction:: EvoController::waitForButton
    :project: API
 
-.. doxygenfunction:: EVOX1::waitForPress
+.. doxygenfunction:: EvoController::waitForPress(evolib::Button::Name, int)
    :project: API
 
-.. doxygenfunction:: EVOX1::waitForRelease
+.. doxygenfunction:: EvoController::waitForPress(int)
    :project: API
 
-.. doxygenfunction:: EVOX1::waitForBump
+.. doxygenfunction:: EvoController::waitForPress(uint8_t, int)
    :project: API
 
-.. doxygenfunction:: EVOX1::getButton
+.. doxygenfunction:: EvoController::waitForRelease(evolib::Button::Name, int)
+   :project: API
+
+.. doxygenfunction:: EvoController::waitForRelease(int)
+   :project: API
+
+.. doxygenfunction:: EvoController::waitForRelease(uint8_t, int)
+   :project: API
+
+.. doxygenfunction:: EvoController::waitForBump(evolib::Button::Name, int)
+   :project: API
+
+.. doxygenfunction:: EvoController::waitForBump(int)
+   :project: API
+
+.. doxygenfunction:: EvoController::waitForBump(uint8_t, int)
+   :project: API
+
+.. doxygenfunction:: EvoController::getButton(evolib::Button::Name)
+   :project: API
+
+.. doxygenfunction:: EvoController::getButton(uint8_t)
    :project: API
 
 .. important::
@@ -138,21 +159,21 @@ Button Control Functions
 Display Control Functions
 -------------------------
 
-.. doxygenfunction:: EVOX1::flipDisplayOrientation
+.. doxygenfunction:: EvoBoardDisplay::flipDisplayOrientation
    :project: API
 
-.. doxygenfunction:: EVOX1::clearDisplay
+.. doxygenfunction:: EvoBoardDisplay::clearDisplay
    :project: API
 
 .. rubric:: Writing to Display
 
-.. doxygenfunction:: EVOX1::writeToDisplay(int, int, int, bool, bool)
+.. doxygenfunction:: EvoBoardDisplay::writeToDisplay(int, int, int, bool, bool)
    :project: API
 
-.. doxygenfunction:: EVOX1::writeToDisplay(double, int, int, bool, bool)
+.. doxygenfunction:: EvoBoardDisplay::writeToDisplay(double, int, int, bool, bool)
    :project: API
 
-.. doxygenfunction:: EVOX1::writeToDisplay(const char *, int, int, bool, bool)
+.. doxygenfunction:: EvoBoardDisplay::writeToDisplay(const char *, int, int, bool, bool)
    :project: API
 
 .. note::
@@ -163,13 +184,13 @@ Display Control Functions
 
 .. rubric:: Writing Line to Display
 
-.. doxygenfunction:: EVOX1::writeLineToDisplay(int, int, bool, bool)
+.. doxygenfunction:: EvoBoardDisplay::writeLineToDisplay(int, int, bool, bool)
    :project: API
 
-.. doxygenfunction:: EVOX1::writeLineToDisplay(double, int, bool, bool)
+.. doxygenfunction:: EvoBoardDisplay::writeLineToDisplay(double, int, bool, bool)
    :project: API
 
-.. doxygenfunction:: EVOX1::writeLineToDisplay(const char *, int, bool, bool)
+.. doxygenfunction:: EvoBoardDisplay::writeLineToDisplay(const char *, int, bool, bool)
    :project: API
 
 .. note::
@@ -179,14 +200,14 @@ Display Control Functions
 .. tip::
    For centered or multiline display, calculate position before calling these methods.
 
-.. doxygenfunction:: EVOX1::drawDisplay
+.. doxygenfunction:: EvoBoardDisplay::drawDisplay
    :project: API
 
-.. doxygenfunction:: EVOX1::setFontSize
+.. doxygenfunction:: EvoBoardDisplay::setFontSize
    :project: API
 
-Display Example
-^^^^^^^^^^^^^^^
+Example
+^^^^^^^
 
 Here is an example of how to use the EVOX1 display functions
 
@@ -208,20 +229,23 @@ Here is an example of how to use the EVOX1 display functions
 LED & Buzzer Control Functions
 ------------------------------
 
-.. doxygenfunction:: EVOX1::setRGB
+.. doxygenfunction:: EvoController::setRGB(int, int, int)
+   :project: API
+
+.. doxygenfunction:: EvoController::setRGB(uint8_t, int, int, int)
    :project: API
 
 .. tip::
    Use colors to indicate system states — e.g., red = error, green = ready.
 
-.. doxygenfunction:: EVOX1::playTone
+.. doxygenfunction:: EvoController::playTone
    :project: API
 
 .. warning::
    `playTone` is **blocking** — it will delay program execution.
 
-LED & Buzzer Example
-^^^^^^^^^^^^^^^^^^^^
+Example
+^^^^^^^
 
 .. code-block:: cpp
    :linenos:

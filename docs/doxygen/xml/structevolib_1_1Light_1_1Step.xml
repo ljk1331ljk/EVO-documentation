@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structevolib_1_1Light_1_1Step" kind="struct" language="C++" prot="private">
+    <compoundname>evolib::Light::Step</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structevolib_1_1Light_1_1Step_1a17a68b9cbf8f72da3ab6453854b24044" prot="public" static="no" mutable="no">
+        <type><ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
+        <definition>Color evolib::Light::Step::color</definition>
+        <argsstring></argsstring>
+        <name>color</name>
+        <qualifiedname>evolib::Light::Step::color</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="32" column="19" bodyfile="src/pybricks/EvoHub.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structevolib_1_1Light_1_1Step_1ad5f6eda7de1d6c7d1fe687b13e11cab1" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t evolib::Light::Step::time</definition>
+        <argsstring></argsstring>
+        <name>time</name>
+        <qualifiedname>evolib::Light::Step::time</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="33" column="22" bodyfile="src/pybricks/EvoHub.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>evolib::Color</label>
+        <link refid="structevolib_1_1Color"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>BLACK</edgelabel>
+          <edgelabel>BLUE</edgelabel>
+          <edgelabel>BROWN</edgelabel>
+          <edgelabel>CYAN</edgelabel>
+          <edgelabel>GRAY</edgelabel>
+          <edgelabel>GREEN</edgelabel>
+          <edgelabel>MAGENTA</edgelabel>
+          <edgelabel>NONE</edgelabel>
+          <edgelabel>ORANGE</edgelabel>
+          <edgelabel>RED</edgelabel>
+          <edgelabel>...</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>evolib::Light::Step</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>color</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/pybricks/EvoHub.h" line="30" column="9" bodyfile="src/pybricks/EvoHub.h" bodystart="31" bodyend="34"/>
+    <listofallmembers>
+      <member refid="structevolib_1_1Light_1_1Step_1a17a68b9cbf8f72da3ab6453854b24044" prot="public" virt="non-virtual"><scope>evolib::Light::Step</scope><name>color</name></member>
+      <member refid="structevolib_1_1Light_1_1Step_1ad5f6eda7de1d6c7d1fe687b13e11cab1" prot="public" virt="non-virtual"><scope>evolib::Light::Step</scope><name>time</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

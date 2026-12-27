@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevo__imumaths_1_1Quaternion" kind="class" language="C++" prot="public">
+    <compoundname>evo_imumaths::Quaternion</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevo__imumaths_1_1Quaternion_1a6e1d98a88db6cdab7ec48c2584549782" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::_w</definition>
+        <argsstring></argsstring>
+        <name>_w</name>
+        <qualifiedname>evo_imumaths::Quaternion::_w</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="209" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="209" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevo__imumaths_1_1Quaternion_1a958fa5e2103283b1139e25423b746663" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::_x</definition>
+        <argsstring></argsstring>
+        <name>_x</name>
+        <qualifiedname>evo_imumaths::Quaternion::_x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="209" column="13" bodyfile="src/helper/utility/quaternion.h" bodystart="209" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevo__imumaths_1_1Quaternion_1a854184b5c7f5aff14e2625660a2999ed" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::_y</definition>
+        <argsstring></argsstring>
+        <name>_y</name>
+        <qualifiedname>evo_imumaths::Quaternion::_y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="209" column="16" bodyfile="src/helper/utility/quaternion.h" bodystart="209" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevo__imumaths_1_1Quaternion_1a993290d50bc863c2bd890e8959b8072e" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::_z</definition>
+        <argsstring></argsstring>
+        <name>_z</name>
+        <qualifiedname>evo_imumaths::Quaternion::_z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="209" column="19" bodyfile="src/helper/utility/quaternion.h" bodystart="209" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a4782ad010789bf69fee16c22ac504c34" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Quaternion::Quaternion</definition>
+        <argsstring>()</argsstring>
+        <name>Quaternion</name>
+        <qualifiedname>evo_imumaths::Quaternion::Quaternion</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="38" column="3" bodyfile="src/helper/utility/quaternion.h" bodystart="38" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a70cf22534ee8063edc6ae840c44bf4fa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Quaternion::Quaternion</definition>
+        <argsstring>(double w, double x, double y, double z)</argsstring>
+        <name>Quaternion</name>
+        <qualifiedname>evo_imumaths::Quaternion::Quaternion</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>w</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>z</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="40" column="3" bodyfile="src/helper/utility/quaternion.h" bodystart="40" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1abe6ad331bf271bceb0a3d104cb70c3f0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Quaternion::Quaternion</definition>
+        <argsstring>(double w, Vector&lt; 3 &gt; vec)</argsstring>
+        <name>Quaternion</name>
+        <qualifiedname>evo_imumaths::Quaternion::Quaternion</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>w</declname>
+        </param>
+        <param>
+          <type>Vector&lt; 3 &gt;</type>
+          <declname>vec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="43" column="3" bodyfile="src/helper/utility/quaternion.h" bodystart="43" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ae4d065bece7229996555112bb707553a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Quaternion::w</definition>
+        <argsstring>()</argsstring>
+        <name>w</name>
+        <qualifiedname>evo_imumaths::Quaternion::w</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="46" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="46" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a4ae04313799e6a13180881c40a7959ca" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Quaternion::x</definition>
+        <argsstring>()</argsstring>
+        <name>x</name>
+        <qualifiedname>evo_imumaths::Quaternion::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="47" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="47" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a670246996b4ab135213f51168b03ab22" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Quaternion::y</definition>
+        <argsstring>()</argsstring>
+        <name>y</name>
+        <qualifiedname>evo_imumaths::Quaternion::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="48" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="48" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1aed417e2fc836a4a927300db29f25d2d0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Quaternion::z</definition>
+        <argsstring>()</argsstring>
+        <name>z</name>
+        <qualifiedname>evo_imumaths::Quaternion::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="49" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="49" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a07f207544a31fb80662661614ebfb5df" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::w</definition>
+        <argsstring>() const</argsstring>
+        <name>w</name>
+        <qualifiedname>evo_imumaths::Quaternion::w</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="51" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="51" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a7cb861c1f8f1d4aecedc0dbb6f46705b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::x</definition>
+        <argsstring>() const</argsstring>
+        <name>x</name>
+        <qualifiedname>evo_imumaths::Quaternion::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="52" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="52" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a1a07fda04b73f87d3f74b4eab5675464" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::y</definition>
+        <argsstring>() const</argsstring>
+        <name>y</name>
+        <qualifiedname>evo_imumaths::Quaternion::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="53" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="53" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a41205889cf721d7c3d6a66f0f6b12c0b" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::z</definition>
+        <argsstring>() const</argsstring>
+        <name>z</name>
+        <qualifiedname>evo_imumaths::Quaternion::z</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="54" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="54" bodyend="54"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1acde20fb50ef7b79a927ba65e180cae1c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Quaternion::magnitude</definition>
+        <argsstring>() const</argsstring>
+        <name>magnitude</name>
+        <qualifiedname>evo_imumaths::Quaternion::magnitude</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="56" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="56" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a5d5b6909c288af2d8fefe591b888b384" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Quaternion::normalize</definition>
+        <argsstring>()</argsstring>
+        <name>normalize</name>
+        <qualifiedname>evo_imumaths::Quaternion::normalize</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="60" column="8" bodyfile="src/helper/utility/quaternion.h" bodystart="60" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a69390041a57d05ef21d9fcf3a21cbbff" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::conjugate</definition>
+        <argsstring>() const</argsstring>
+        <name>conjugate</name>
+        <qualifiedname>evo_imumaths::Quaternion::conjugate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="65" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="65" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a3f8f273ca0770cef3529badd851f8f19" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Quaternion::fromAxisAngle</definition>
+        <argsstring>(const Vector&lt; 3 &gt; &amp;axis, double theta)</argsstring>
+        <name>fromAxisAngle</name>
+        <qualifiedname>evo_imumaths::Quaternion::fromAxisAngle</qualifiedname>
+        <param>
+          <type>const Vector&lt; 3 &gt; &amp;</type>
+          <declname>axis</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>theta</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="67" column="8" bodyfile="src/helper/utility/quaternion.h" bodystart="67" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a1b2ff828d3bbe945cf02a76d7a085fa7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Quaternion::fromMatrix</definition>
+        <argsstring>(const Matrix&lt; 3 &gt; &amp;m)</argsstring>
+        <name>fromMatrix</name>
+        <qualifiedname>evo_imumaths::Quaternion::fromMatrix</qualifiedname>
+        <param>
+          <type>const Matrix&lt; 3 &gt; &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="76" column="8" bodyfile="src/helper/utility/quaternion.h" bodystart="76" bodyend="105"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a5383a3662c4e98a7ba4425425419cc31" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Quaternion::toAxisAngle</definition>
+        <argsstring>(Vector&lt; 3 &gt; &amp;axis, double &amp;angle) const</argsstring>
+        <name>toAxisAngle</name>
+        <qualifiedname>evo_imumaths::Quaternion::toAxisAngle</qualifiedname>
+        <param>
+          <type>Vector&lt; 3 &gt; &amp;</type>
+          <declname>axis</declname>
+        </param>
+        <param>
+          <type>double &amp;</type>
+          <declname>angle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="107" column="8" bodyfile="src/helper/utility/quaternion.h" bodystart="107" bodyend="116"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ae3152e690d029149262b1e71429876c1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix&lt; 3 &gt;</type>
+        <definition>Matrix&lt; 3 &gt; evo_imumaths::Quaternion::toMatrix</definition>
+        <argsstring>() const</argsstring>
+        <name>toMatrix</name>
+        <qualifiedname>evo_imumaths::Quaternion::toMatrix</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="118" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="118" bodyend="132"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ab69f16427a09d0a2529e5da7c4062d10" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; 3 &gt;</type>
+        <definition>Vector&lt; 3 &gt; evo_imumaths::Quaternion::toEuler</definition>
+        <argsstring>() const</argsstring>
+        <name>toEuler</name>
+        <qualifiedname>evo_imumaths::Quaternion::toEuler</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="145" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="145" bodyend="157"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1aebeba4e574a034eac7030b39d74f478d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; 3 &gt;</type>
+        <definition>Vector&lt; 3 &gt; evo_imumaths::Quaternion::toAngularVelocity</definition>
+        <argsstring>(double dt) const</argsstring>
+        <name>toAngularVelocity</name>
+        <qualifiedname>evo_imumaths::Quaternion::toAngularVelocity</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>dt</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="159" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="159" bodyend="171"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a7452bc42d3bdf0f944429019bd1aa0f9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; 3 &gt;</type>
+        <definition>Vector&lt; 3 &gt; evo_imumaths::Quaternion::rotateVector</definition>
+        <argsstring>(const Vector&lt; 2 &gt; &amp;v) const</argsstring>
+        <name>rotateVector</name>
+        <qualifiedname>evo_imumaths::Quaternion::rotateVector</qualifiedname>
+        <param>
+          <type>const Vector&lt; 2 &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="173" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="173" bodyend="175"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ae46c707d6dc4f3b93383621e749ac189" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; 3 &gt;</type>
+        <definition>Vector&lt; 3 &gt; evo_imumaths::Quaternion::rotateVector</definition>
+        <argsstring>(const Vector&lt; 3 &gt; &amp;v) const</argsstring>
+        <name>rotateVector</name>
+        <qualifiedname>evo_imumaths::Quaternion::rotateVector</qualifiedname>
+        <param>
+          <type>const Vector&lt; 3 &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="177" column="10" bodyfile="src/helper/utility/quaternion.h" bodystart="177" bodyend="181"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ae2904173884fef90de5be39a902b0dc4" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::operator*</definition>
+        <argsstring>(const Quaternion &amp;q) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>evo_imumaths::Quaternion::operator*</qualifiedname>
+        <param>
+          <type>const Quaternion &amp;</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="183" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="183" bodyend="188"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ae5b6d170ea58e0f7bf2d75075e3ad701" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::operator+</definition>
+        <argsstring>(const Quaternion &amp;q) const</argsstring>
+        <name>operator+</name>
+        <qualifiedname>evo_imumaths::Quaternion::operator+</qualifiedname>
+        <param>
+          <type>const Quaternion &amp;</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="190" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="190" bodyend="192"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1ab2631d51a9da4f9f97bfdaa8f7591992" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::operator-</definition>
+        <argsstring>(const Quaternion &amp;q) const</argsstring>
+        <name>operator-</name>
+        <qualifiedname>evo_imumaths::Quaternion::operator-</qualifiedname>
+        <param>
+          <type>const Quaternion &amp;</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="194" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="194" bodyend="196"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a1e2b50f2e5050c229eade8128cb1e76d" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::operator/</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator/</name>
+        <qualifiedname>evo_imumaths::Quaternion::operator/</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="198" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="198" bodyend="200"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a8b3e6fb6836201e8fc1c9999aaf056e3" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::operator*</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>evo_imumaths::Quaternion::operator*</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="202" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="202" bodyend="202"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Quaternion_1a571ef1374db27967c1b6816765d8c2ff" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Quaternion</type>
+        <definition>Quaternion evo_imumaths::Quaternion::scale</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>scale</name>
+        <qualifiedname>evo_imumaths::Quaternion::scale</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/quaternion.h" line="204" column="14" bodyfile="src/helper/utility/quaternion.h" bodystart="204" bodyend="206"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/utility/quaternion.h" line="36" column="1" bodyfile="src/helper/utility/quaternion.h" bodystart="36" bodyend="210"/>
+    <listofallmembers>
+      <member refid="classevo__imumaths_1_1Quaternion_1a6e1d98a88db6cdab7ec48c2584549782" prot="private" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>_w</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a958fa5e2103283b1139e25423b746663" prot="private" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>_x</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a854184b5c7f5aff14e2625660a2999ed" prot="private" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>_y</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a993290d50bc863c2bd890e8959b8072e" prot="private" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>_z</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a69390041a57d05ef21d9fcf3a21cbbff" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>conjugate</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a3f8f273ca0770cef3529badd851f8f19" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>fromAxisAngle</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a1b2ff828d3bbe945cf02a76d7a085fa7" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>fromMatrix</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1acde20fb50ef7b79a927ba65e180cae1c" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>magnitude</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a5d5b6909c288af2d8fefe591b888b384" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>normalize</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ae2904173884fef90de5be39a902b0dc4" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>operator*</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a8b3e6fb6836201e8fc1c9999aaf056e3" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>operator*</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ae5b6d170ea58e0f7bf2d75075e3ad701" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>operator+</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ab2631d51a9da4f9f97bfdaa8f7591992" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>operator-</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a1e2b50f2e5050c229eade8128cb1e76d" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>operator/</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a4782ad010789bf69fee16c22ac504c34" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>Quaternion</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a70cf22534ee8063edc6ae840c44bf4fa" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>Quaternion</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1abe6ad331bf271bceb0a3d104cb70c3f0" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>Quaternion</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a7452bc42d3bdf0f944429019bd1aa0f9" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>rotateVector</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ae46c707d6dc4f3b93383621e749ac189" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>rotateVector</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a571ef1374db27967c1b6816765d8c2ff" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>scale</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1aebeba4e574a034eac7030b39d74f478d" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>toAngularVelocity</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a5383a3662c4e98a7ba4425425419cc31" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>toAxisAngle</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ab69f16427a09d0a2529e5da7c4062d10" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>toEuler</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ae3152e690d029149262b1e71429876c1" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>toMatrix</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1ae4d065bece7229996555112bb707553a" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>w</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a07f207544a31fb80662661614ebfb5df" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>w</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a4ae04313799e6a13180881c40a7959ca" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>x</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a7cb861c1f8f1d4aecedc0dbb6f46705b" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>x</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a670246996b4ab135213f51168b03ab22" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>y</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a1a07fda04b73f87d3f74b4eab5675464" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>y</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1aed417e2fc836a4a927300db29f25d2d0" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>z</name></member>
+      <member refid="classevo__imumaths_1_1Quaternion_1a41205889cf721d7c3d6a66f0f6b12c0b" prot="public" virt="non-virtual"><scope>evo_imumaths::Quaternion</scope><name>z</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

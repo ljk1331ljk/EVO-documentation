@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structMotorPinDefinition" kind="struct" language="C++" prot="public">
+    <compoundname>MotorPinDefinition</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structMotorPinDefinition_1a1ca1723ae43b18fa3ded7b16b4b1ec74" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t MotorPinDefinition::power1</definition>
+        <argsstring></argsstring>
+        <name>power1</name>
+        <qualifiedname>MotorPinDefinition::power1</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/ControllerDefinition.h" line="41" column="13" bodyfile="src/controllers/ControllerDefinition.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMotorPinDefinition_1a207700b189ad064c87013787013ceab7" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t MotorPinDefinition::power2</definition>
+        <argsstring></argsstring>
+        <name>power2</name>
+        <qualifiedname>MotorPinDefinition::power2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/ControllerDefinition.h" line="42" column="13" bodyfile="src/controllers/ControllerDefinition.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMotorPinDefinition_1ae596c7946eeb94ecf9512e80a2f6341c" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t MotorPinDefinition::encoder1</definition>
+        <argsstring></argsstring>
+        <name>encoder1</name>
+        <qualifiedname>MotorPinDefinition::encoder1</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/ControllerDefinition.h" line="43" column="13" bodyfile="src/controllers/ControllerDefinition.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structMotorPinDefinition_1af7dd2f35f421732fbce441e0abd3c927" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t MotorPinDefinition::encoder2</definition>
+        <argsstring></argsstring>
+        <name>encoder2</name>
+        <qualifiedname>MotorPinDefinition::encoder2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/ControllerDefinition.h" line="44" column="13" bodyfile="src/controllers/ControllerDefinition.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/controllers/ControllerDefinition.h" line="39" column="1" bodyfile="src/controllers/ControllerDefinition.h" bodystart="40" bodyend="45"/>
+    <listofallmembers>
+      <member refid="structMotorPinDefinition_1ae596c7946eeb94ecf9512e80a2f6341c" prot="public" virt="non-virtual"><scope>MotorPinDefinition</scope><name>encoder1</name></member>
+      <member refid="structMotorPinDefinition_1af7dd2f35f421732fbce441e0abd3c927" prot="public" virt="non-virtual"><scope>MotorPinDefinition</scope><name>encoder2</name></member>
+      <member refid="structMotorPinDefinition_1a1ca1723ae43b18fa3ded7b16b4b1ec74" prot="public" virt="non-virtual"><scope>MotorPinDefinition</scope><name>power1</name></member>
+      <member refid="structMotorPinDefinition_1a207700b189ad064c87013787013ceab7" prot="public" virt="non-virtual"><scope>MotorPinDefinition</scope><name>power2</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

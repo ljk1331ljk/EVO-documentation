@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1Light" kind="class" language="C++" prot="public">
+    <compoundname>evolib::Light</compoundname>
+    <innerclass refid="structevolib_1_1Light_1_1Step" prot="private">evolib::Light::Step</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Light_1a373a909d6cdc2430449dff11d2c1193c" prot="private" static="no" mutable="no">
+        <type>SelectedEvoController &amp;</type>
+        <definition>SelectedEvoController&amp; evolib::Light::_board</definition>
+        <argsstring></argsstring>
+        <name>_board</name>
+        <qualifiedname>evolib::Light::_board</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="35" column="31" bodyfile="src/pybricks/EvoHub.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Light_1ace951a52e0df1193554f8cec17c8f690" prot="private" static="no" mutable="no">
+        <type>std::vector&lt; Step &gt;</type>
+        <definition>std::vector&lt;Step&gt; evolib::Light::_steps</definition>
+        <argsstring></argsstring>
+        <name>_steps</name>
+        <qualifiedname>evolib::Light::_steps</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="36" column="21" bodyfile="src/pybricks/EvoHub.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Light_1aab62d94a7b7972cef417c61be908f666" prot="private" static="no" mutable="no">
+        <type>SemaphoreHandle_t</type>
+        <definition>SemaphoreHandle_t evolib::Light::_mutex</definition>
+        <argsstring></argsstring>
+        <name>_mutex</name>
+        <qualifiedname>evolib::Light::_mutex</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="37" column="27" bodyfile="src/pybricks/EvoHub.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Light_1abff96837d6c8060773316844553e8095" prot="private" static="no" mutable="no">
+        <type>TaskHandle_t</type>
+        <definition>TaskHandle_t evolib::Light::_task</definition>
+        <argsstring></argsstring>
+        <name>_task</name>
+        <qualifiedname>evolib::Light::_task</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="38" column="22" bodyfile="src/pybricks/EvoHub.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classevolib_1_1Light_1a7a8356e9fb1b1506ca080b24748353eb" prot="private" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t evolib::Light::_index</definition>
+        <argsstring></argsstring>
+        <name>_index</name>
+        <qualifiedname>evolib::Light::_index</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="39" column="16" bodyfile="src/pybricks/EvoHub.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1Light_1aa155a40f6e3a9e999a51d44e986d6a02" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::Light::Light</definition>
+        <argsstring>(SelectedEvoController &amp;board)</argsstring>
+        <name>Light</name>
+        <qualifiedname>evolib::Light::Light</qualifiedname>
+        <param>
+          <type>SelectedEvoController &amp;</type>
+          <declname>board</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="19" column="18" bodyfile="src/pybricks/EvoHub.h" bodystart="19" bodyend="19"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1a09a6f12a05f652f4db966f92f8ee8143" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::on</definition>
+        <argsstring>(const Color &amp;color)</argsstring>
+        <name>on</name>
+        <qualifiedname>evolib::Light::on</qualifiedname>
+        <param>
+          <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &amp;</type>
+          <declname>color</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="20" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1a9c43db065df7271b44afc239a736e126" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::on</definition>
+        <argsstring>(const Color &amp;color, int number)</argsstring>
+        <name>on</name>
+        <qualifiedname>evolib::Light::on</qualifiedname>
+        <param>
+          <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &amp;</type>
+          <declname>color</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>number</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>One light, numbered from 1: the <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> has 4. The others keep their color. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="22" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1a9bf852c6ce9b848690a8a3f1e1c0d443" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::off</definition>
+        <argsstring>()</argsstring>
+        <name>off</name>
+        <qualifiedname>evolib::Light::off</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="23" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1a5c826b63cb4f5e9e5e47f4aba8906b27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::blink</definition>
+        <argsstring>(const Color &amp;color, std::initializer_list&lt; uint32_t &gt; durations)</argsstring>
+        <name>blink</name>
+        <qualifiedname>evolib::Light::blink</qualifiedname>
+        <param>
+          <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &amp;</type>
+          <declname>color</declname>
+        </param>
+        <param>
+          <type>std::initializer_list&lt; uint32_t &gt;</type>
+          <declname>durations</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Blinks in the background. Times in ms: {on, off, on, off, ...}. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="25" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1ac68775f95a282c8f9091491ac0117857" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::animate</definition>
+        <argsstring>(std::initializer_list&lt; Color &gt; colors, uint32_t interval)</argsstring>
+        <name>animate</name>
+        <qualifiedname>evolib::Light::animate</qualifiedname>
+        <param>
+          <type>std::initializer_list&lt; <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &gt;</type>
+          <declname>colors</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>interval</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Shows colors in turn in the background, each for interval ms. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="27" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classevolib_1_1Light_1adaf3f219fdcb9e803fa4777ce57d25db" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::show</definition>
+        <argsstring>(const Color &amp;color)</argsstring>
+        <name>show</name>
+        <qualifiedname>evolib::Light::show</qualifiedname>
+        <param>
+          <type>const <ref refid="structevolib_1_1Color" kindref="compound">Color</ref> &amp;</type>
+          <declname>color</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="40" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1accbc33c370b9ea983d42d2bfba036bfc" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void evolib::Light::play</definition>
+        <argsstring>(std::vector&lt; Step &gt; steps)</argsstring>
+        <name>play</name>
+        <qualifiedname>evolib::Light::play</qualifiedname>
+        <param>
+          <type>std::vector&lt; Step &gt;</type>
+          <declname>steps</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="41" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Light_1ade412070f851261a4db6ff474bc14b28" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::Light::lock</definition>
+        <argsstring>()</argsstring>
+        <name>lock</name>
+        <qualifiedname>evolib::Light::lock</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="42" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classevolib_1_1Light_1a5509b1b6f953c8396df117a64c1eb551" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void evolib::Light::run</definition>
+        <argsstring>(void *light)</argsstring>
+        <name>run</name>
+        <qualifiedname>evolib::Light::run</qualifiedname>
+        <param>
+          <type>void *</type>
+          <declname>light</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="43" column="21"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/pybricks/EvoHub.h" line="16" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="17" bodyend="44"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1Light_1a373a909d6cdc2430449dff11d2c1193c" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>_board</name></member>
+      <member refid="classevolib_1_1Light_1a7a8356e9fb1b1506ca080b24748353eb" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>_index</name></member>
+      <member refid="classevolib_1_1Light_1aab62d94a7b7972cef417c61be908f666" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>_mutex</name></member>
+      <member refid="classevolib_1_1Light_1ace951a52e0df1193554f8cec17c8f690" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>_steps</name></member>
+      <member refid="classevolib_1_1Light_1abff96837d6c8060773316844553e8095" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>_task</name></member>
+      <member refid="classevolib_1_1Light_1ac68775f95a282c8f9091491ac0117857" prot="public" virt="non-virtual"><scope>evolib::Light</scope><name>animate</name></member>
+      <member refid="classevolib_1_1Light_1a5c826b63cb4f5e9e5e47f4aba8906b27" prot="public" virt="non-virtual"><scope>evolib::Light</scope><name>blink</name></member>
+      <member refid="classevolib_1_1Light_1aa155a40f6e3a9e999a51d44e986d6a02" prot="public" virt="non-virtual"><scope>evolib::Light</scope><name>Light</name></member>
+      <member refid="classevolib_1_1Light_1ade412070f851261a4db6ff474bc14b28" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>lock</name></member>
+      <member refid="classevolib_1_1Light_1a9bf852c6ce9b848690a8a3f1e1c0d443" prot="public" virt="non-virtual"><scope>evolib::Light</scope><name>off</name></member>
+      <member refid="classevolib_1_1Light_1a09a6f12a05f652f4db966f92f8ee8143" prot="public" virt="non-virtual"><scope>evolib::Light</scope><name>on</name></member>
+      <member refid="classevolib_1_1Light_1a9c43db065df7271b44afc239a736e126" prot="public" virt="non-virtual"><scope>evolib::Light</scope><name>on</name></member>
+      <member refid="classevolib_1_1Light_1accbc33c370b9ea983d42d2bfba036bfc" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>play</name></member>
+      <member refid="classevolib_1_1Light_1a5509b1b6f953c8396df117a64c1eb551" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>run</name></member>
+      <member refid="classevolib_1_1Light_1adaf3f219fdcb9e803fa4777ce57d25db" prot="private" virt="non-virtual"><scope>evolib::Light</scope><name>show</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

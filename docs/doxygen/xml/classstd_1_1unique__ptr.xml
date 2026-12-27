@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classstd_1_1unique__ptr" kind="class" language="C++" prot="public">
+    <compoundname>std::unique_ptr</compoundname>
+    <templateparamlist>
+      <param>
+        <type>typename T</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classstd_1_1unique__ptr_1ad4aad093d8bb0cf9f045e21101ef3c23" prot="public" static="no">
+        <type>T *</type>
+        <definition>using std::unique_ptr&lt; T &gt;::pointer =  T*</definition>
+        <argsstring></argsstring>
+        <name>pointer</name>
+        <qualifiedname>std::unique_ptr::pointer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="92" column="9" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classstd_1_1unique__ptr_1ab7f20efc0292d505bc6e46853f3df1e3" prot="private" static="no" mutable="no">
+        <type>pointer</type>
+        <definition>pointer std::unique_ptr&lt; T &gt;::ptr</definition>
+        <argsstring></argsstring>
+        <name>ptr</name>
+        <qualifiedname>std::unique_ptr::ptr</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="104" column="17" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classstd_1_1unique__ptr_1adf801223424be049d8ea8c99eb730caf" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type></type>
+        <definition>std::unique_ptr&lt; T &gt;::unique_ptr</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>unique_ptr</name>
+        <qualifiedname>std::unique_ptr::unique_ptr</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="93" column="9" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="93" bodyend="93"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1unique__ptr_1a6dc4259a1e7f96906cf54c7a0f2fbbc9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>std::unique_ptr&lt; T &gt;::unique_ptr</definition>
+        <argsstring>(pointer p)</argsstring>
+        <name>unique_ptr</name>
+        <qualifiedname>std::unique_ptr::unique_ptr</qualifiedname>
+        <param>
+          <type>pointer</type>
+          <declname>p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="94" column="9" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="94" bodyend="94"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1unique__ptr_1a78ce5f8f7559cadfd254593bf4f5f9f4" prot="public" static="no" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>pointer</type>
+        <definition>pointer std::unique_ptr&lt; T &gt;::operator-&gt;</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>operator-&gt;</name>
+        <qualifiedname>std::unique_ptr::operator-&gt;</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="95" column="17" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="95" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1unique__ptr_1a60f252191b5fe59b039b3d2eb97be251" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; std::unique_ptr&lt; T &gt;::operator[]</definition>
+        <argsstring>(decltype(sizeof(0)) i) const</argsstring>
+        <name>operator[]</name>
+        <qualifiedname>std::unique_ptr::operator[]</qualifiedname>
+        <param>
+          <type>decltype(sizeof(0))</type>
+          <declname>i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="96" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="96" bodyend="96"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1unique__ptr_1a83857ab2b72491b68c6b97f1ed252ccb" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void std::unique_ptr&lt; T &gt;::reset</definition>
+        <argsstring>(pointer p=pointer()) noexcept</argsstring>
+        <name>reset</name>
+        <qualifiedname>std::unique_ptr::reset</qualifiedname>
+        <param>
+          <type>pointer</type>
+          <declname>p</declname>
+          <defval>pointer()</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="97" column="14" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="97" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="classstd_1_1unique__ptr_1a1f38a3e40f5171addcf94ddc90503c05" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>T &amp;</type>
+        <definition>T &amp; std::unique_ptr&lt; T &gt;::operator*</definition>
+        <argsstring>() const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>std::unique_ptr::operator*</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="102" column="11" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="102" bodyend="102"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl.h" line="89" column="17" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="90" bodyend="105"/>
+    <listofallmembers>
+      <member refid="classstd_1_1unique__ptr_1a1f38a3e40f5171addcf94ddc90503c05" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>operator*</name></member>
+      <member refid="classstd_1_1unique__ptr_1a78ce5f8f7559cadfd254593bf4f5f9f4" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>operator-&gt;</name></member>
+      <member refid="classstd_1_1unique__ptr_1a60f252191b5fe59b039b3d2eb97be251" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>operator[]</name></member>
+      <member refid="classstd_1_1unique__ptr_1ad4aad093d8bb0cf9f045e21101ef3c23" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>pointer</name></member>
+      <member refid="classstd_1_1unique__ptr_1ab7f20efc0292d505bc6e46853f3df1e3" prot="private" virt="non-virtual"><scope>std::unique_ptr</scope><name>ptr</name></member>
+      <member refid="classstd_1_1unique__ptr_1a83857ab2b72491b68c6b97f1ed252ccb" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>reset</name></member>
+      <member refid="classstd_1_1unique__ptr_1adf801223424be049d8ea8c99eb730caf" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>unique_ptr</name></member>
+      <member refid="classstd_1_1unique__ptr_1a6dc4259a1e7f96906cf54c7a0f2fbbc9" prot="public" virt="non-virtual"><scope>std::unique_ptr</scope><name>unique_ptr</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structEvoMotorPair_1_1State" kind="struct" language="C++" prot="public">
+    <compoundname>EvoMotorPair::State</compoundname>
+    <includes refid="EvoMotorPair_8h" local="no">EvoMotorPair.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structEvoMotorPair_1_1State_1ad13d69aa5de37c9a1200f7b828a21e7e" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::State::distance</definition>
+        <argsstring></argsstring>
+        <name>distance</name>
+        <qualifiedname>EvoMotorPair::State::distance</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="58" column="15" bodyfile="src/robotics/EvoMotorPair.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorPair_1_1State_1a1d7fca5c2a5ef363a6e996589d08841b" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::State::speed</definition>
+        <argsstring></argsstring>
+        <name>speed</name>
+        <qualifiedname>EvoMotorPair::State::speed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="58" column="24" bodyfile="src/robotics/EvoMotorPair.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorPair_1_1State_1a9fc51fd26a6bdc3e43d7acf7188a71e1" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::State::angle</definition>
+        <argsstring></argsstring>
+        <name>angle</name>
+        <qualifiedname>EvoMotorPair::State::angle</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="58" column="30" bodyfile="src/robotics/EvoMotorPair.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoMotorPair_1_1State_1ae4d9f6b42782c0c3390c6b88825ac887" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoMotorPair::State::turn_rate</definition>
+        <argsstring></argsstring>
+        <name>turn_rate</name>
+        <qualifiedname>EvoMotorPair::State::turn_rate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/robotics/EvoMotorPair.h" line="58" column="36" bodyfile="src/robotics/EvoMotorPair.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>What the robot has driven: mm, mm/s, degrees and degrees per second. </para>
+    </detaileddescription>
+    <location file="src/robotics/EvoMotorPair.h" line="56" column="5" bodyfile="src/robotics/EvoMotorPair.h" bodystart="57" bodyend="59"/>
+    <listofallmembers>
+      <member refid="structEvoMotorPair_1_1State_1a9fc51fd26a6bdc3e43d7acf7188a71e1" prot="public" virt="non-virtual"><scope>EvoMotorPair::State</scope><name>angle</name></member>
+      <member refid="structEvoMotorPair_1_1State_1ad13d69aa5de37c9a1200f7b828a21e7e" prot="public" virt="non-virtual"><scope>EvoMotorPair::State</scope><name>distance</name></member>
+      <member refid="structEvoMotorPair_1_1State_1a1d7fca5c2a5ef363a6e996589d08841b" prot="public" virt="non-virtual"><scope>EvoMotorPair::State</scope><name>speed</name></member>
+      <member refid="structEvoMotorPair_1_1State_1ae4d9f6b42782c0c3390c6b88825ac887" prot="public" virt="non-virtual"><scope>EvoMotorPair::State</scope><name>turn_rate</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

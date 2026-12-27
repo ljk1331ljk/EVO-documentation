@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="EvoMotorProfile_8h" kind="file" language="C++">
+    <compoundname>EvoMotorProfile.h</compoundname>
+    <includedby refid="EvoMotor_8h" local="yes">src/motors/EvoMotor.h</includedby>
+    <includedby refid="EvoMotion_8h" local="yes">src/robotics/EvoMotion.h</includedby>
+    <invincdepgraph>
+      <node id="4">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="3">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>src/motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/motors/EvoMotorProfile.h</label>
+        <link refid="EvoMotorProfile_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>src/pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/robotics/EvoMotion.h</label>
+        <link refid="EvoMotion_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>src/robotics/EvoMotorPair.h</label>
+        <link refid="EvoMotorPair_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>src/robotics/EvoTrace.h</label>
+        <link refid="EvoTrace_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structEvoMotorProfile" prot="public">EvoMotorProfile</innerclass>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="EvoMotorProfile_8h_1ab97c4c0e868d5a1a0f581e9a733a7b45" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>constexpr <ref refid="structEvoMotorProfile" kindref="compound">EvoMotorProfile</ref></type>
+        <definition>constexpr EvoMotorProfile EVOMotor300Profile</definition>
+        <argsstring></argsstring>
+        <name>EVOMotor300Profile</name>
+        <initializer>= {220.0f, 15.8f, 1.25f}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EVOMotor300 on the <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> 10 V motor supply. Average of two motors. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotorProfile.h" line="26" column="27" bodyfile="src/motors/EvoMotorProfile.h" bodystart="26" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="variable" id="EvoMotorProfile_8h_1acb7532d04cd892546ce3c03964797677" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>constexpr <ref refid="structEvoMotorProfile" kindref="compound">EvoMotorProfile</ref></type>
+        <definition>constexpr EvoMotorProfile EVOMotor200Profile</definition>
+        <argsstring></argsstring>
+        <name>EVOMotor200Profile</name>
+        <initializer>= {100.0f, 24.0f, 1.3f}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>EVOMotor200 on the <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> 10 V motor supply. Average of two motors. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotorProfile.h" line="29" column="27" bodyfile="src/motors/EvoMotorProfile.h" bodystart="29" bodyend="29"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Measured motor constants used by the speed-controlled moves of <ref refid="classEvoMotor" kindref="compound">EvoMotor</ref> and <ref refid="classEvoMotorPair" kindref="compound">EvoMotorPair</ref>. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EVO_MOTOR_PROFILE_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_MOTOR_PROFILE_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="structEvoMotorProfile" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structEvoMotorProfile" kindref="compound">EvoMotorProfile</ref></highlight></codeline>
+<codeline lineno="19"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="20" refid="structEvoMotorProfile_1a54d78409b7b9b7d3b787cda5611dc711" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="structEvoMotorProfile_1a54d78409b7b9b7d3b787cda5611dc711" kindref="member">offset</ref>;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="21" refid="structEvoMotorProfile_1a7ff9334a549d5d1bb5e9970aab3664d2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="structEvoMotorProfile_1a7ff9334a549d5d1bb5e9970aab3664d2" kindref="member">perRpm</ref>;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="22" refid="structEvoMotorProfile_1a0b14c917e0c2400d736a62e6336e9c6b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="structEvoMotorProfile_1a0b14c917e0c2400d736a62e6336e9c6b" kindref="member">perAccel</ref>;<sp/></highlight></codeline>
+<codeline lineno="23"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="EvoMotorProfile_8h_1ab97c4c0e868d5a1a0f581e9a733a7b45" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/><ref refid="structEvoMotorProfile" kindref="compound">EvoMotorProfile</ref><sp/><ref refid="EvoMotorProfile_8h_1ab97c4c0e868d5a1a0f581e9a733a7b45" kindref="member">EVOMotor300Profile</ref><sp/>=<sp/>{220.0f,<sp/>15.8f,<sp/>1.25f};</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="EvoMotorProfile_8h_1acb7532d04cd892546ce3c03964797677" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/><ref refid="structEvoMotorProfile" kindref="compound">EvoMotorProfile</ref><sp/><ref refid="EvoMotorProfile_8h_1acb7532d04cd892546ce3c03964797677" kindref="member">EVOMotor200Profile</ref><sp/>=<sp/>{100.0f,<sp/>24.0f,<sp/>1.3f};</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/motors/EvoMotorProfile.h"/>
+  </compounddef>
+</doxygen>

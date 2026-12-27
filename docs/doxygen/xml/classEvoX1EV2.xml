@@ -1,0 +1,2035 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoX1EV2" kind="class" language="C++" prot="public">
+    <compoundname>EvoX1EV2</compoundname>
+    <basecompoundref refid="classEvoController" prot="public" virt="non-virtual">EvoController</basecompoundref>
+    <includes refid="EvoX1EV2_8h" local="no">EvoX1EV2.h</includes>
+    <sectiondef kind="friend">
+      <memberdef kind="friend" id="classEvoX1EV2_1ac9d0d5fb51ae254d1b0e90a50f3054a6" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>class</type>
+        <definition>friend class EvoMotor</definition>
+        <argsstring></argsstring>
+        <name>EvoMotor</name>
+        <qualifiedname>EvoX1EV2::EvoMotor</qualifiedname>
+        <param>
+          <type><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref></type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="16" column="18" bodyfile="src/EvoX1EV2.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="friend" id="classEvoX1EV2_1af87052e2b176f0e675921a1974b57571" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>class</type>
+        <definition>friend class EvoMotionEngine</definition>
+        <argsstring></argsstring>
+        <name>EvoMotionEngine</name>
+        <qualifiedname>EvoX1EV2::EvoMotionEngine</qualifiedname>
+        <param>
+          <type>EvoMotionEngine</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="17" column="18" bodyfile="src/EvoX1EV2.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classEvoX1EV2_1af5931ed6c77c64cb95c5902b6545b955" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Sck</definition>
+        <argsstring></argsstring>
+        <name>Sck</name>
+        <qualifiedname>EvoX1EV2::Sck</qualifiedname>
+        <initializer>=41</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="19" column="26" bodyfile="src/EvoX1EV2.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aece6dbf0d9498c4ff47485cde6503322" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Mosi</definition>
+        <argsstring></argsstring>
+        <name>Mosi</name>
+        <qualifiedname>EvoX1EV2::Mosi</qualifiedname>
+        <initializer>=39</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="19" column="30" bodyfile="src/EvoX1EV2.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ad75939c5fed8d6d217a9bd2f143174e2" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Miso</definition>
+        <argsstring></argsstring>
+        <name>Miso</name>
+        <qualifiedname>EvoX1EV2::Miso</qualifiedname>
+        <initializer>=42</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="19" column="35" bodyfile="src/EvoX1EV2.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a3857686e753791985d9b24b5399459a2" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Cs</definition>
+        <argsstring></argsstring>
+        <name>Cs</name>
+        <qualifiedname>EvoX1EV2::Cs</qualifiedname>
+        <initializer>=40</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="19" column="40" bodyfile="src/EvoX1EV2.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ace0f3e287ee16b1b0c7bb5eb8c18b514" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Reset</definition>
+        <argsstring></argsstring>
+        <name>Reset</name>
+        <qualifiedname>EvoX1EV2::Reset</qualifiedname>
+        <initializer>=38</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="19" column="43" bodyfile="src/EvoX1EV2.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a76f984bc888c78fa1cb41aef58cf5f15" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Ready</definition>
+        <argsstring></argsstring>
+        <name>Ready</name>
+        <qualifiedname>EvoX1EV2::Ready</qualifiedname>
+        <initializer>=48</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="19" column="49" bodyfile="src/EvoX1EV2.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a16a1329cba78312a94fc77a99623daad" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::ServoEnable</definition>
+        <argsstring></argsstring>
+        <name>ServoEnable</name>
+        <qualifiedname>EvoX1EV2::ServoEnable</qualifiedname>
+        <initializer>=21</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="20" column="26" bodyfile="src/EvoX1EV2.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ab2a1a90b60d93afcfabea2288dbe7bd1" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Buzzer</definition>
+        <argsstring></argsstring>
+        <name>Buzzer</name>
+        <qualifiedname>EvoX1EV2::Buzzer</qualifiedname>
+        <initializer>=14</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="20" column="38" bodyfile="src/EvoX1EV2.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ab5e8f2fe781a86d5c98c1494b5f39011" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Pixels</definition>
+        <argsstring></argsstring>
+        <name>Pixels</name>
+        <qualifiedname>EvoX1EV2::Pixels</qualifiedname>
+        <initializer>=3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="20" column="45" bodyfile="src/EvoX1EV2.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a4fd76aa10d725b9f1b85af440c25c311" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::PixelCount</definition>
+        <argsstring></argsstring>
+        <name>PixelCount</name>
+        <qualifiedname>EvoX1EV2::PixelCount</qualifiedname>
+        <initializer>=4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="20" column="52" bodyfile="src/EvoX1EV2.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a15310f7896a24cff35b97262c1d9ddd7" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Sda</definition>
+        <argsstring></argsstring>
+        <name>Sda</name>
+        <qualifiedname>EvoX1EV2::Sda</qualifiedname>
+        <initializer>=1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="21" column="26" bodyfile="src/EvoX1EV2.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ac265d0dc114a1111c1e98d1e77a9b962" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Scl</definition>
+        <argsstring></argsstring>
+        <name>Scl</name>
+        <qualifiedname>EvoX1EV2::Scl</qualifiedname>
+        <initializer>=2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="21" column="30" bodyfile="src/EvoX1EV2.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a62e027147e6067aba8817c544d1842b7" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Sda1</definition>
+        <argsstring></argsstring>
+        <name>Sda1</name>
+        <qualifiedname>EvoX1EV2::Sda1</qualifiedname>
+        <initializer>=12</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="21" column="34" bodyfile="src/EvoX1EV2.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ac371eb8ae780ce76e598bacc1a29fdad" prot="public" static="yes" mutable="no">
+        <type>constexpr int</type>
+        <definition>constexpr int EvoX1EV2::Scl1</definition>
+        <argsstring></argsstring>
+        <name>Scl1</name>
+        <qualifiedname>EvoX1EV2::Scl1</qualifiedname>
+        <initializer>=13</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="21" column="39" bodyfile="src/EvoX1EV2.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a41e403302bfaa82a869b9a8271e6a2cb" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr EvoControllerId</type>
+        <definition>constexpr EvoControllerId EvoX1EV2::ID</definition>
+        <argsstring></argsstring>
+        <name>ID</name>
+        <qualifiedname>EvoX1EV2::ID</qualifiedname>
+        <initializer>= 3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="23" column="38" bodyfile="src/EvoX1EV2.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a5008e87a68313bea7ba80499ab6e912a" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr const char *</type>
+        <definition>constexpr const char* EvoX1EV2::NAME</definition>
+        <argsstring></argsstring>
+        <name>NAME</name>
+        <qualifiedname>EvoX1EV2::NAME</qualifiedname>
+        <initializer>= &quot;EvoX1EV2&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="24" column="33" bodyfile="src/EvoX1EV2.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a1b9690dfe7c2756f46641a90075dfef5" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_RGB_LED</definition>
+        <argsstring></argsstring>
+        <name>HAS_RGB_LED</name>
+        <qualifiedname>EvoX1EV2::HAS_RGB_LED</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="25" column="27" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a6b5c83a923d5a9f73b32fa375b4359d0" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_DISPLAY</definition>
+        <argsstring></argsstring>
+        <name>HAS_DISPLAY</name>
+        <qualifiedname>EvoX1EV2::HAS_DISPLAY</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="25" column="40" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a605e44c87e3631d89bbba61eeb936cd8" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_BUZZER</definition>
+        <argsstring></argsstring>
+        <name>HAS_BUZZER</name>
+        <qualifiedname>EvoX1EV2::HAS_BUZZER</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="25" column="53" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aad05dc980d4397107981bcf94a90f834" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_BATTERY_CHARGER</definition>
+        <argsstring></argsstring>
+        <name>HAS_BATTERY_CHARGER</name>
+        <qualifiedname>EvoX1EV2::HAS_BATTERY_CHARGER</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="25" column="65" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a78219a352a3ebd9333dfa7978283e328" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_I2C_MULTIPLEXER</definition>
+        <argsstring></argsstring>
+        <name>HAS_I2C_MULTIPLEXER</name>
+        <qualifiedname>EvoX1EV2::HAS_I2C_MULTIPLEXER</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="26" column="27" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a7d1f94a3dd0b98d9d7cea74c0e14b024" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_MOTOR_CONTROLLER</definition>
+        <argsstring></argsstring>
+        <name>HAS_MOTOR_CONTROLLER</name>
+        <qualifiedname>EvoX1EV2::HAS_MOTOR_CONTROLLER</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="26" column="48" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a930eab434dffb8114b39abbb70d0764c" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_EV3_SENSOR_PORTS</definition>
+        <argsstring></argsstring>
+        <name>HAS_EV3_SENSOR_PORTS</name>
+        <qualifiedname>EvoX1EV2::HAS_EV3_SENSOR_PORTS</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="27" column="27" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aaf643f73beb7b472fdc397f142202475" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_HC05</definition>
+        <argsstring></argsstring>
+        <name>HAS_HC05</name>
+        <qualifiedname>EvoX1EV2::HAS_HC05</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="27" column="49" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ac60b0832ec34c8a32efe67333b4d52bc" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_PWM_MULTIPLEXER</definition>
+        <argsstring></argsstring>
+        <name>HAS_PWM_MULTIPLEXER</name>
+        <qualifiedname>EvoX1EV2::HAS_PWM_MULTIPLEXER</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="27" column="59" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a1a990a97a45dca9e929397c09bafa31f" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_BOOT_LED</definition>
+        <argsstring></argsstring>
+        <name>HAS_BOOT_LED</name>
+        <qualifiedname>EvoX1EV2::HAS_BOOT_LED</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="28" column="27" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ac1b048cdc4bd2b4809f2f87fa5c52ee0" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_SHUTDOWN_PIN</definition>
+        <argsstring></argsstring>
+        <name>HAS_SHUTDOWN_PIN</name>
+        <qualifiedname>EvoX1EV2::HAS_SHUTDOWN_PIN</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="28" column="41" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a5814dab69670ae91d9880de2b558bfd1" prot="public" static="yes" mutable="no">
+        <type>constexpr bool</type>
+        <definition>constexpr bool EvoX1EV2::HAS_NSLEEP_PIN</definition>
+        <argsstring></argsstring>
+        <name>HAS_NSLEEP_PIN</name>
+        <qualifiedname>EvoX1EV2::HAS_NSLEEP_PIN</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="28" column="59" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1abfef1154ca8905e925397f3b24e866a6" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::MOTOR_COUNT</definition>
+        <argsstring></argsstring>
+        <name>MOTOR_COUNT</name>
+        <qualifiedname>EvoX1EV2::MOTOR_COUNT</qualifiedname>
+        <initializer>= 6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="29" column="30" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a0e4c783ce2089c64e6df628c47926f92" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::SERVO_COUNT</definition>
+        <argsstring></argsstring>
+        <name>SERVO_COUNT</name>
+        <qualifiedname>EvoX1EV2::SERVO_COUNT</qualifiedname>
+        <initializer>= 4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="29" column="43" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a73182d5273a457ca7ad4572eea3906bb" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::GPIO_COUNT</definition>
+        <argsstring></argsstring>
+        <name>GPIO_COUNT</name>
+        <qualifiedname>EvoX1EV2::GPIO_COUNT</qualifiedname>
+        <initializer>= 4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="29" column="56" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a2fbc6cd63566c710ab088749411acf94" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::BUTTON_COUNT</definition>
+        <argsstring></argsstring>
+        <name>BUTTON_COUNT</name>
+        <qualifiedname>EvoX1EV2::BUTTON_COUNT</qualifiedname>
+        <initializer>= 3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="29" column="68" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a5644ecd6753d0e7e488c1763b05bc23b" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C_CHANNEL_COUNT</definition>
+        <argsstring></argsstring>
+        <name>I2C_CHANNEL_COUNT</name>
+        <qualifiedname>EvoX1EV2::I2C_CHANNEL_COUNT</qualifiedname>
+        <initializer>= 8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="29" column="82" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a5650dc81ee7d65d3de1904ed3c4450cf" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::GPIO1</definition>
+        <argsstring></argsstring>
+        <name>GPIO1</name>
+        <qualifiedname>EvoX1EV2::GPIO1</qualifiedname>
+        <initializer>= 5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="30" column="30" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a6470b2937342919eb8e2c0f7d0d9336c" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::GPIO2</definition>
+        <argsstring></argsstring>
+        <name>GPIO2</name>
+        <qualifiedname>EvoX1EV2::GPIO2</qualifiedname>
+        <initializer>= 7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="30" column="37" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ad7d9859450bc86080ede8436a1d8bebc" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::GPIO3</definition>
+        <argsstring></argsstring>
+        <name>GPIO3</name>
+        <qualifiedname>EvoX1EV2::GPIO3</qualifiedname>
+        <initializer>= 4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="30" column="44" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ae6ced59928eb65d6eecb6d9f1649c0a2" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::GPIO4</definition>
+        <argsstring></argsstring>
+        <name>GPIO4</name>
+        <qualifiedname>EvoX1EV2::GPIO4</qualifiedname>
+        <initializer>= 6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="30" column="51" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1abfc2fa9baf576a56a7a7d4eba20dc9ab" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::BUZZER_PIN</definition>
+        <argsstring></argsstring>
+        <name>BUZZER_PIN</name>
+        <qualifiedname>EvoX1EV2::BUZZER_PIN</qualifiedname>
+        <initializer>= Buzzer</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="34" column="30" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a1b1babf91a304ceff5961997a7c3ff61" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::PIXEL_PIN</definition>
+        <argsstring></argsstring>
+        <name>PIXEL_PIN</name>
+        <qualifiedname>EvoX1EV2::PIXEL_PIN</qualifiedname>
+        <initializer>= Pixels</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="34" column="42" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a26ce584930ef7b02f06b238c19405c5c" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::PIXEL_COUNT</definition>
+        <argsstring></argsstring>
+        <name>PIXEL_COUNT</name>
+        <qualifiedname>EvoX1EV2::PIXEL_COUNT</qualifiedname>
+        <initializer>= PixelCount</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="34" column="53" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ae2b82dd5ae805ab187c73298225cfc11" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint16_t</type>
+        <definition>constexpr uint16_t EvoX1EV2::PIXEL_TYPE</definition>
+        <argsstring></argsstring>
+        <name>PIXEL_TYPE</name>
+        <qualifiedname>EvoX1EV2::PIXEL_TYPE</qualifiedname>
+        <initializer>= 0x52</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="35" column="31" bodyfile="src/EvoX1EV2.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a8bd5be5af9229e61f21cd3004e3a33e0" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::SDA0_PIN</definition>
+        <argsstring></argsstring>
+        <name>SDA0_PIN</name>
+        <qualifiedname>EvoX1EV2::SDA0_PIN</qualifiedname>
+        <initializer>= Sda</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="36" column="30" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aee433cd6ad53c6ff5d8f683d355c3384" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::SCL0_PIN</definition>
+        <argsstring></argsstring>
+        <name>SCL0_PIN</name>
+        <qualifiedname>EvoX1EV2::SCL0_PIN</qualifiedname>
+        <initializer>= Scl</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="36" column="40" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aad31f34dc404cfa2f3663037ffe2f0b2" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::SDA1_PIN</definition>
+        <argsstring></argsstring>
+        <name>SDA1_PIN</name>
+        <qualifiedname>EvoX1EV2::SDA1_PIN</qualifiedname>
+        <initializer>= Sda1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="36" column="50" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a0db7451ed52efd03e5e567d1d76b7c5e" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::SCL1_PIN</definition>
+        <argsstring></argsstring>
+        <name>SCL1_PIN</name>
+        <qualifiedname>EvoX1EV2::SCL1_PIN</qualifiedname>
+        <initializer>= Scl1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="36" column="60" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a0d12f8c8fcf70e492687fa430728f561" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C1</definition>
+        <argsstring></argsstring>
+        <name>I2C1</name>
+        <qualifiedname>EvoX1EV2::I2C1</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="30" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ad31f9edf678675b215c0628bdb4ed8bb" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C2</definition>
+        <argsstring></argsstring>
+        <name>I2C2</name>
+        <qualifiedname>EvoX1EV2::I2C2</qualifiedname>
+        <initializer>= 1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="36" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aa83763fb987d3bd7dbd6018684c116d8" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C3</definition>
+        <argsstring></argsstring>
+        <name>I2C3</name>
+        <qualifiedname>EvoX1EV2::I2C3</qualifiedname>
+        <initializer>= 2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="42" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a0456e059c68875cabef9b120f3be4a3c" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C4</definition>
+        <argsstring></argsstring>
+        <name>I2C4</name>
+        <qualifiedname>EvoX1EV2::I2C4</qualifiedname>
+        <initializer>= 3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="48" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a3a14c1b06fef17482c4b2fafead8c53a" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C5</definition>
+        <argsstring></argsstring>
+        <name>I2C5</name>
+        <qualifiedname>EvoX1EV2::I2C5</qualifiedname>
+        <initializer>= 4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="54" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aeeacae78cda3803d43616b48a57f31b4" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C6</definition>
+        <argsstring></argsstring>
+        <name>I2C6</name>
+        <qualifiedname>EvoX1EV2::I2C6</qualifiedname>
+        <initializer>= 5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="60" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a046d4f3d01ec92badc86aebb3fc9c1ad" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C7</definition>
+        <argsstring></argsstring>
+        <name>I2C7</name>
+        <qualifiedname>EvoX1EV2::I2C7</qualifiedname>
+        <initializer>= 6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="66" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aa3cf7f03ae8bf6406f8e49ca3404c19a" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::I2C8</definition>
+        <argsstring></argsstring>
+        <name>I2C8</name>
+        <qualifiedname>EvoX1EV2::I2C8</qualifiedname>
+        <initializer>= 7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="37" column="72" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a7ab6c81de5546db3337aeee52418b3f4" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::DISPLAY_I2C_PORT</definition>
+        <argsstring></argsstring>
+        <name>DISPLAY_I2C_PORT</name>
+        <qualifiedname>EvoX1EV2::DISPLAY_I2C_PORT</qualifiedname>
+        <initializer>= 7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="38" column="30" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a1c061d3a0ca36fe225f33fec19567de6" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::TCA9548A_ADDR</definition>
+        <argsstring></argsstring>
+        <name>TCA9548A_ADDR</name>
+        <qualifiedname>EvoX1EV2::TCA9548A_ADDR</qualifiedname>
+        <initializer>= 0x70</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="39" column="30" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a07ba9478461a5fddb9101ea45ca2cb85" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::SSD1309_ADDR</definition>
+        <argsstring></argsstring>
+        <name>SSD1309_ADDR</name>
+        <qualifiedname>EvoX1EV2::SSD1309_ADDR</qualifiedname>
+        <initializer>= 0x3C</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="39" column="45" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1aa7eb2cdfc7b7b64d4ce9aa7e73271115" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::BATTERY_CHARGER_ADDRESS</definition>
+        <argsstring></argsstring>
+        <name>BATTERY_CHARGER_ADDRESS</name>
+        <qualifiedname>EvoX1EV2::BATTERY_CHARGER_ADDRESS</qualifiedname>
+        <initializer>= 0x6A</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="39" column="59" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1afd365e4492942ccfd32a285115192159" prot="public" static="yes" mutable="no">
+        <type>constexpr uint8_t</type>
+        <definition>constexpr uint8_t EvoX1EV2::PCA9685PW_ADDRESS</definition>
+        <argsstring></argsstring>
+        <name>PCA9685PW_ADDRESS</name>
+        <qualifiedname>EvoX1EV2::PCA9685PW_ADDRESS</qualifiedname>
+        <initializer>= 0x40</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="39" column="84" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEvoX1EV2_1ae0464385e476d5c208b3423c646bbadb" prot="private" static="no" mutable="no">
+        <type>SPIClass &amp;</type>
+        <definition>SPIClass&amp; EvoX1EV2::_spi</definition>
+        <argsstring></argsstring>
+        <name>_spi</name>
+        <qualifiedname>EvoX1EV2::_spi</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="98" column="14" bodyfile="src/EvoX1EV2.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a89dbe5a43b8e27878cfc81b79794f288" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EvoX1EV2::_spiHz</definition>
+        <argsstring></argsstring>
+        <name>_spiHz</name>
+        <qualifiedname>EvoX1EV2::_spiHz</qualifiedname>
+        <initializer>=10000000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="99" column="14" bodyfile="src/EvoX1EV2.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a3312a23785d6d99de603fe1039c31998" prot="private" static="no" mutable="no">
+        <type>SemaphoreHandle_t</type>
+        <definition>SemaphoreHandle_t EvoX1EV2::_mutex</definition>
+        <argsstring></argsstring>
+        <name>_mutex</name>
+        <qualifiedname>EvoX1EV2::_mutex</qualifiedname>
+        <initializer>=nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="100" column="23" bodyfile="src/EvoX1EV2.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a13807b29ab068256fea85b31d315c8eb" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::_batchSupported</definition>
+        <argsstring></argsstring>
+        <name>_batchSupported</name>
+        <qualifiedname>EvoX1EV2::_batchSupported</qualifiedname>
+        <initializer>=false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="101" column="10" bodyfile="src/EvoX1EV2.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a1feeb745aa5d9eeb297eac632562128e" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::_slowDecaySupported</definition>
+        <argsstring></argsstring>
+        <name>_slowDecaySupported</name>
+        <qualifiedname>EvoX1EV2::_slowDecaySupported</qualifiedname>
+        <initializer>=false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="101" column="25" bodyfile="src/EvoX1EV2.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a9d05980d80d488bf3b996b8083fd6aa6" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoX1EV2::_partition</definition>
+        <argsstring></argsstring>
+        <name>_partition</name>
+        <qualifiedname>EvoX1EV2::_partition</qualifiedname>
+        <initializer>=255</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="102" column="13" bodyfile="src/EvoX1EV2.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a147c05e900e3d2c99c058a4c2eb094d8" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::_begun</definition>
+        <argsstring></argsstring>
+        <name>_begun</name>
+        <qualifiedname>EvoX1EV2::_begun</qualifiedname>
+        <initializer>=false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="103" column="10" bodyfile="src/EvoX1EV2.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a7b4f1a0d76adb37cf20440335922b3d1" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::_updating</definition>
+        <argsstring></argsstring>
+        <name>_updating</name>
+        <qualifiedname>EvoX1EV2::_updating</qualifiedname>
+        <initializer>=false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="103" column="16" bodyfile="src/EvoX1EV2.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a514da50ec99a721cb3cee70ca5423c6f" prot="private" static="no" mutable="no">
+        <type>volatile uint32_t</type>
+        <definition>volatile uint32_t EvoX1EV2::_stops</definition>
+        <argsstring></argsstring>
+        <name>_stops</name>
+        <qualifiedname>EvoX1EV2::_stops</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="104" column="23" bodyfile="src/EvoX1EV2.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ac4cba9f7c29cf72b8f4b2f0ca378a701" prot="private" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t EvoX1EV2::_sequence</definition>
+        <argsstring></argsstring>
+        <name>_sequence</name>
+        <qualifiedname>EvoX1EV2::_sequence</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="105" column="14" bodyfile="src/EvoX1EV2.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a9f77760c0ee26b4f245af92f65fadd89" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EvoX1EV2::_version</definition>
+        <argsstring></argsstring>
+        <name>_version</name>
+        <qualifiedname>EvoX1EV2::_version</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="106" column="14" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1ada3d190352f90c3cfca932a91c3f0389" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EvoX1EV2::_written</definition>
+        <argsstring></argsstring>
+        <name>_written</name>
+        <qualifiedname>EvoX1EV2::_written</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="106" column="22" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1afc09467dbb4a0227f4a5779960fa4382" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EvoX1EV2::_imageSize</definition>
+        <argsstring></argsstring>
+        <name>_imageSize</name>
+        <qualifiedname>EvoX1EV2::_imageSize</qualifiedname>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="106" column="30" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1afbf60d6e76ca366b04594efebbe01d37" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoX1EV2::_status</definition>
+        <argsstring></argsstring>
+        <name>_status</name>
+        <qualifiedname>EvoX1EV2::_status</qualifiedname>
+        <initializer>=EVO_BAD_STATE</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="107" column="13" bodyfile="src/EvoX1EV2.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1af51abdac92d2ad72c9dc1d84bc855c36" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::_servoAttached[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>_servoAttached</name>
+        <qualifiedname>EvoX1EV2::_servoAttached</qualifiedname>
+        <initializer>={false,false,false,false}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="108" column="10" bodyfile="src/EvoX1EV2.h" bodystart="108" bodyend="108"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classEvoX1EV2_1a96ef5c174748db982a7b546541fbd322" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr uint8_t</type>
+        <definition>static constexpr uint8_t EvoX1EV2::buttonPin</definition>
+        <argsstring>(uint8_t index)</argsstring>
+        <name>buttonPin</name>
+        <qualifiedname>EvoX1EV2::buttonPin</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>index</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="32" column="30" bodyfile="src/EvoX1EV2.h" bodystart="32" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a94b17996bae70c073b638d4b9f4111c8" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr MotorPinDefinition</type>
+        <definition>static constexpr MotorPinDefinition EvoX1EV2::motorPins</definition>
+        <argsstring>(uint8_t)</argsstring>
+        <name>motorPins</name>
+        <qualifiedname>EvoX1EV2::motorPins</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="33" column="41" bodyfile="src/EvoX1EV2.h" bodystart="33" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1affb4bad51bf6f76382accd5b47bfd7d5" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> *</type>
+        <definition>static EvoX1EV2 * EvoX1EV2::motorBoard</definition>
+        <argsstring>()</argsstring>
+        <name>motorBoard</name>
+        <qualifiedname>EvoX1EV2::motorBoard</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="51" column="21"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoX1EV2_1a90b13b79fcb8c7a6301a482f9ffdf7c1" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>int</type>
+            <declname>chosen</declname>
+            <defname>chosen</defname>
+            <defval>EVO_CHOSEN_BOARD</defval>
+          </param>
+        </templateparamlist>
+        <type></type>
+        <definition>EvoX1EV2::EvoX1EV2</definition>
+        <argsstring>(SPIClass &amp;spi=SPI)</argsstring>
+        <name>EvoX1EV2</name>
+        <qualifiedname>EvoX1EV2::EvoX1EV2</qualifiedname>
+        <param>
+          <type>SPIClass &amp;</type>
+          <declname>spi</declname>
+          <defval>SPI</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="42" column="14" bodyfile="src/EvoX1EV2.h" bodystart="42" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a425987c82ad3b267f66b22645c43ba15" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoX1EV2::~EvoX1EV2</definition>
+        <argsstring>()</argsstring>
+        <name>~EvoX1EV2</name>
+        <qualifiedname>EvoX1EV2::~EvoX1EV2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="48" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a0c06d32ae09e0ad386bd18019411ab76" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoX1EV2::EvoX1EV2</definition>
+        <argsstring>(const EvoX1EV2 &amp;)=delete</argsstring>
+        <name>EvoX1EV2</name>
+        <qualifiedname>EvoX1EV2::EvoX1EV2</qualifiedname>
+        <param>
+          <type>const <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="49" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a3c07654b6397dd925da90e4ae5bbcf62" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> &amp;</type>
+        <definition>EvoX1EV2 &amp; EvoX1EV2::operator=</definition>
+        <argsstring>(const EvoX1EV2 &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>EvoX1EV2::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="50" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a224817db3b6d8b81622d998a28b94e70" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::begin</definition>
+        <argsstring>(bool resetController=true)</argsstring>
+        <name>begin</name>
+        <qualifiedname>EvoX1EV2::begin</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>resetController</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="52" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a3ad02b70709195a011232a5b4fae463b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::connected</definition>
+        <argsstring>()</argsstring>
+        <name>connected</name>
+        <qualifiedname>EvoX1EV2::connected</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="53" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a34ad05873bbb0d39f0d474dc70a542f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoX1EV2::getBattery</definition>
+        <argsstring>()</argsstring>
+        <name>getBattery</name>
+        <qualifiedname>EvoX1EV2::getBattery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Battery ADC readings in volts. Return NAN if the charger is unavailable. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="55" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1afd5acffdb4b4797ae42b16c6fdafb520" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoX1EV2::getTopBattery</definition>
+        <argsstring>()</argsstring>
+        <name>getTopBattery</name>
+        <qualifiedname>EvoX1EV2::getTopBattery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="56" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a038233989d7debba871452ea175ea72d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>float</type>
+        <definition>float EvoX1EV2::getBottomBattery</definition>
+        <argsstring>()</argsstring>
+        <name>getBottomBattery</name>
+        <qualifiedname>EvoX1EV2::getBottomBattery</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="57" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a639ff2bbb86d2248811b719bf7afbbb9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::motorPower</definition>
+        <argsstring>(uint8_t port, int duty)</argsstring>
+        <name>motorPower</name>
+        <qualifiedname>EvoX1EV2::motorPower</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>port</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>duty</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Motor ports 1..6; duty -4095..4095; zero coasts. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="59" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ad3a694a29680db93618d2432ff7a25e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::motorBatch</definition>
+        <argsstring>(uint8_t mask, const int32_t(&amp;duties)[6], int32_t(&amp;counts)[6])</argsstring>
+        <name>motorBatch</name>
+        <qualifiedname>EvoX1EV2::motorBatch</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>mask</declname>
+        </param>
+        <param>
+          <type>const int32_t(&amp;)</type>
+          <declname>duties</declname>
+          <array>[6]</array>
+        </param>
+        <param>
+          <type>int32_t(&amp;)</type>
+          <declname>counts</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="62" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a769abd013921ba428b1e1d0081e51138" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::supportsMotorBatch</definition>
+        <argsstring>() const</argsstring>
+        <name>supportsMotorBatch</name>
+        <qualifiedname>EvoX1EV2::supportsMotorBatch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="63" column="10" bodyfile="src/EvoX1EV2.h" bodystart="63" bodyend="63"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ae492c5f5d1c359cfaa08433a5a2524b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::motorSlowDecay</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>motorSlowDecay</name>
+        <qualifiedname>EvoX1EV2::motorSlowDecay</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="67" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1af23c75478c4c9799236202b631ba8fa7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::supportsSlowDecay</definition>
+        <argsstring>() const</argsstring>
+        <name>supportsSlowDecay</name>
+        <qualifiedname>EvoX1EV2::supportsSlowDecay</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="68" column="10" bodyfile="src/EvoX1EV2.h" bodystart="68" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ac331ba7df25d80eea282439baeaa7ee1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoX1EV2::firmwarePartition</definition>
+        <argsstring>() const</argsstring>
+        <name>firmwarePartition</name>
+        <qualifiedname>EvoX1EV2::firmwarePartition</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="69" column="13" bodyfile="src/EvoX1EV2.h" bodystart="69" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ae113f813fa0a8af3d57246d0f9939339" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::motorBrake</definition>
+        <argsstring>(uint8_t port)</argsstring>
+        <name>motorBrake</name>
+        <qualifiedname>EvoX1EV2::motorBrake</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>port</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="70" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1abbf3c7fccf1959cffe1cb6c3f4deacb1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::motorCounts</definition>
+        <argsstring>(int32_t(&amp;counts)[6])</argsstring>
+        <name>motorCounts</name>
+        <qualifiedname>EvoX1EV2::motorCounts</qualifiedname>
+        <param>
+          <type>int32_t(&amp;)</type>
+          <declname>counts</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="71" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1af7a7557903c3acb9788920185de672dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::resetMotorCount</definition>
+        <argsstring>(uint8_t port)</argsstring>
+        <name>resetMotorCount</name>
+        <qualifiedname>EvoX1EV2::resetMotorCount</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>port</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="72" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1acd0965e4c8ed7a6559f5d3ebefe5c7a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::stopAll</definition>
+        <argsstring>()</argsstring>
+        <name>stopAll</name>
+        <qualifiedname>EvoX1EV2::stopAll</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="73" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a6c55da3d95688f307705c2732a3590f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::servoWriteMicroseconds</definition>
+        <argsstring>(uint8_t port, uint16_t us)</argsstring>
+        <name>servoWriteMicroseconds</name>
+        <qualifiedname>EvoX1EV2::servoWriteMicroseconds</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>port</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>us</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Servo ports 1..4: GPIO16,15,9,8 via TXS0104E. 50 Hz, 500..2700 us. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="75" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a94771301aad1c416b18466cbe3950dba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::servoWrite</definition>
+        <argsstring>(uint8_t port, int degrees)</argsstring>
+        <name>servoWrite</name>
+        <qualifiedname>EvoX1EV2::servoWrite</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>port</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>degrees</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="76" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1aa3035fa65db4ac73fe984aca51153e2d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoX1EV2::servoDetach</definition>
+        <argsstring>(uint8_t port)</argsstring>
+        <name>servoDetach</name>
+        <qualifiedname>EvoX1EV2::servoDetach</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>port</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="77" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a84f4de0d3a68989d3f950104f8cc8443" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::heartbeat</definition>
+        <argsstring>()</argsstring>
+        <name>heartbeat</name>
+        <qualifiedname>EvoX1EV2::heartbeat</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Call periodically (&lt;250 ms) while running motors to maintain the 500 ms lease. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="79" column="10" bodyfile="src/EvoX1EV2.h" bodystart="79" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a62a5aa2adce3fcd0e914658b18bfa66e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t EvoX1EV2::firmwareVersion</definition>
+        <argsstring>() const</argsstring>
+        <name>firmwareVersion</name>
+        <qualifiedname>EvoX1EV2::firmwareVersion</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="80" column="14" bodyfile="src/EvoX1EV2.h" bodystart="80" bodyend="80"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1aeccfbb38a806d755ee2c9d66cce2d402" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoX1EV2::setSpiFrequency</definition>
+        <argsstring>(uint32_t hz)</argsstring>
+        <name>setSpiFrequency</name>
+        <qualifiedname>EvoX1EV2::setSpiFrequency</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>hz</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SPI clock to the RP2354B in Hz, 10 MHz by default. As an SPI slave, the RP2354B needs 12.5 MHz (its 150 MHz clock / 12) or less. Faster clocks have worked in one program and corrupted frames in another. Every frame is protected by a CRC. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="84" column="10" bodyfile="src/EvoX1EV2.h" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ace64c6ae2d86a2b133ca4b4a6679da48" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoX1EV2::lastStatus</definition>
+        <argsstring>() const</argsstring>
+        <name>lastStatus</name>
+        <qualifiedname>EvoX1EV2::lastStatus</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="85" column="13" bodyfile="src/EvoX1EV2.h" bodystart="85" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a84a7ef01f952ab7f8cfa8e08784d8f80" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::confirmFirmware</definition>
+        <argsstring>()</argsstring>
+        <name>confirmFirmware</name>
+        <qualifiedname>EvoX1EV2::confirmFirmware</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Accept a TBYB image only after checking version/protocol and outputs. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="87" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1af9aa6e955513c8f729dd5aba7e859773" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::beginFirmwareUpdate</definition>
+        <argsstring>(uint32_t size, uint32_t crc)</argsstring>
+        <name>beginFirmwareUpdate</name>
+        <qualifiedname>EvoX1EV2::beginFirmwareUpdate</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>crc</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Updates use the generated .bin (not UF2). CRC32 is IEEE, unpadded bytes. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="89" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ae3a9c5d24016ade7e7f531a01d41cb9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::writeFirmwarePage</definition>
+        <argsstring>(const uint8_t *data, size_t size)</argsstring>
+        <name>writeFirmwarePage</name>
+        <qualifiedname>EvoX1EV2::writeFirmwarePage</qualifiedname>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="90" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1ae904adcce7db9f7c679fab02c66f2d83" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::commitFirmwareUpdate</definition>
+        <argsstring>()</argsstring>
+        <name>commitFirmwareUpdate</name>
+        <qualifiedname>EvoX1EV2::commitFirmwareUpdate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="91" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a0fa2ed4d7a1238776112917f67f6ee07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::abortFirmwareUpdate</definition>
+        <argsstring>()</argsstring>
+        <name>abortFirmwareUpdate</name>
+        <qualifiedname>EvoX1EV2::abortFirmwareUpdate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="92" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classEvoX1EV2_1ae883b583a6d6e6bf475409eaf56ce393" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::prepareBatteryRead</definition>
+        <argsstring>()</argsstring>
+        <name>prepareBatteryRead</name>
+        <qualifiedname>EvoX1EV2::prepareBatteryRead</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="94" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a78f21efcf94fac0c56282dbecabc44c2" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoX1EV2::transferFrame</definition>
+        <argsstring>(const uint8_t *tx, uint8_t *rx)</argsstring>
+        <name>transferFrame</name>
+        <qualifiedname>EvoX1EV2::transferFrame</qualifiedname>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>tx</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>rx</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="95" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a2c817f22675020952706ce5cec03585e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::exchange</definition>
+        <argsstring>(uint8_t command, uint32_t arg, const uint8_t *data, uint16_t size, uint8_t *reply=nullptr)</argsstring>
+        <name>exchange</name>
+        <qualifiedname>EvoX1EV2::exchange</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>command</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>reply</declname>
+          <defval>nullptr</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="96" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoX1EV2_1a4c74c7378db288215ab9d2e673a1f194" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoX1EV2::waitReady</definition>
+        <argsstring>(bool state, uint32_t timeout)</argsstring>
+        <name>waitReady</name>
+        <qualifiedname>EvoX1EV2::waitReady</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>state</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>timeout</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="97" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref>, RP2354B coprocessor. Pins are ESP32 GPIO numbers unless named Rp*. Motors use raw duty, not deg/s. Call begin() once before using outputs. One instance owns the SPI bus. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>EvoController</label>
+        <link refid="classEvoController"/>
+      </node>
+      <node id="1">
+        <label>EvoX1EV2</label>
+        <link refid="classEvoX1EV2"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>EvoController</label>
+        <link refid="classEvoController"/>
+      </node>
+      <node id="1">
+        <label>EvoX1EV2</label>
+        <link refid="classEvoX1EV2"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="src/EvoX1EV2.h" line="15" column="1" bodyfile="src/EvoX1EV2.h" bodystart="15" bodyend="109"/>
+    <listofallmembers>
+      <member refid="classEvoX1EV2_1a13807b29ab068256fea85b31d315c8eb" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_batchSupported</name></member>
+      <member refid="classEvoX1EV2_1a147c05e900e3d2c99c058a4c2eb094d8" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_begun</name></member>
+      <member refid="classEvoX1EV2_1afc09467dbb4a0227f4a5779960fa4382" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_imageSize</name></member>
+      <member refid="classEvoX1EV2_1a3312a23785d6d99de603fe1039c31998" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_mutex</name></member>
+      <member refid="classEvoX1EV2_1a9d05980d80d488bf3b996b8083fd6aa6" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_partition</name></member>
+      <member refid="classEvoX1EV2_1ac4cba9f7c29cf72b8f4b2f0ca378a701" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_sequence</name></member>
+      <member refid="classEvoX1EV2_1af51abdac92d2ad72c9dc1d84bc855c36" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_servoAttached</name></member>
+      <member refid="classEvoX1EV2_1a1feeb745aa5d9eeb297eac632562128e" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_slowDecaySupported</name></member>
+      <member refid="classEvoX1EV2_1ae0464385e476d5c208b3423c646bbadb" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_spi</name></member>
+      <member refid="classEvoX1EV2_1a89dbe5a43b8e27878cfc81b79794f288" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_spiHz</name></member>
+      <member refid="classEvoX1EV2_1afbf60d6e76ca366b04594efebbe01d37" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_status</name></member>
+      <member refid="classEvoX1EV2_1a514da50ec99a721cb3cee70ca5423c6f" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_stops</name></member>
+      <member refid="classEvoX1EV2_1a7b4f1a0d76adb37cf20440335922b3d1" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_updating</name></member>
+      <member refid="classEvoX1EV2_1a9f77760c0ee26b4f245af92f65fadd89" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_version</name></member>
+      <member refid="classEvoX1EV2_1ada3d190352f90c3cfca932a91c3f0389" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_written</name></member>
+      <member refid="classEvoX1EV2_1a0fa2ed4d7a1238776112917f67f6ee07" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>abortFirmwareUpdate</name></member>
+      <member refid="classEvoX1EV2_1aa7eb2cdfc7b7b64d4ce9aa7e73271115" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>BATTERY_CHARGER_ADDRESS</name></member>
+      <member refid="classEvoX1EV2_1a224817db3b6d8b81622d998a28b94e70" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>begin</name></member>
+      <member refid="classEvoController_1a6d5ae59ffe96c457732616edcea9b5d1" prot="public" virt="non-virtual" ambiguityscope="EvoController::"><scope>EvoX1EV2</scope><name>begin</name></member>
+      <member refid="classEvoBoardDisplay_1a293220040d3c14d9ba01a33d9ae6eb03" prot="protected" virt="non-virtual"><scope>EvoX1EV2</scope><name>beginDisplay</name></member>
+      <member refid="classEvoX1EV2_1af9aa6e955513c8f729dd5aba7e859773" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>beginFirmwareUpdate</name></member>
+      <member refid="classEvoX1EV2_1a2fbc6cd63566c710ab088749411acf94" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>BUTTON_COUNT</name></member>
+      <member refid="classEvoX1EV2_1a96ef5c174748db982a7b546541fbd322" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>buttonPin</name></member>
+      <member refid="classEvoX1EV2_1ab2a1a90b60d93afcfabea2288dbe7bd1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Buzzer</name></member>
+      <member refid="classEvoX1EV2_1abfc2fa9baf576a56a7a7d4eba20dc9ab" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>BUZZER_PIN</name></member>
+      <member refid="classEvoBoardDisplay_1a65dc1e029a7c11d48fc395226c03718d" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>clearDisplay</name></member>
+      <member refid="classEvoX1EV2_1ae904adcce7db9f7c679fab02c66f2d83" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>commitFirmwareUpdate</name></member>
+      <member refid="classEvoX1EV2_1a84a7ef01f952ab7f8cfa8e08784d8f80" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>confirmFirmware</name></member>
+      <member refid="classEvoX1EV2_1a3ad02b70709195a011232a5b4fae463b" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>connected</name></member>
+      <member refid="classEvoX1EV2_1a3857686e753791985d9b24b5399459a2" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Cs</name></member>
+      <member refid="classEvoBoardDisplay_1a4968eeb104e61b32dfbacf61b6e009eb" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>display</name></member>
+      <member refid="classEvoX1EV2_1a7ab6c81de5546db3337aeee52418b3f4" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>DISPLAY_I2C_PORT</name></member>
+      <member refid="classEvoBoardDisplay_1a64e7c33c7ee676c05ca4cc135e534aa5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>drawCircle</name></member>
+      <member refid="classEvoBoardDisplay_1a83fcd34d56ed3e8d7511e8860fa3e31d" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>drawDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a6b17667579a6c4fc4494878b5cef9c9e" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>drawLine</name></member>
+      <member refid="classEvoBoardDisplay_1aba98b1abbb617fd221d28b0f8da605b4" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>drawPixel</name></member>
+      <member refid="classEvoBoardDisplay_1a64433509170990ab9660e4c6f23fc3b6" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>drawRect</name></member>
+      <member refid="classEvoBoardDisplay_1ab07cd85a33759f9bc64aa4691a5a9b75" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>drawTriangle</name></member>
+      <member refid="classEvoX1EV2_1af87052e2b176f0e675921a1974b57571" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>EvoMotionEngine</name></member>
+      <member refid="classEvoX1EV2_1ac9d0d5fb51ae254d1b0e90a50f3054a6" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>EvoMotor</name></member>
+      <member refid="classEvoX1EV2_1a90b13b79fcb8c7a6301a482f9ffdf7c1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>EvoX1EV2</name></member>
+      <member refid="classEvoX1EV2_1a0c06d32ae09e0ad386bd18019411ab76" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>EvoX1EV2</name></member>
+      <member refid="classEvoX1EV2_1a2c817f22675020952706ce5cec03585e" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>exchange</name></member>
+      <member refid="classEvoX1EV2_1ac331ba7df25d80eea282439baeaa7ee1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>firmwarePartition</name></member>
+      <member refid="classEvoX1EV2_1a62a5aa2adce3fcd0e914658b18bfa66e" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>firmwareVersion</name></member>
+      <member refid="classEvoBoardDisplay_1a25afa7ca90c1fbf06e2837992a44b23a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>flipDisplayOrientation</name></member>
+      <member refid="classEvoX1EV2_1a34ad05873bbb0d39f0d474dc70a542f6" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getBattery</name></member>
+      <member refid="classEvoX1EV2_1a038233989d7debba871452ea175ea72d" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getBottomBattery</name></member>
+      <member refid="classEvoController_1ad4d9c134f75aa171108d2b46c4ca5fbe" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getButton</name></member>
+      <member refid="classEvoController_1a21a80b7d2fba3ee8690509c2cdbad366" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getButton</name></member>
+      <member refid="classEvoController_1adb2afa66ed91b818ac330ce5c179304d" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getButtonCount</name></member>
+      <member refid="classEvoController_1af92859d985067f30ab6f166604907765" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getControllerId</name></member>
+      <member refid="classEvoController_1a21e41c2cb694aaf4778c79e581391524" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getControllerName</name></member>
+      <member refid="classEvoController_1aef4d86b7deba8cab6e44e61c505b822d" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getGPIOCount</name></member>
+      <member refid="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getI2CChannelCount</name></member>
+      <member refid="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getMotorCount</name></member>
+      <member refid="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getRGBCount</name></member>
+      <member refid="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getServoCount</name></member>
+      <member refid="classEvoX1EV2_1afd5acffdb4b4797ae42b16c6fdafb520" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getTopBattery</name></member>
+      <member refid="classEvoX1EV2_1a5650dc81ee7d65d3de1904ed3c4450cf" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>GPIO1</name></member>
+      <member refid="classEvoX1EV2_1a6470b2937342919eb8e2c0f7d0d9336c" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>GPIO2</name></member>
+      <member refid="classEvoX1EV2_1ad7d9859450bc86080ede8436a1d8bebc" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>GPIO3</name></member>
+      <member refid="classEvoX1EV2_1ae6ced59928eb65d6eecb6d9f1649c0a2" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>GPIO4</name></member>
+      <member refid="classEvoX1EV2_1a73182d5273a457ca7ad4572eea3906bb" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>GPIO_COUNT</name></member>
+      <member refid="classEvoX1EV2_1aad05dc980d4397107981bcf94a90f834" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_BATTERY_CHARGER</name></member>
+      <member refid="classEvoX1EV2_1a1a990a97a45dca9e929397c09bafa31f" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_BOOT_LED</name></member>
+      <member refid="classEvoX1EV2_1a605e44c87e3631d89bbba61eeb936cd8" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_BUZZER</name></member>
+      <member refid="classEvoX1EV2_1a6b5c83a923d5a9f73b32fa375b4359d0" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_DISPLAY</name></member>
+      <member refid="classEvoX1EV2_1a930eab434dffb8114b39abbb70d0764c" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_EV3_SENSOR_PORTS</name></member>
+      <member refid="classEvoX1EV2_1aaf643f73beb7b472fdc397f142202475" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_HC05</name></member>
+      <member refid="classEvoX1EV2_1a78219a352a3ebd9333dfa7978283e328" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_I2C_MULTIPLEXER</name></member>
+      <member refid="classEvoX1EV2_1a7d1f94a3dd0b98d9d7cea74c0e14b024" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_MOTOR_CONTROLLER</name></member>
+      <member refid="classEvoX1EV2_1a5814dab69670ae91d9880de2b558bfd1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_NSLEEP_PIN</name></member>
+      <member refid="classEvoX1EV2_1ac60b0832ec34c8a32efe67333b4d52bc" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_PWM_MULTIPLEXER</name></member>
+      <member refid="classEvoX1EV2_1a1b9690dfe7c2756f46641a90075dfef5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_RGB_LED</name></member>
+      <member refid="classEvoX1EV2_1ac1b048cdc4bd2b4809f2f87fa5c52ee0" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>HAS_SHUTDOWN_PIN</name></member>
+      <member refid="classEvoController_1a03a2a69e425623218e93a1f14b107e37" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasBatteryCharger</name></member>
+      <member refid="classEvoController_1ad34ba27ea5b738951f58ef018d66780b" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasBootLed</name></member>
+      <member refid="classEvoController_1a48d6694d1baabbbc05edbe0bdfe9f8ea" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasBuzzer</name></member>
+      <member refid="classEvoController_1a9a0ac6659647f2a179facdeeedcde5c3" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasDisplay</name></member>
+      <member refid="classEvoController_1a2f54e636edc5f7dc20b9d281b68ed001" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasEV3SensorPorts</name></member>
+      <member refid="classEvoController_1ae786d4fe27f717419ab1dd2064eb08c1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasHC05</name></member>
+      <member refid="classEvoController_1a3edc48c20d71bd74fe2daccf99397766" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasI2CMultiplexer</name></member>
+      <member refid="classEvoController_1a80ea81a7db77eb39b1645ed720e035b4" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasNSleepPin</name></member>
+      <member refid="classEvoController_1a037ff4e5b8cd4f3fe5fa24f6f791a65a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasPWMMultiplexer</name></member>
+      <member refid="classEvoController_1ac1621de89a3c4638eeab072be58f9182" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasRGBLed</name></member>
+      <member refid="classEvoController_1a2705a943ef7617460f32efe20d7da75c" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>hasShutdownPin</name></member>
+      <member refid="classEvoX1EV2_1a84f4de0d3a68989d3f950104f8cc8443" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>heartbeat</name></member>
+      <member refid="classEvoX1EV2_1a0d12f8c8fcf70e492687fa430728f561" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C1</name></member>
+      <member refid="classEvoX1EV2_1ad31f9edf678675b215c0628bdb4ed8bb" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C2</name></member>
+      <member refid="classEvoX1EV2_1aa83763fb987d3bd7dbd6018684c116d8" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C3</name></member>
+      <member refid="classEvoX1EV2_1a0456e059c68875cabef9b120f3be4a3c" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C4</name></member>
+      <member refid="classEvoX1EV2_1a3a14c1b06fef17482c4b2fafead8c53a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C5</name></member>
+      <member refid="classEvoX1EV2_1aeeacae78cda3803d43616b48a57f31b4" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C6</name></member>
+      <member refid="classEvoX1EV2_1a046d4f3d01ec92badc86aebb3fc9c1ad" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C7</name></member>
+      <member refid="classEvoX1EV2_1aa3cf7f03ae8bf6406f8e49ca3404c19a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C8</name></member>
+      <member refid="classEvoX1EV2_1a5644ecd6753d0e7e488c1763b05bc23b" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>I2C_CHANNEL_COUNT</name></member>
+      <member refid="classEvoX1EV2_1a41e403302bfaa82a869b9a8271e6a2cb" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>ID</name></member>
+      <member refid="classEvoX1EV2_1ace64c6ae2d86a2b133ca4b4a6679da48" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>lastStatus</name></member>
+      <member refid="classEvoX1EV2_1ad75939c5fed8d6d217a9bd2f143174e2" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Miso</name></member>
+      <member refid="classEvoX1EV2_1aece6dbf0d9498c4ff47485cde6503322" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Mosi</name></member>
+      <member refid="classEvoX1EV2_1abfef1154ca8905e925397f3b24e866a6" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>MOTOR_COUNT</name></member>
+      <member refid="classEvoX1EV2_1ad3a694a29680db93618d2432ff7a25e0" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorBatch</name></member>
+      <member refid="classEvoX1EV2_1affb4bad51bf6f76382accd5b47bfd7d5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorBoard</name></member>
+      <member refid="classEvoX1EV2_1ae113f813fa0a8af3d57246d0f9939339" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorBrake</name></member>
+      <member refid="classEvoX1EV2_1abbf3c7fccf1959cffe1cb6c3f4deacb1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorCounts</name></member>
+      <member refid="classEvoX1EV2_1a94b17996bae70c073b638d4b9f4111c8" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorPins</name></member>
+      <member refid="classEvoX1EV2_1a639ff2bbb86d2248811b719bf7afbbb9" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorPower</name></member>
+      <member refid="classEvoX1EV2_1ae492c5f5d1c359cfaa08433a5a2524b1" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorSlowDecay</name></member>
+      <member refid="classEvoX1EV2_1a5008e87a68313bea7ba80499ab6e912a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>NAME</name></member>
+      <member refid="classEvoX1EV2_1a3c07654b6397dd925da90e4ae5bbcf62" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>operator=</name></member>
+      <member refid="classEvoX1EV2_1afd365e4492942ccfd32a285115192159" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>PCA9685PW_ADDRESS</name></member>
+      <member refid="classEvoX1EV2_1a26ce584930ef7b02f06b238c19405c5c" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>PIXEL_COUNT</name></member>
+      <member refid="classEvoX1EV2_1a1b1babf91a304ceff5961997a7c3ff61" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>PIXEL_PIN</name></member>
+      <member refid="classEvoX1EV2_1ae2b82dd5ae805ab187c73298225cfc11" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>PIXEL_TYPE</name></member>
+      <member refid="classEvoX1EV2_1a4fd76aa10d725b9f1b85af440c25c311" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>PixelCount</name></member>
+      <member refid="classEvoX1EV2_1ab5e8f2fe781a86d5c98c1494b5f39011" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Pixels</name></member>
+      <member refid="classEvoController_1ab2453aeb27661c640af4d5063bae20cd" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>playTone</name></member>
+      <member refid="classEvoX1EV2_1ae883b583a6d6e6bf475409eaf56ce393" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>prepareBatteryRead</name></member>
+      <member refid="classEvoX1EV2_1a76f984bc888c78fa1cb41aef58cf5f15" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Ready</name></member>
+      <member refid="classEvoX1EV2_1ace0f3e287ee16b1b0c7bb5eb8c18b514" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Reset</name></member>
+      <member refid="classEvoX1EV2_1af7a7557903c3acb9788920185de672dd" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>resetMotorCount</name></member>
+      <member refid="classEvoBoardDisplay_1a1e059c61da23ea0f9ddebb5b6bfd3dde" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>scanI2CChannel</name></member>
+      <member refid="classEvoX1EV2_1af5931ed6c77c64cb95c5902b6545b955" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Sck</name></member>
+      <member refid="classEvoX1EV2_1ac265d0dc114a1111c1e98d1e77a9b962" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Scl</name></member>
+      <member refid="classEvoX1EV2_1aee433cd6ad53c6ff5d8f683d355c3384" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>SCL0_PIN</name></member>
+      <member refid="classEvoX1EV2_1ac371eb8ae780ce76e598bacc1a29fdad" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Scl1</name></member>
+      <member refid="classEvoX1EV2_1a0db7451ed52efd03e5e567d1d76b7c5e" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>SCL1_PIN</name></member>
+      <member refid="classEvoX1EV2_1a15310f7896a24cff35b97262c1d9ddd7" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Sda</name></member>
+      <member refid="classEvoX1EV2_1a8bd5be5af9229e61f21cd3004e3a33e0" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>SDA0_PIN</name></member>
+      <member refid="classEvoX1EV2_1a62e027147e6067aba8817c544d1842b7" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Sda1</name></member>
+      <member refid="classEvoX1EV2_1aad31f34dc404cfa2f3663037ffe2f0b2" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>SDA1_PIN</name></member>
+      <member refid="classEvoBoardDisplay_1a2fa6c6cbe032d1d60a64fa5773252468" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>selectDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a2f90d95c32ef83fd96515b91fc845a71" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>selectI2CChannel</name></member>
+      <member refid="classEvoX1EV2_1a0e4c783ce2089c64e6df628c47926f92" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>SERVO_COUNT</name></member>
+      <member refid="classEvoX1EV2_1aa3035fa65db4ac73fe984aca51153e2d" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>servoDetach</name></member>
+      <member refid="classEvoX1EV2_1a16a1329cba78312a94fc77a99623daad" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>ServoEnable</name></member>
+      <member refid="classEvoX1EV2_1a94771301aad1c416b18466cbe3950dba" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>servoWrite</name></member>
+      <member refid="classEvoX1EV2_1a6c55da3d95688f307705c2732a3590f0" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>servoWriteMicroseconds</name></member>
+      <member refid="classEvoBoardDisplay_1a362c298b9ed331cca5797e84ad3bb8e5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>setFontSize</name></member>
+      <member refid="classEvoController_1af933d270b1aa7ae967263826da7fc5aa" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>setRGB</name></member>
+      <member refid="classEvoController_1a513a387cb5b71b044581226a7eaf71f7" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>setRGB</name></member>
+      <member refid="classEvoX1EV2_1aeccfbb38a806d755ee2c9d66cce2d402" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>setSpiFrequency</name></member>
+      <member refid="classEvoX1EV2_1a07ba9478461a5fddb9101ea45ca2cb85" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>SSD1309_ADDR</name></member>
+      <member refid="classEvoX1EV2_1acd0965e4c8ed7a6559f5d3ebefe5c7a5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>stopAll</name></member>
+      <member refid="classEvoController_1ae61cabdb921dc65bfb0037ff290ca55a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>stopTone</name></member>
+      <member refid="classEvoX1EV2_1a769abd013921ba428b1e1d0081e51138" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>supportsMotorBatch</name></member>
+      <member refid="classEvoX1EV2_1af23c75478c4c9799236202b631ba8fa7" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>supportsSlowDecay</name></member>
+      <member refid="classEvoX1EV2_1a1c061d3a0ca36fe225f33fec19567de6" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>TCA9548A_ADDR</name></member>
+      <member refid="classEvoX1EV2_1a78f21efcf94fac0c56282dbecabc44c2" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>transferFrame</name></member>
+      <member refid="classEvoController_1acfd8c456210f51062e9ca7d18b211302" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForBump</name></member>
+      <member refid="classEvoController_1aa82d81b1162745d8c315090807f8ec1e" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForBump</name></member>
+      <member refid="classEvoController_1a091064f9d880af3cb77b16088f2d95cf" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForBump</name></member>
+      <member refid="classEvoController_1abb7e84d86333d4e245d4fc2c4d512d9b" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForButton</name></member>
+      <member refid="classEvoController_1a2130699e00f6e8f20b7d953ef6344303" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForPress</name></member>
+      <member refid="classEvoController_1a859e12687f36e2bf921e9a29b43cd399" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForPress</name></member>
+      <member refid="classEvoController_1aae41fd074592299f8e8162c4a7b8c9b9" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForPress</name></member>
+      <member refid="classEvoController_1a3bac9c661b6d507454f9a44ff53c3458" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForRelease</name></member>
+      <member refid="classEvoController_1a01bd57f91644b063031d2627ccb5af94" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForRelease</name></member>
+      <member refid="classEvoController_1a7dd61f3e1f403b592f18356b3a1c0ec4" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitForRelease</name></member>
+      <member refid="classEvoX1EV2_1a4c74c7378db288215ab9d2e673a1f194" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>waitReady</name></member>
+      <member refid="classEvoX1EV2_1ae3a9c5d24016ade7e7f531a01d41cb9a" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeFirmwarePage</name></member>
+      <member refid="classEvoBoardDisplay_1a51fa8e690074b9de07da341254c2f444" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a49caf7c060bd2cf388eb9bc32cc06e03" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a8055b5996c45f822d3995b9553c0e9b3" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeLineToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1aa514e77f7091d64fcba9121877f454d3" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1ac96391ca2cf13bbfde7f6313ace4b730" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoBoardDisplay_1a68383ca3debbfe99ec0b0e69a1aac8cb" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>writeToDisplay</name></member>
+      <member refid="classEvoX1EV2_1a425987c82ad3b267f66b22645c43ba15" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>~EvoX1EV2</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

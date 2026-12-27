@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1PressedButtons" kind="class" language="C++" prot="public">
+    <compoundname>evolib::PressedButtons</compoundname>
+    <includes refid="EvoHub_8h" local="no">EvoHub.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1PressedButtons_1ad4d921bb68cc55c290660723009fefb2" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t evolib::PressedButtons::_bits</definition>
+        <argsstring></argsstring>
+        <name>_bits</name>
+        <qualifiedname>evolib::PressedButtons::_bits</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="109" column="17" bodyfile="src/pybricks/EvoHub.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1PressedButtons_1ad1ebc3c4527c69f2ebb465e7bd18251e" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::PressedButtons::PressedButtons</definition>
+        <argsstring>(uint8_t bits=0)</argsstring>
+        <name>PressedButtons</name>
+        <qualifiedname>evolib::PressedButtons::PressedButtons</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>bits</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="102" column="18" bodyfile="src/pybricks/EvoHub.h" bodystart="102" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1PressedButtons_1a0168a08acfc58d746fcfe6c20a60782c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::PressedButtons::contains</definition>
+        <argsstring>(Button::Name button) const</argsstring>
+        <name>contains</name>
+        <qualifiedname>evolib::PressedButtons::contains</qualifiedname>
+        <param>
+          <type>Button::Name</type>
+          <declname>button</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="103" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="103" bodyend="103"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1PressedButtons_1ad22b821258b9f0f57aa6ce2d936fc550" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::PressedButtons::empty</definition>
+        <argsstring>() const</argsstring>
+        <name>empty</name>
+        <qualifiedname>evolib::PressedButtons::empty</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="104" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="104" bodyend="104"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1PressedButtons_1a239d2f6d6ff8c33843932bc97379a780" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::PressedButtons::operator==</definition>
+        <argsstring>(const PressedButtons &amp;other) const</argsstring>
+        <name>operator==</name>
+        <qualifiedname>evolib::PressedButtons::operator==</qualifiedname>
+        <param>
+          <type>const <ref refid="classevolib_1_1PressedButtons" kindref="compound">PressedButtons</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="105" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="105" bodyend="105"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1PressedButtons_1a7aef89b67e8ac2bb1442de5a7a328747" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::PressedButtons::operator!=</definition>
+        <argsstring>(const PressedButtons &amp;other) const</argsstring>
+        <name>operator!=</name>
+        <qualifiedname>evolib::PressedButtons::operator!=</qualifiedname>
+        <param>
+          <type>const <ref refid="classevolib_1_1PressedButtons" kindref="compound">PressedButtons</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="106" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="106" bodyend="106"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Which buttons are pressed. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoHub.h" line="99" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="100" bodyend="110"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1PressedButtons_1ad4d921bb68cc55c290660723009fefb2" prot="private" virt="non-virtual"><scope>evolib::PressedButtons</scope><name>_bits</name></member>
+      <member refid="classevolib_1_1PressedButtons_1a0168a08acfc58d746fcfe6c20a60782c" prot="public" virt="non-virtual"><scope>evolib::PressedButtons</scope><name>contains</name></member>
+      <member refid="classevolib_1_1PressedButtons_1ad22b821258b9f0f57aa6ce2d936fc550" prot="public" virt="non-virtual"><scope>evolib::PressedButtons</scope><name>empty</name></member>
+      <member refid="classevolib_1_1PressedButtons_1a7aef89b67e8ac2bb1442de5a7a328747" prot="public" virt="non-virtual"><scope>evolib::PressedButtons</scope><name>operator!=</name></member>
+      <member refid="classevolib_1_1PressedButtons_1a239d2f6d6ff8c33843932bc97379a780" prot="public" virt="non-virtual"><scope>evolib::PressedButtons</scope><name>operator==</name></member>
+      <member refid="classevolib_1_1PressedButtons_1ad1ebc3c4527c69f2ebb465e7bd18251e" prot="public" virt="non-virtual"><scope>evolib::PressedButtons</scope><name>PressedButtons</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

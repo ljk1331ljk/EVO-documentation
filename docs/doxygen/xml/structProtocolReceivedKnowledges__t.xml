@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structProtocolReceivedKnowledges__t" kind="struct" language="C++" prot="public">
+    <compoundname>ProtocolReceivedKnowledges_t</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structProtocolReceivedKnowledges__t_1a8656c4f3598c6fc69bb1fa32cc17d1b3" prot="public" static="no" mutable="no">
+        <type>uint8_t *</type>
+        <definition>uint8_t* ProtocolReceivedKnowledges_t::dataBuffer</definition>
+        <argsstring></argsstring>
+        <name>dataBuffer</name>
+        <qualifiedname>ProtocolReceivedKnowledges_t::dataBuffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/HuskyLens/HUSKYLENS.h" line="77" column="13" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/HuskyLens/HUSKYLENS.h" line="75" column="1" bodyfile="src/helper/HuskyLens/HUSKYLENS.h" bodystart="76" bodyend="78"/>
+    <listofallmembers>
+      <member refid="structProtocolReceivedKnowledges__t_1a8656c4f3598c6fc69bb1fa32cc17d1b3" prot="public" virt="non-virtual"><scope>ProtocolReceivedKnowledges_t</scope><name>dataBuffer</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

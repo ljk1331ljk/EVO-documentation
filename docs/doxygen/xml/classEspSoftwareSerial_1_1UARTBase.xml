@@ -1,0 +1,1785 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEspSoftwareSerial_1_1UARTBase" kind="class" language="C++" prot="public">
+    <compoundname>EspSoftwareSerial::UARTBase</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Stream</basecompoundref>
+    <derivedcompoundref refid="classEspSoftwareSerial_1_1BasicUART" prot="public" virt="non-virtual">EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;</derivedcompoundref>
+    <includes refid="SoftwareSerial_8h" local="no">SoftwareSerial.h</includes>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a8cef550d98328e414a9ddf9c4d55435c" prot="protected" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t EspSoftwareSerial::UARTBase::m_rxPin</definition>
+        <argsstring></argsstring>
+        <name>m_rxPin</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxPin</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="328" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="328" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a6d28b1da3e3e35c604c871f5cb8b1f5b" prot="protected" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t EspSoftwareSerial::UARTBase::m_txPin</definition>
+        <argsstring></argsstring>
+        <name>m_txPin</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txPin</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="329" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="329" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1ae64a600fd41cb6cd5f0bac4544f9a476" prot="protected" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_invert</definition>
+        <argsstring></argsstring>
+        <name>m_invert</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_invert</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="330" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="330" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1aaf3092132433dd322127bacd156a3242" prot="private" static="no" mutable="no">
+        <type>volatile uint32_t *</type>
+        <definition>volatile uint32_t* EspSoftwareSerial::UARTBase::m_rxReg</definition>
+        <argsstring></argsstring>
+        <name>m_rxReg</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxReg</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="382" column="27" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="382" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a2a3a7664af3444482f6cb819581478e0" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_rxBitMask</definition>
+        <argsstring></argsstring>
+        <name>m_rxBitMask</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxBitMask</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="383" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="383" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1afb45208de61f564b8d0511a831cbf9b3" prot="private" static="no" mutable="no">
+        <type>volatile uint32_t *</type>
+        <definition>volatile uint32_t* EspSoftwareSerial::UARTBase::m_txReg</definition>
+        <argsstring></argsstring>
+        <name>m_txReg</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txReg</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="385" column="27" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="385" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a0f83bc851d49504e282d3ec5a4fac0b0" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_txBitMask</definition>
+        <argsstring></argsstring>
+        <name>m_txBitMask</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txBitMask</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="387" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="387" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a86c8732b11e6130da9776e76e5350ab3" prot="private" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t EspSoftwareSerial::UARTBase::m_txEnablePin</definition>
+        <argsstring></argsstring>
+        <name>m_txEnablePin</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txEnablePin</qualifiedname>
+        <initializer>= -1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="388" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="388" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a8d185914d3cb2a3700aa020579da73cc" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EspSoftwareSerial::UARTBase::m_dataBits</definition>
+        <argsstring></argsstring>
+        <name>m_dataBits</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_dataBits</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="389" column="17" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="389" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a65cd3ea20b770bf46dfa0cbc4404bffe" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_oneWire</definition>
+        <argsstring></argsstring>
+        <name>m_oneWire</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_oneWire</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="390" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="390" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1ae0c4e53d8762a43d0c0525eca1f418d5" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_rxValid</definition>
+        <argsstring></argsstring>
+        <name>m_rxValid</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxValid</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="391" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="391" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1ab368041cafc3f37c94b1c790c15e2473" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_rxEnabled</definition>
+        <argsstring></argsstring>
+        <name>m_rxEnabled</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxEnabled</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="392" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="392" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1aa12b91f198d8d8693b20cf101da67daa" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_txValid</definition>
+        <argsstring></argsstring>
+        <name>m_txValid</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txValid</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="393" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="393" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a84c4a1cdd1af18b475a5f385b1731371" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_txEnableValid</definition>
+        <argsstring></argsstring>
+        <name>m_txEnableValid</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txEnableValid</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="394" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="394" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a807237778980c39c4e0263e2e8ab368a" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EspSoftwareSerial::UARTBase::m_pduBits</definition>
+        <argsstring></argsstring>
+        <name>m_pduBits</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_pduBits</qualifiedname>
+        <briefdescription>
+<para>PDU bits include data, parity and stop bits; the start bit is not counted. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="396" column="17" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="396" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a363ba60330c4b8d048711537906feaff" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_intTxEnabled</definition>
+        <argsstring></argsstring>
+        <name>m_intTxEnabled</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_intTxEnabled</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="397" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="397" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1aa59a06d482fe3538efdf8bf8fe9d65b7" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_rxGPIOHasPullUp</definition>
+        <argsstring></argsstring>
+        <name>m_rxGPIOHasPullUp</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxGPIOHasPullUp</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="398" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="398" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a683fac6b956132070b408b6f81868343" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_rxGPIOPullUpEnabled</definition>
+        <argsstring></argsstring>
+        <name>m_rxGPIOPullUpEnabled</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxGPIOPullUpEnabled</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="399" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="399" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a68d50758eb3a599e77da62284ee1146d" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_txGPIOOpenDrain</definition>
+        <argsstring></argsstring>
+        <name>m_txGPIOOpenDrain</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_txGPIOOpenDrain</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="400" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="400" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a786f6fd74bf32b173c58bff6095528c1" prot="private" static="no" mutable="no">
+        <type>Parity</type>
+        <definition>Parity EspSoftwareSerial::UARTBase::m_parityMode</definition>
+        <argsstring></argsstring>
+        <name>m_parityMode</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_parityMode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="401" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="401" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1ac3cfa3f42cacd101a0c582d35d007f54" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EspSoftwareSerial::UARTBase::m_stopBits</definition>
+        <argsstring></argsstring>
+        <name>m_stopBits</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_stopBits</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="402" column="17" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="402" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a3bfdeb40c0bb29ac2091193a5a007b71" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_lastReadParity</definition>
+        <argsstring></argsstring>
+        <name>m_lastReadParity</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_lastReadParity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="403" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="403" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1abe0d3820f9fce9524c31f18453b4b5e4" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_overflow</definition>
+        <argsstring></argsstring>
+        <name>m_overflow</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_overflow</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="404" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="404" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a7bef255747ed5e0769d07ab28977839a" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_bitTicks</definition>
+        <argsstring></argsstring>
+        <name>m_bitTicks</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_bitTicks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="405" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="405" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1afe01fa2823322dd1771e27fafac63781" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EspSoftwareSerial::UARTBase::m_parityInPos</definition>
+        <argsstring></argsstring>
+        <name>m_parityInPos</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_parityInPos</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="406" column="17" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="406" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a913709ee79f536b8a96f000600c58009" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EspSoftwareSerial::UARTBase::m_parityOutPos</definition>
+        <argsstring></argsstring>
+        <name>m_parityOutPos</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_parityOutPos</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="407" column="17" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="407" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a0d652cceba6902237b032133e84cd3b8" prot="private" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t EspSoftwareSerial::UARTBase::m_rxLastBit</definition>
+        <argsstring></argsstring>
+        <name>m_rxLastBit</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxLastBit</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="408" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="408" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a0e61ee93fe99999a841c42c07e2384b0" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EspSoftwareSerial::UARTBase::m_rxCurByte</definition>
+        <argsstring></argsstring>
+        <name>m_rxCurByte</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxCurByte</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="409" column="17" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="409" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a89140539ed9783e5d450aa9943a3b048" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="classcircular__queue" kindref="compound">circular_queue</ref>&lt; uint8_t &gt; &gt;</type>
+        <definition>std::unique_ptr&lt;circular_queue&lt;uint8_t&gt; &gt; EspSoftwareSerial::UARTBase::m_buffer</definition>
+        <argsstring></argsstring>
+        <name>m_buffer</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_buffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="410" column="25" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="410" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1ac1141a973418f83e38c91ece5989aa2d" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="classcircular__queue" kindref="compound">circular_queue</ref>&lt; uint8_t &gt; &gt;</type>
+        <definition>std::unique_ptr&lt;circular_queue&lt;uint8_t&gt; &gt; EspSoftwareSerial::UARTBase::m_parityBuffer</definition>
+        <argsstring></argsstring>
+        <name>m_parityBuffer</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_parityBuffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="411" column="25" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="411" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1ad35e04cf75b29c60770bbed3f8b32820" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_periodStart</definition>
+        <argsstring></argsstring>
+        <name>m_periodStart</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_periodStart</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="412" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="412" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1adba81eed6cfee5f17821a568d2fbc187" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_periodDuration</definition>
+        <argsstring></argsstring>
+        <name>m_periodDuration</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_periodDuration</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="413" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="413" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a2271247b069deb1445818b902ed6e407" prot="private" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="classcircular__queue" kindref="compound">circular_queue</ref>&lt; uint32_t, <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> * &gt; &gt;</type>
+        <definition>std::unique_ptr&lt;circular_queue&lt;uint32_t, UARTBase *&gt; &gt; EspSoftwareSerial::UARTBase::m_isrBuffer</definition>
+        <argsstring></argsstring>
+        <name>m_isrBuffer</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_isrBuffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="421" column="25" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="421" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a9d225f3cd64d95782b2292cb20d5bcb0" prot="private" static="no" mutable="no">
+        <type>const Delegate&lt; void(uint32_t &amp;&amp;), <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> * &gt;</type>
+        <definition>const Delegate&lt;void(uint32_t &amp;&amp;), UARTBase *&gt; EspSoftwareSerial::UARTBase::m_isrBufferForEachDel</definition>
+        <argsstring></argsstring>
+        <name>m_isrBufferForEachDel</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_isrBufferForEachDel</qualifiedname>
+        <initializer>{[](<ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> *self, uint32_t &amp;&amp;isrTick)
+                                                                            { self-&gt;rxBits(isrTick); }, this}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="422" column="24" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="422" bodyend="423"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1aa831459319e1e84151dbe689b349a209" prot="private" static="no" mutable="no">
+        <type>std::atomic&lt; bool &gt;</type>
+        <definition>std::atomic&lt;bool&gt; EspSoftwareSerial::UARTBase::m_isrOverflow</definition>
+        <argsstring></argsstring>
+        <name>m_isrOverflow</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_isrOverflow</qualifiedname>
+        <initializer>{false}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="424" column="21" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="424" bodyend="424"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a11946ced56c3f2a0dcf1e4027d4c277d" prot="private" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_isrLastTick</definition>
+        <argsstring></argsstring>
+        <name>m_isrLastTick</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_isrLastTick</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="425" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="425" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1af7ac931a23a1aa3fec5211637adae3f2" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::m_rxCurParity</definition>
+        <argsstring></argsstring>
+        <name>m_rxCurParity</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxCurParity</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="426" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="426" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a19019130145ebe313cdde2c3fd820ff7" prot="private" static="no" mutable="no">
+        <type>Delegate&lt; void(), void * &gt;</type>
+        <definition>Delegate&lt;void(), void *&gt; EspSoftwareSerial::UARTBase::m_rxHandler</definition>
+        <argsstring></argsstring>
+        <name>m_rxHandler</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_rxHandler</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="427" column="18" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="427" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classEspSoftwareSerial_1_1UARTBase_1a8421e29e256830bcc616da0ab90f7342" prot="private" static="yes" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::m_savedPS</definition>
+        <argsstring></argsstring>
+        <name>m_savedPS</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::m_savedPS</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="415" column="25" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="415" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a2842563f24c3eb6e653f5bfd1a9cba83" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EspSoftwareSerial::UARTBase::UARTBase</definition>
+        <argsstring>()</argsstring>
+        <name>UARTBase</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::UARTBase</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="181" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aa7993ab3033ac8051479b0f63a5ea10b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EspSoftwareSerial::UARTBase::UARTBase</definition>
+        <argsstring>(int8_t rxPin, int8_t txPin=-1, bool invert=false)</argsstring>
+        <name>UARTBase</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::UARTBase</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>rxPin</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>txPin</declname>
+          <defval>-1</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>invert</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ctor to set defaults for pins. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>rxPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the GPIO pin used for RX </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>txPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>-1 for onewire protocol, GPIO pin used for twowire TX </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="185" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a43efa32403cea679a7d38b26ec6e51c4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EspSoftwareSerial::UARTBase::UARTBase</definition>
+        <argsstring>(const UARTBase &amp;)=delete</argsstring>
+        <name>UARTBase</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::UARTBase</qualifiedname>
+        <param>
+          <type>const <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="186" column="9"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a32295a4b1a2a73c0167e34fbd7536f5c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> &amp;</type>
+        <definition>UARTBase &amp; EspSoftwareSerial::UARTBase::operator=</definition>
+        <argsstring>(const UARTBase &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::operator=</qualifiedname>
+        <param>
+          <type>const <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="187" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1acea90ea2a484277957b7d087d904cfe8" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual EspSoftwareSerial::UARTBase::~UARTBase</definition>
+        <argsstring>()</argsstring>
+        <name>~UARTBase</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::~UARTBase</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="188" column="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a1370204db1a85b74c10f8a682706f06d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::begin</definition>
+        <argsstring>(uint32_t baud, Config config, int8_t rxPin, int8_t txPin, bool invert)</argsstring>
+        <name>begin</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::begin</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>baud</declname>
+        </param>
+        <param>
+          <type>Config</type>
+          <declname>config</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>rxPin</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>txPin</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>invert</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure the <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> object for use. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>baud</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the TX/RX bitrate </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>config</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>sets databits, parity, and stop bit count </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rxPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>-1 or default: either no RX pin, or keeps the rxPin set in the ctor </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>txPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>-1 or default: either no TX pin (onewire), or keeps the txPin set in the ctor </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>invert</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>true: uses invert line level logic </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bufCapacity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the capacity for the received bytes buffer </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>isrBufCapacity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>0: derived from bufCapacity. The capacity of the internal asynchronous bit receive buffer, a suggested size is bufCapacity times the sum of start, data, parity and stop bit count. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="199" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a555318cb45da02baf034d42390cb1ff8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t EspSoftwareSerial::UARTBase::baudRate</definition>
+        <argsstring>()</argsstring>
+        <name>baudRate</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::baudRate</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="202" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a04207b7be0df7051474caf15b035c0b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::setTransmitEnablePin</definition>
+        <argsstring>(int8_t txEnablePin)</argsstring>
+        <name>setTransmitEnablePin</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::setTransmitEnablePin</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>txEnablePin</declname>
+        </param>
+        <briefdescription>
+<para>Transmit control pin. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="204" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a73664bc32f0116296891e761883e29d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::enableIntTx</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>enableIntTx</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::enableIntTx</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+<para>Enable (default) or disable interrupts during tx. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="206" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aa5c269019111b452246e05fb58b0cbfe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::enableRxGPIOPullUp</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>enableRxGPIOPullUp</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::enableRxGPIOPullUp</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+<para>Enable (default) or disable internal rx GPIO pull-up. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="208" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a3c66bf11c00dfc3d22c5a1697108884c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::enableTxGPIOOpenDrain</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>enableTxGPIOOpenDrain</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::enableTxGPIOOpenDrain</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+<para>Enable or disable (default) tx GPIO output mode. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="210" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a8c11dd0db5c5cb4b0cc434464ec0f322" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::overflow</definition>
+        <argsstring>()</argsstring>
+        <name>overflow</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::overflow</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="212" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1af493ddba04b273b16a322bf0aa8b71a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EspSoftwareSerial::UARTBase::available</definition>
+        <argsstring>() override</argsstring>
+        <name>available</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::available</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="214" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a858f40ec3954b3ee7c0313813c6a5ac7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int EspSoftwareSerial::UARTBase::availableForWrite</definition>
+        <argsstring>()</argsstring>
+        <name>availableForWrite</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::availableForWrite</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="219" column="13" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="219" bodyend="225"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a6ae23983d1ad081162fadd0e8ec8b9ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EspSoftwareSerial::UARTBase::peek</definition>
+        <argsstring>() override</argsstring>
+        <name>peek</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::peek</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="226" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1ac0988a039765484eb92bf2ba5ba72462" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EspSoftwareSerial::UARTBase::read</definition>
+        <argsstring>() override</argsstring>
+        <name>read</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::read</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="227" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a2a2cf142407b76ebb2dfafb4673a744a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::readParity</definition>
+        <argsstring>()</argsstring>
+        <name>readParity</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::readParity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The verbatim parity bit associated with the last successful read() or peek() call </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="229" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="229" bodyend="232"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1adbb50d2b55b5aeaed0762bea66b41461" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EspSoftwareSerial::UARTBase::read</definition>
+        <argsstring>(uint8_t *buffer, size_t size)</argsstring>
+        <name>read</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::read</qualifiedname>
+        <param>
+          <type>uint8_t *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>The read(buffer, size) functions are non-blocking, the same as readBytes but without timeout. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="248" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a8c086682749799e2cdf3ebaefc5e380c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int EspSoftwareSerial::UARTBase::read</definition>
+        <argsstring>(char *buffer, size_t size)</argsstring>
+        <name>read</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::read</qualifiedname>
+        <param>
+          <type>char *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>The read(buffer, size) functions are non-blocking, the same as readBytes but without timeout. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="254" column="13" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="254" bodyend="257"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a885ef20486d93417371dabe2a82da042" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::readBytes</definition>
+        <argsstring>(uint8_t *buffer, size_t size) override</argsstring>
+        <name>readBytes</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::readBytes</qualifiedname>
+        <param>
+          <type>uint8_t *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The number of bytes read into buffer, up to size. Times out if the limit set through Stream::setTimeout() is reached. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="260" column="16"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a061caadb2de199eae94186dc200579ff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::readBytes</definition>
+        <argsstring>(char *buffer, size_t size) override</argsstring>
+        <name>readBytes</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::readBytes</qualifiedname>
+        <param>
+          <type>char *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The number of bytes read into buffer, up to size. Times out if the limit set through Stream::setTimeout() is reached. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="263" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="263" bodyend="266"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a7ee5b04f9da2c07db501f3bd022539fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::flush</definition>
+        <argsstring>() override</argsstring>
+        <name>flush</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::flush</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="267" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aac67490eee1902cc4f2747bbbdc632da" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::write</definition>
+        <argsstring>(uint8_t byte) override</argsstring>
+        <name>write</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::write</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>byte</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="268" column="16"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1ae48a1fddec0a831f830d6f904dfffa8f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::write</definition>
+        <argsstring>(uint8_t byte, Parity parity)</argsstring>
+        <name>write</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::write</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>byte</declname>
+        </param>
+        <param>
+          <type>Parity</type>
+          <declname>parity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="269" column="16"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aad19b5b4d08ec4ebc5813e3286801f75" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::write</definition>
+        <argsstring>(const uint8_t *buffer, size_t size) override</argsstring>
+        <name>write</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::write</qualifiedname>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="270" column="16"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a54ada866066e07b8f8ccd1f555852b32" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::write</definition>
+        <argsstring>(const char *buffer, size_t size)</argsstring>
+        <name>write</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::write</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="271" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="271" bodyend="274"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a5e24bb80cf5ae755846c59567be256a8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::write</definition>
+        <argsstring>(const uint8_t *buffer, size_t size, Parity parity)</argsstring>
+        <name>write</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::write</qualifiedname>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>Parity</type>
+          <declname>parity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="275" column="16"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a747681269533be3e3e7fc0e954cf6c82" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t EspSoftwareSerial::UARTBase::write</definition>
+        <argsstring>(const char *buffer, size_t size, Parity parity)</argsstring>
+        <name>write</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::write</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>Parity</type>
+          <declname>parity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="276" column="16" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="276" bodyend="279"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1abc2c980be3cb41c7f28a8f6e9511f80c" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>EspSoftwareSerial::UARTBase::operator bool</definition>
+        <argsstring>() const</argsstring>
+        <name>operator bool</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::operator bool</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="280" column="9" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="280" bodyend="283"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1af9781c401d80304397d23f8be38a17fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::enableRx</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>enableRx</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::enableRx</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+<para>Disable or enable interrupts on the rx pin. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="286" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aefb4e71c95086ab29ebec0025ddc253e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::enableTx</definition>
+        <argsstring>(bool on)</argsstring>
+        <name>enableTx</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::enableTx</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>on</declname>
+        </param>
+        <briefdescription>
+<para>One wire control. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="288" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1acc3074dbed3a3fcdde5f74b9323b5028" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::listen</definition>
+        <argsstring>()</argsstring>
+        <name>listen</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::listen</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="291" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="291" bodyend="295"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1ad4459438dcfd058767ccd5c46c6e7bb9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::end</definition>
+        <argsstring>()</argsstring>
+        <name>end</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::end</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="296" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a69d0dca9bbecc32dd7839e68eed5cd5e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::isListening</definition>
+        <argsstring>()</argsstring>
+        <name>isListening</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::isListening</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="297" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="297" bodyend="297"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a48a1435f6912556d15962aa00b08894f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EspSoftwareSerial::UARTBase::stopListening</definition>
+        <argsstring>()</argsstring>
+        <name>stopListening</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::stopListening</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="298" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="298" bodyend="302"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a5fa1ddae4f9ebe2d5ddf3f2d9b6da92a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::onReceive</definition>
+        <argsstring>(const Delegate&lt; void(), void * &gt; &amp;handler)</argsstring>
+        <name>onReceive</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::onReceive</qualifiedname>
+        <param>
+          <type>const Delegate&lt; void(), void * &gt; &amp;</type>
+          <declname>handler</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>onReceive sets a callback that will be called in interrupt context when data is received. More precisely, the callback is triggered when <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> detects a new reception, which may not yet have completed on invocation. Reading - never from this interrupt context - should therefore be delayed at least for the duration of one incoming word. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="310" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a20313a7a9cc128ff220f1b67d0099472" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::onReceive</definition>
+        <argsstring>(Delegate&lt; void(), void * &gt; &amp;&amp;handler)</argsstring>
+        <name>onReceive</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::onReceive</qualifiedname>
+        <param>
+          <type>Delegate&lt; void(), void * &gt; &amp;&amp;</type>
+          <declname>handler</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>onReceive sets a callback that will be called in interrupt context when data is received. More precisely, the callback is triggered when <ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> detects a new reception, which may not yet have completed on invocation. Reading - never from this interrupt context - should therefore be delayed at least for the duration of one incoming word. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="317" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aaf39d1102f2e56b8c78d4b5d13322e5c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::perform_work</definition>
+        <argsstring>()</argsstring>
+        <name>perform_work</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::perform_work</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="320" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a3df9f659b6dc500fe137e561954b7293" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool EspSoftwareSerial::UARTBase::parityEven</definition>
+        <argsstring>(uint8_t byte)</argsstring>
+        <name>parityEven</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::parityEven</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>byte</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The calculated bit for even parity of the parameter byte </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="234" column="21" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="234" bodyend="239"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aea8dfc8e16e3e3ac2c9ccfccccd0a820" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool EspSoftwareSerial::UARTBase::parityOdd</definition>
+        <argsstring>(uint8_t byte)</argsstring>
+        <name>parityOdd</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::parityOdd</qualifiedname>
+        <param>
+          <type>uint8_t</type>
+          <declname>byte</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The calculated bit for odd parity of the parameter byte </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="241" column="21" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="241" bodyend="246"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a1d132893de678b3198349105a634e700" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::beginRx</definition>
+        <argsstring>(bool hasPullUp, int bufCapacity, int isrBufCapacity)</argsstring>
+        <name>beginRx</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::beginRx</qualifiedname>
+        <param>
+          <type>bool</type>
+          <declname>hasPullUp</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bufCapacity</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>isrBufCapacity</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="325" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1ae1e167da094390beb207466c709ac14b" prot="protected" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::beginTx</definition>
+        <argsstring>()</argsstring>
+        <name>beginTx</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::beginTx</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="326" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a3d62ecfa317c0675b9c13cbf0ebc5476" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::lazyDelay</definition>
+        <argsstring>()</argsstring>
+        <name>lazyDelay</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::lazyDelay</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="335" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a7fe71e45f3292be320934581f23915d2" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::preciseDelay</definition>
+        <argsstring>()</argsstring>
+        <name>preciseDelay</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::preciseDelay</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="337" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1ad583bf9184ebf9dbd0e4ef2c497dd7d8" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::writePeriod</definition>
+        <argsstring>(uint32_t dutyCycle, uint32_t offCycle, bool withStopBit)</argsstring>
+        <name>writePeriod</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::writePeriod</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>dutyCycle</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>offCycle</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>withStopBit</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="341" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a36dfe50e7162d2aca0878b67d55ffc0e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::setRxGPIOPinMode</definition>
+        <argsstring>()</argsstring>
+        <name>setRxGPIOPinMode</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::setRxGPIOPinMode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="344" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1afc2b4fe75f87e56cfeb4993dc4d9e737" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::setTxGPIOPinMode</definition>
+        <argsstring>()</argsstring>
+        <name>setTxGPIOPinMode</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::setTxGPIOPinMode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="346" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a4264f0ce10b2a0e02c0b5133ce8cc2d3" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::rxBits</definition>
+        <argsstring>()</argsstring>
+        <name>rxBits</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::rxBits</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="348" column="14"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a0366035b028f9c974f986b7a381c2be9" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::UARTBase::rxBits</definition>
+        <argsstring>(const uint32_t isrTick)</argsstring>
+        <name>rxBits</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::rxBits</qualifiedname>
+        <param>
+          <type>const uint32_t</type>
+          <declname>isrTick</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="349" column="14"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a4037e643b33ce4f70573b055bfd37da2" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void EspSoftwareSerial::UARTBase::disableInterrupts</definition>
+        <argsstring>()</argsstring>
+        <name>disableInterrupts</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::disableInterrupts</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="350" column="21"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a4704db6ee7fc9055cd9dbe278fa9ac67" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void EspSoftwareSerial::UARTBase::restoreInterrupts</definition>
+        <argsstring>()</argsstring>
+        <name>restoreInterrupts</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::restoreInterrupts</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="351" column="21"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a3acbfd78c145806129137048ab984c69" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void EspSoftwareSerial::UARTBase::rxBitISR</definition>
+        <argsstring>(UARTBase *self)</argsstring>
+        <name>rxBitISR</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::rxBitISR</qualifiedname>
+        <param>
+          <type><ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="353" column="21"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a048c7bf9e3f64bc2efee0fc71c223073" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void EspSoftwareSerial::UARTBase::rxBitSyncISR</definition>
+        <argsstring>(UARTBase *self)</argsstring>
+        <name>rxBitSyncISR</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::rxBitSyncISR</qualifiedname>
+        <param>
+          <type><ref refid="classEspSoftwareSerial_1_1UARTBase" kindref="compound">UARTBase</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="354" column="21"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a5143049e43141b1859fd51f9d1501a22" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t IRAM_ATTR</type>
+        <definition>static uint32_t IRAM_ATTR EspSoftwareSerial::UARTBase::ticks</definition>
+        <argsstring>() ALWAYS_INLINE_ATTR</argsstring>
+        <name>ticks</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::ticks</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="356" column="42" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="356" bodyend="363"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1a7efb7f04fc7376ba545583a3a07ead64" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t IRAM_ATTR</type>
+        <definition>static uint32_t IRAM_ATTR EspSoftwareSerial::UARTBase::microsToTicks</definition>
+        <argsstring>(uint32_t micros) ALWAYS_INLINE_ATTR</argsstring>
+        <name>microsToTicks</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::microsToTicks</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>micros</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="364" column="42" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="364" bodyend="371"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1UARTBase_1aeb9ac7b9f205f15edb0e9c0c34d48748" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t EspSoftwareSerial::UARTBase::ticksToMicros</definition>
+        <argsstring>(uint32_t ticks) ALWAYS_INLINE_ATTR</argsstring>
+        <name>ticksToMicros</name>
+        <qualifiedname>EspSoftwareSerial::UARTBase::ticksToMicros</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>ticks</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="372" column="32" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="372" bodyend="379"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>This class is compatible with the corresponding AVR one, however, the constructor takes no arguments, for compatibility with the HardwareSerial class. Instead, the <ref refid="classEspSoftwareSerial_1_1UARTBase_1a1370204db1a85b74c10f8a682706f06d" kindref="member">begin()</ref> function handles pin assignments and logic inversion. It also has optional input buffer capacity arguments for byte buffer and ISR bit buffer. Bitrates up to at least 115200 can be used. </para>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="178" column="5" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="179" bodyend="428"/>
+    <listofallmembers>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1af493ddba04b273b16a322bf0aa8b71a6" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>available</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a858f40ec3954b3ee7c0313813c6a5ac7" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>availableForWrite</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a555318cb45da02baf034d42390cb1ff8" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>baudRate</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a1370204db1a85b74c10f8a682706f06d" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>begin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a1d132893de678b3198349105a634e700" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>beginRx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae1e167da094390beb207466c709ac14b" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>beginTx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a4037e643b33ce4f70573b055bfd37da2" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>disableInterrupts</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a73664bc32f0116296891e761883e29d9" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>enableIntTx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1af9781c401d80304397d23f8be38a17fb" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>enableRx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa5c269019111b452246e05fb58b0cbfe" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>enableRxGPIOPullUp</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aefb4e71c95086ab29ebec0025ddc253e" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>enableTx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3c66bf11c00dfc3d22c5a1697108884c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>enableTxGPIOOpenDrain</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ad4459438dcfd058767ccd5c46c6e7bb9" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>end</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a7ee5b04f9da2c07db501f3bd022539fb" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>flush</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a69d0dca9bbecc32dd7839e68eed5cd5e" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>isListening</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3d62ecfa317c0675b9c13cbf0ebc5476" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>lazyDelay</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1acc3074dbed3a3fcdde5f74b9323b5028" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>listen</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a7bef255747ed5e0769d07ab28977839a" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_bitTicks</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a89140539ed9783e5d450aa9943a3b048" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_buffer</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8d185914d3cb2a3700aa020579da73cc" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_dataBits</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a363ba60330c4b8d048711537906feaff" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_intTxEnabled</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae64a600fd41cb6cd5f0bac4544f9a476" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_invert</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a2271247b069deb1445818b902ed6e407" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_isrBuffer</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a9d225f3cd64d95782b2292cb20d5bcb0" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_isrBufferForEachDel</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a11946ced56c3f2a0dcf1e4027d4c277d" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_isrLastTick</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa831459319e1e84151dbe689b349a209" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_isrOverflow</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3bfdeb40c0bb29ac2091193a5a007b71" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_lastReadParity</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a65cd3ea20b770bf46dfa0cbc4404bffe" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_oneWire</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1abe0d3820f9fce9524c31f18453b4b5e4" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_overflow</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ac1141a973418f83e38c91ece5989aa2d" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_parityBuffer</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1afe01fa2823322dd1771e27fafac63781" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_parityInPos</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a786f6fd74bf32b173c58bff6095528c1" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_parityMode</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a913709ee79f536b8a96f000600c58009" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_parityOutPos</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a807237778980c39c4e0263e2e8ab368a" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_pduBits</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1adba81eed6cfee5f17821a568d2fbc187" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_periodDuration</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ad35e04cf75b29c60770bbed3f8b32820" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_periodStart</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a2a3a7664af3444482f6cb819581478e0" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxBitMask</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a0e61ee93fe99999a841c42c07e2384b0" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxCurByte</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1af7ac931a23a1aa3fec5211637adae3f2" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxCurParity</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ab368041cafc3f37c94b1c790c15e2473" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxEnabled</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa59a06d482fe3538efdf8bf8fe9d65b7" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxGPIOHasPullUp</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a683fac6b956132070b408b6f81868343" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxGPIOPullUpEnabled</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a19019130145ebe313cdde2c3fd820ff7" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxHandler</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a0d652cceba6902237b032133e84cd3b8" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxLastBit</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8cef550d98328e414a9ddf9c4d55435c" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxPin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aaf3092132433dd322127bacd156a3242" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxReg</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae0c4e53d8762a43d0c0525eca1f418d5" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_rxValid</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8421e29e256830bcc616da0ab90f7342" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_savedPS</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ac3cfa3f42cacd101a0c582d35d007f54" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_stopBits</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a0f83bc851d49504e282d3ec5a4fac0b0" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txBitMask</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a86c8732b11e6130da9776e76e5350ab3" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txEnablePin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a84c4a1cdd1af18b475a5f385b1731371" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txEnableValid</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a68d50758eb3a599e77da62284ee1146d" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txGPIOOpenDrain</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a6d28b1da3e3e35c604c871f5cb8b1f5b" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txPin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1afb45208de61f564b8d0511a831cbf9b3" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txReg</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa12b91f198d8d8693b20cf101da67daa" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>m_txValid</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a7efb7f04fc7376ba545583a3a07ead64" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>microsToTicks</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a5fa1ddae4f9ebe2d5ddf3f2d9b6da92a" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>onReceive</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a20313a7a9cc128ff220f1b67d0099472" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>onReceive</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1abc2c980be3cb41c7f28a8f6e9511f80c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>operator bool</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a32295a4b1a2a73c0167e34fbd7536f5c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>operator=</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8c11dd0db5c5cb4b0cc434464ec0f322" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>overflow</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3df9f659b6dc500fe137e561954b7293" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>parityEven</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aea8dfc8e16e3e3ac2c9ccfccccd0a820" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>parityOdd</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a6ae23983d1ad081162fadd0e8ec8b9ca" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>peek</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aaf39d1102f2e56b8c78d4b5d13322e5c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>perform_work</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a7fe71e45f3292be320934581f23915d2" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>preciseDelay</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ac0988a039765484eb92bf2ba5ba72462" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>read</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1adbb50d2b55b5aeaed0762bea66b41461" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>read</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8c086682749799e2cdf3ebaefc5e380c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>read</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a885ef20486d93417371dabe2a82da042" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>readBytes</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a061caadb2de199eae94186dc200579ff" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>readBytes</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a2a2cf142407b76ebb2dfafb4673a744a" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>readParity</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a4704db6ee7fc9055cd9dbe278fa9ac67" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>restoreInterrupts</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3acbfd78c145806129137048ab984c69" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>rxBitISR</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a4264f0ce10b2a0e02c0b5133ce8cc2d3" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>rxBits</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a0366035b028f9c974f986b7a381c2be9" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>rxBits</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a048c7bf9e3f64bc2efee0fc71c223073" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>rxBitSyncISR</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a36dfe50e7162d2aca0878b67d55ffc0e" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>setRxGPIOPinMode</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a04207b7be0df7051474caf15b035c0b2" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>setTransmitEnablePin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1afc2b4fe75f87e56cfeb4993dc4d9e737" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>setTxGPIOPinMode</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a48a1435f6912556d15962aa00b08894f" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>stopListening</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a5143049e43141b1859fd51f9d1501a22" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>ticks</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aeb9ac7b9f205f15edb0e9c0c34d48748" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>ticksToMicros</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a2842563f24c3eb6e653f5bfd1a9cba83" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>UARTBase</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa7993ab3033ac8051479b0f63a5ea10b" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>UARTBase</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a43efa32403cea679a7d38b26ec6e51c4" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>UARTBase</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aac67490eee1902cc4f2747bbbdc632da" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae48a1fddec0a831f830d6f904dfffa8f" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aad19b5b4d08ec4ebc5813e3286801f75" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a54ada866066e07b8f8ccd1f555852b32" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a5e24bb80cf5ae755846c59567be256a8" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a747681269533be3e3e7fc0e954cf6c82" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ad583bf9184ebf9dbd0e4ef2c497dd7d8" prot="private" virt="non-virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>writePeriod</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1acea90ea2a484277957b7d087d904cfe8" prot="public" virt="virtual"><scope>EspSoftwareSerial::UARTBase</scope><name>~UARTBase</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

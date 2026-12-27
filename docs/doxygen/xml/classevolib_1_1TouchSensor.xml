@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1TouchSensor" kind="class" language="C++" prot="public">
+    <compoundname>evolib::TouchSensor</compoundname>
+    <includes refid="EvoSensors_8h" local="no">EvoSensors.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1TouchSensor_1abc3ab0a3a7cfea86d55db4dce367501b" prot="private" static="no" mutable="no">
+        <type><ref refid="classEV3TouchSensor" kindref="compound">::EV3TouchSensor</ref></type>
+        <definition>::EV3TouchSensor evolib::TouchSensor::_sensor</definition>
+        <argsstring></argsstring>
+        <name>_sensor</name>
+        <qualifiedname>evolib::TouchSensor::_sensor</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="130" column="26" bodyfile="src/pybricks/EvoSensors.h" bodystart="130" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1TouchSensor_1a0518f5a8224464a6c214d3559057d937" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::TouchSensor::TouchSensor</definition>
+        <argsstring>(SensorPort port)</argsstring>
+        <name>TouchSensor</name>
+        <qualifiedname>evolib::TouchSensor::TouchSensor</qualifiedname>
+        <param>
+          <type>SensorPort</type>
+          <declname>port</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="126" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="126" bodyend="126"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1TouchSensor_1abe692ac7c41f4d2deabfc9cd7915e54a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::TouchSensor::pressed</definition>
+        <argsstring>()</argsstring>
+        <name>pressed</name>
+        <qualifiedname>evolib::TouchSensor::pressed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="127" column="14" bodyfile="src/pybricks/EvoSensors.h" bodystart="127" bodyend="127"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>EV3 touch sensor on a LEGO sensor port of the EVOX1. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoSensors.h" line="123" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="124" bodyend="131"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1TouchSensor_1abc3ab0a3a7cfea86d55db4dce367501b" prot="private" virt="non-virtual"><scope>evolib::TouchSensor</scope><name>_sensor</name></member>
+      <member refid="classevolib_1_1TouchSensor_1abe692ac7c41f4d2deabfc9cd7915e54a" prot="public" virt="non-virtual"><scope>evolib::TouchSensor</scope><name>pressed</name></member>
+      <member refid="classevolib_1_1TouchSensor_1a0518f5a8224464a6c214d3559057d937" prot="public" virt="non-virtual"><scope>evolib::TouchSensor</scope><name>TouchSensor</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

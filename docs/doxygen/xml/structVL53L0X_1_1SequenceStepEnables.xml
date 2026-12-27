@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structVL53L0X_1_1SequenceStepEnables" kind="struct" language="C++" prot="private">
+    <compoundname>VL53L0X::SequenceStepEnables</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepEnables_1a73017fa5a0dad87e49d12fe09186eef1" prot="public" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean VL53L0X::SequenceStepEnables::tcc</definition>
+        <argsstring></argsstring>
+        <name>tcc</name>
+        <qualifiedname>VL53L0X::SequenceStepEnables::tcc</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="145" column="15" bodyfile="src/helper/VL53L0X.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepEnables_1a032c7892d24077a1abd5b63221f07cdc" prot="public" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean VL53L0X::SequenceStepEnables::msrc</definition>
+        <argsstring></argsstring>
+        <name>msrc</name>
+        <qualifiedname>VL53L0X::SequenceStepEnables::msrc</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="145" column="19" bodyfile="src/helper/VL53L0X.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepEnables_1a70412b00a8b641b35582a92ae7cc0114" prot="public" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean VL53L0X::SequenceStepEnables::dss</definition>
+        <argsstring></argsstring>
+        <name>dss</name>
+        <qualifiedname>VL53L0X::SequenceStepEnables::dss</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="145" column="24" bodyfile="src/helper/VL53L0X.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepEnables_1a4e52dab45c18610c8a64c8a4a8d5e9f0" prot="public" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean VL53L0X::SequenceStepEnables::pre_range</definition>
+        <argsstring></argsstring>
+        <name>pre_range</name>
+        <qualifiedname>VL53L0X::SequenceStepEnables::pre_range</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="145" column="28" bodyfile="src/helper/VL53L0X.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structVL53L0X_1_1SequenceStepEnables_1a54ab70684c9b251dab92568908cf66da" prot="public" static="no" mutable="no">
+        <type>boolean</type>
+        <definition>boolean VL53L0X::SequenceStepEnables::final_range</definition>
+        <argsstring></argsstring>
+        <name>final_range</name>
+        <qualifiedname>VL53L0X::SequenceStepEnables::final_range</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/VL53L0X.h" line="145" column="38" bodyfile="src/helper/VL53L0X.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/VL53L0X.h" line="143" column="5" bodyfile="src/helper/VL53L0X.h" bodystart="144" bodyend="146"/>
+    <listofallmembers>
+      <member refid="structVL53L0X_1_1SequenceStepEnables_1a70412b00a8b641b35582a92ae7cc0114" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepEnables</scope><name>dss</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepEnables_1a54ab70684c9b251dab92568908cf66da" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepEnables</scope><name>final_range</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepEnables_1a032c7892d24077a1abd5b63221f07cdc" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepEnables</scope><name>msrc</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepEnables_1a4e52dab45c18610c8a64c8a4a8d5e9f0" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepEnables</scope><name>pre_range</name></member>
+      <member refid="structVL53L0X_1_1SequenceStepEnables_1a73017fa5a0dad87e49d12fe09186eef1" prot="public" virt="non-virtual"><scope>VL53L0X::SequenceStepEnables</scope><name>tcc</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -9,7 +9,10 @@
 .. doxygenfunction:: EvoServo::begin
    :project: API
 
-.. doxygenfunction:: EvoServo::EvoServo
+.. doxygenfunction:: EvoServo::EvoServo(EvoX1EV2 &, ServoChannel, ServoType)
+   :project: API
+
+.. doxygenfunction:: EvoServo::EvoServo(ServoChannel, ServoType)
    :project: API
 
 .. rubric:: Control Functions
@@ -25,3 +28,9 @@
 
 .. doxygenfunction:: EvoServo::setPWM
    :project: API
+
+.. note::
+
+   Since EvoLib 2.0.0 the 360 degree position of the grey GeekServo is
+   corrected: 360 now turns the full 360 degrees, so the same angle turns
+   slightly further than before.

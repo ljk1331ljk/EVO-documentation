@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1HubButtons" kind="class" language="C++" prot="public">
+    <compoundname>evolib::HubButtons</compoundname>
+    <includes refid="EvoHub_8h" local="no">EvoHub.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1HubButtons_1a82e5d852dce9cebad5f17108754ccc2a" prot="private" static="no" mutable="no">
+        <type>SelectedEvoController &amp;</type>
+        <definition>SelectedEvoController&amp; evolib::HubButtons::_board</definition>
+        <argsstring></argsstring>
+        <name>_board</name>
+        <qualifiedname>evolib::HubButtons::_board</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="124" column="31" bodyfile="src/pybricks/EvoHub.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1HubButtons_1a4928465cb7d6dc50eb600138e08af1c2" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::HubButtons::HubButtons</definition>
+        <argsstring>(SelectedEvoController &amp;board)</argsstring>
+        <name>HubButtons</name>
+        <qualifiedname>evolib::HubButtons::HubButtons</qualifiedname>
+        <param>
+          <type>SelectedEvoController &amp;</type>
+          <declname>board</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="117" column="18" bodyfile="src/pybricks/EvoHub.h" bodystart="117" bodyend="117"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1HubButtons_1a6733fe48edb0abda27deea2851e36b36" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="classevolib_1_1PressedButtons" kindref="compound">PressedButtons</ref></type>
+        <definition>PressedButtons evolib::HubButtons::pressed</definition>
+        <argsstring>()</argsstring>
+        <name>pressed</name>
+        <qualifiedname>evolib::HubButtons::pressed</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>All buttons that are pressed now, for example hub.buttons.pressed().contains(Button::LEFT). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="119" column="24"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1HubButtons_1a42f431261099b55fe44049e5bb2bab75" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool evolib::HubButtons::pressed</definition>
+        <argsstring>(Button::Name button)</argsstring>
+        <name>pressed</name>
+        <qualifiedname>evolib::HubButtons::pressed</qualifiedname>
+        <param>
+          <type>Button::Name</type>
+          <declname>button</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Whether this button is pressed now. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="121" column="14" bodyfile="src/pybricks/EvoHub.h" bodystart="121" bodyend="121"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The buttons on the board: LEFT, CENTER and RIGHT on the X1P and the <ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref>, CENTER on the X1E. There the button shares its pin with the light: reading it pauses the light. </para>
+    </detaileddescription>
+    <location file="src/pybricks/EvoHub.h" line="114" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="115" bodyend="125"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1HubButtons_1a82e5d852dce9cebad5f17108754ccc2a" prot="private" virt="non-virtual"><scope>evolib::HubButtons</scope><name>_board</name></member>
+      <member refid="classevolib_1_1HubButtons_1a4928465cb7d6dc50eb600138e08af1c2" prot="public" virt="non-virtual"><scope>evolib::HubButtons</scope><name>HubButtons</name></member>
+      <member refid="classevolib_1_1HubButtons_1a6733fe48edb0abda27deea2851e36b36" prot="public" virt="non-virtual"><scope>evolib::HubButtons</scope><name>pressed</name></member>
+      <member refid="classevolib_1_1HubButtons_1a42f431261099b55fe44049e5bb2bab75" prot="public" virt="non-virtual"><scope>evolib::HubButtons</scope><name>pressed</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

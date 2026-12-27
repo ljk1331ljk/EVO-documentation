@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dir_07cfafe99f21662d7a8d22a716a87b14" kind="dir">
+    <compoundname>src/helper/SoftwareSerial/ghostl</compoundname>
+    <innerfile refid="async__queue_8h">async_queue.h</innerfile>
+    <innerfile refid="cancellation__token_8h">cancellation_token.h</innerfile>
+    <innerfile refid="FastScheduler_8h">FastScheduler.h</innerfile>
+    <innerfile refid="generator_8h">generator.h</innerfile>
+    <innerfile refid="lfllist_8h">lfllist.h</innerfile>
+    <innerfile refid="lfllist__allocator_8h">lfllist_allocator.h</innerfile>
+    <innerfile refid="run__task_8h">run_task.h</innerfile>
+    <innerfile refid="task_8h">task.h</innerfile>
+    <innerfile refid="task__completion__source_8h">task_completion_source.h</innerfile>
+    <innerfile refid="when__all_8h">when_all.h</innerfile>
+    <innerfile refid="when__any_8h">when_any.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl/"/>
+  </compounddef>
+</doxygen>

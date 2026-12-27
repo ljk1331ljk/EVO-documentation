@@ -1,0 +1,416 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEvoServo" kind="class" language="C++" prot="public">
+    <compoundname>EvoServo</compoundname>
+    <includes refid="EvoServo_8h" local="no">EvoServo.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classEvoServo_1aede2ee26f642a5e821389343a91be009" prot="private" static="no" mutable="no">
+        <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> *</type>
+        <definition>EvoX1EV2* EvoServo::_board</definition>
+        <argsstring></argsstring>
+        <name>_board</name>
+        <qualifiedname>EvoServo::_board</qualifiedname>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="98" column="14" bodyfile="src/motors/EvoServo.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoServo_1a7b1ad83f4bc1fb4501ef8a4346d74303" prot="private" static="no" mutable="no">
+        <type>EvoPWMDriver &amp;</type>
+        <definition>EvoPWMDriver&amp; EvoServo::driver</definition>
+        <argsstring></argsstring>
+        <name>driver</name>
+        <qualifiedname>EvoServo::driver</qualifiedname>
+        <initializer>= EvoPWMDriver::getInstance()</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Reference to the singleton PWM driver </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="99" column="18" bodyfile="src/motors/EvoServo.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoServo_1a647da09971e9c3c425be5a355d08e622" prot="private" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t EvoServo::_servoChannel</definition>
+        <argsstring></argsstring>
+        <name>_servoChannel</name>
+        <qualifiedname>EvoServo::_servoChannel</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The assigned servo channel </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="100" column="13" bodyfile="src/motors/EvoServo.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoServo_1ae144b1d3803aba9dc69ed8e3daed0c4b" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoServo::_minPulse</definition>
+        <argsstring></argsstring>
+        <name>_minPulse</name>
+        <qualifiedname>EvoServo::_minPulse</qualifiedname>
+        <initializer>= 300</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Minimum pulse width </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="101" column="9" bodyfile="src/motors/EvoServo.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoServo_1a1602fe14b056d7c5cce11a3e6557914f" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoServo::_maxPulse</definition>
+        <argsstring></argsstring>
+        <name>_maxPulse</name>
+        <qualifiedname>EvoServo::_maxPulse</qualifiedname>
+        <initializer>= 1100</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Maximum pulse width </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="102" column="9" bodyfile="src/motors/EvoServo.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoServo_1a90816afbcd3e4a37386ba6b67067a4f9" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoServo::_minRange</definition>
+        <argsstring></argsstring>
+        <name>_minRange</name>
+        <qualifiedname>EvoServo::_minRange</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Minimum servo angle </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="103" column="9" bodyfile="src/motors/EvoServo.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoServo_1a39661c7e6c41777e963e0da5fa4c3326" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int EvoServo::_maxRange</definition>
+        <argsstring></argsstring>
+        <name>_maxRange</name>
+        <qualifiedname>EvoServo::_maxRange</qualifiedname>
+        <initializer>= 180</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Maximum servo angle </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="104" column="9" bodyfile="src/motors/EvoServo.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEvoServo_1ade9f29f1505ec7faa7ea3095f8434c2d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoServo::EvoServo</definition>
+        <argsstring>(ServoChannel servoChannel, ServoType servoType=Default)</argsstring>
+        <name>EvoServo</name>
+        <qualifiedname>EvoServo::EvoServo</qualifiedname>
+        <param>
+          <type><ref refid="EvoServo_8h_1a9c777541d4011132ebe5632c1eacb1f0" kindref="member">ServoChannel</ref></type>
+          <declname>servoChannel</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoServo_8h_1ad0662fc04fff667bd896f8d92bebb0f3" kindref="member">ServoType</ref></type>
+          <declname>servoType</declname>
+          <defval>Default</defval>
+        </param>
+        <briefdescription>
+<para>Constructs an <ref refid="classEvoServo" kindref="compound">EvoServo</ref> object. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>servoChannel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The servo channel to use. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>servoType</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The type of servo motor (default is Default). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="56" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1a6ee58b2b068c51e3093ab2c967d5de0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>EvoServo::EvoServo</definition>
+        <argsstring>(EvoX1EV2 &amp;board, ServoChannel servoChannel, ServoType servoType=Default)</argsstring>
+        <name>EvoServo</name>
+        <qualifiedname>EvoServo::EvoServo</qualifiedname>
+        <param>
+          <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> &amp;</type>
+          <declname>board</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoServo_8h_1a9c777541d4011132ebe5632c1eacb1f0" kindref="member">ServoChannel</ref></type>
+          <declname>servoChannel</declname>
+        </param>
+        <param>
+          <type><ref refid="EvoServo_8h_1ad0662fc04fff667bd896f8d92bebb0f3" kindref="member">ServoType</ref></type>
+          <declname>servoType</declname>
+          <defval>Default</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>New board: SERVO1..SERVO4; <ref refid="classEvoServo_1abcb02311307ad74a549db785b0dfac66" kindref="member">setPulse()</ref> values are microseconds. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="58" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1abfa3fc316c34051d618c463b2d293753" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoServo::begin</definition>
+        <argsstring>()</argsstring>
+        <name>begin</name>
+        <qualifiedname>EvoServo::begin</qualifiedname>
+        <briefdescription>
+<para>Initializes the servo motor. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="63" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1abcb02311307ad74a549db785b0dfac66" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoServo::setPulse</definition>
+        <argsstring>(int minPulse, int maxPulse)</argsstring>
+        <name>setPulse</name>
+        <qualifiedname>EvoServo::setPulse</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>minPulse</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>maxPulse</declname>
+        </param>
+        <briefdescription>
+<para>Sets the pulse width range for the servo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>minPulse</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Minimum pulse width. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>maxPulse</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Maximum pulse width. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="70" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1a744a31b7a1c05849d034bc7992f5a0b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoServo::setRange</definition>
+        <argsstring>(int minRange, int maxRange)</argsstring>
+        <name>setRange</name>
+        <qualifiedname>EvoServo::setRange</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>minRange</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>maxRange</declname>
+        </param>
+        <briefdescription>
+<para>Sets the rotation range of the servo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>minRange</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Minimum angle (in degrees). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>maxRange</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Maximum angle (in degrees). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="77" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1a9489eda55822fb7a531ecbaf7bc72b64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoServo::write</definition>
+        <argsstring>(int position)</argsstring>
+        <name>write</name>
+        <qualifiedname>EvoServo::write</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>position</declname>
+        </param>
+        <briefdescription>
+<para>Moves the servo to a specific position. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>position</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Target position (in degrees). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="83" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1af3f2d787ed0d1782ba657bea95652e35" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool EvoServo::writeMicroseconds</definition>
+        <argsstring>(int microseconds)</argsstring>
+        <name>writeMicroseconds</name>
+        <qualifiedname>EvoServo::writeMicroseconds</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>microseconds</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Command a 500..2700 microsecond pulse. Returns false for unsupported values/channels. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="86" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1a1488cd5d4a906e42ae4afe88a0ec9b99" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoServo::detach</definition>
+        <argsstring>()</argsstring>
+        <name>detach</name>
+        <qualifiedname>EvoServo::detach</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para><ref refid="structStop" kindref="compound">Stop</ref> pulses on this channel. Other attached servos keep their signals. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="88" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoServo_1a2701bf2c49ea2aa3c1d493841a674996" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void EvoServo::setPWM</definition>
+        <argsstring>(int on, int off)</argsstring>
+        <name>setPWM</name>
+        <qualifiedname>EvoServo::setPWM</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>on</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>off</declname>
+        </param>
+        <briefdescription>
+<para>Sets the PWM signal for the servo. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>on</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Start time of the pulse. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>off</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>End time of the pulse. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoServo.h" line="95" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Class to control a servo motor using the EvoPWMDriver. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/motors/EvoServo.h" line="47" column="1" bodyfile="src/motors/EvoServo.h" bodystart="48" bodyend="105"/>
+    <listofallmembers>
+      <member refid="classEvoServo_1aede2ee26f642a5e821389343a91be009" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>_board</name></member>
+      <member refid="classEvoServo_1a1602fe14b056d7c5cce11a3e6557914f" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>_maxPulse</name></member>
+      <member refid="classEvoServo_1a39661c7e6c41777e963e0da5fa4c3326" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>_maxRange</name></member>
+      <member refid="classEvoServo_1ae144b1d3803aba9dc69ed8e3daed0c4b" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>_minPulse</name></member>
+      <member refid="classEvoServo_1a90816afbcd3e4a37386ba6b67067a4f9" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>_minRange</name></member>
+      <member refid="classEvoServo_1a647da09971e9c3c425be5a355d08e622" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>_servoChannel</name></member>
+      <member refid="classEvoServo_1abfa3fc316c34051d618c463b2d293753" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>begin</name></member>
+      <member refid="classEvoServo_1a1488cd5d4a906e42ae4afe88a0ec9b99" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>detach</name></member>
+      <member refid="classEvoServo_1a7b1ad83f4bc1fb4501ef8a4346d74303" prot="private" virt="non-virtual"><scope>EvoServo</scope><name>driver</name></member>
+      <member refid="classEvoServo_1ade9f29f1505ec7faa7ea3095f8434c2d" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>EvoServo</name></member>
+      <member refid="classEvoServo_1a6ee58b2b068c51e3093ab2c967d5de0e" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>EvoServo</name></member>
+      <member refid="classEvoServo_1abcb02311307ad74a549db785b0dfac66" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>setPulse</name></member>
+      <member refid="classEvoServo_1a2701bf2c49ea2aa3c1d493841a674996" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>setPWM</name></member>
+      <member refid="classEvoServo_1a744a31b7a1c05849d034bc7992f5a0b4" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>setRange</name></member>
+      <member refid="classEvoServo_1a9489eda55822fb7a531ecbaf7bc72b64" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>write</name></member>
+      <member refid="classEvoServo_1af3f2d787ed0d1782ba657bea95652e35" prot="public" virt="non-virtual"><scope>EvoServo</scope><name>writeMicroseconds</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

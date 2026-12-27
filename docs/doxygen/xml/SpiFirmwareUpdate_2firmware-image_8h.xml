@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="SpiFirmwareUpdate_2firmware-image_8h" kind="file" language="C++">
+    <compoundname>firmware-image.h</compoundname>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="SpiFirmwareUpdate_2firmware-image_8h_1af522d12edb6db8d266eebbd1a80fefba" prot="public" static="no">
+        <name>EVO_UPDATE_SIZE</name>
+        <initializer>14336u</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h" line="2" column="10" bodyfile="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h" bodystart="2" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="SpiFirmwareUpdate_2firmware-image_8h_1a231438121fe1483eca01a0d265be4ce1" prot="public" static="no">
+        <name>EVO_UPDATE_CRC</name>
+        <initializer>0x3b33d21bu</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h" line="3" column="9" bodyfile="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h" bodystart="3" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="SpiFirmwareUpdate_2firmware-image_8h_1ae61de50db6a1f5d5a535d854dd91f0f4" prot="public" static="no">
+        <name>EVO_UPDATE_VERSION</name>
+        <initializer>0x00010003u</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h" line="4" column="9" bodyfile="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h" bodystart="4" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_UPDATE_SIZE<sp/>14336u</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_UPDATE_CRC<sp/>0x3b33d21bu</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_UPDATE_VERSION<sp/>0x00010003u</highlight></codeline>
+    </programlisting>
+    <location file="examples/EvoX1EV2/SpiFirmwareUpdate/firmware-image.h"/>
+  </compounddef>
+</doxygen>

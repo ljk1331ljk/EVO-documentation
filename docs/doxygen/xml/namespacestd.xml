@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="namespacestd" kind="namespace" language="C++">
+    <compoundname>std</compoundname>
+    <innerclass refid="structstd_1_1array" prot="public">std::array</innerclass>
+    <innerclass refid="classstd_1_1atomic" prot="public">std::atomic</innerclass>
+    <innerclass refid="structstd_1_1identity" prot="public">std::identity</innerclass>
+    <innerclass refid="classstd_1_1unique__ptr" prot="public">std::unique_ptr</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="ghostl_8h_1ab4f8c60de95c10793a8e3e27fcb800d9" prot="public" static="no" strong="no">
+        <type></type>
+        <name>memory_order</name>
+        <qualifiedname>std::memory_order</qualifiedname>
+        <enumvalue id="ghostl_8h_1ab4f8c60de95c10793a8e3e27fcb800d9a0b64c8ee639be9a1003a33b0f46f26a8" prot="public">
+          <name>memory_order_relaxed</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ghostl_8h_1ab4f8c60de95c10793a8e3e27fcb800d9a3a421c29d868caf6b2ac9895eb8ddddc" prot="public">
+          <name>memory_order_acquire</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ghostl_8h_1ab4f8c60de95c10793a8e3e27fcb800d9a235e521b22d3e6a6ab51207a9aeca64f" prot="public">
+          <name>memory_order_release</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ghostl_8h_1ab4f8c60de95c10793a8e3e27fcb800d9aa4d7ca6eba510b1c5388effb406b9f25" prot="public">
+          <name>memory_order_seq_cst</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="35" column="5" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="35" bodyend="40"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="ghostl_8h_1ae2a064461118d404041c13e66a930220" prot="public" static="no">
+        <type>enum std::memory_order</type>
+        <definition>typedef enum std::memory_order std::memory_order</definition>
+        <argsstring></argsstring>
+        <name>memory_order</name>
+        <qualifiedname>std::memory_order</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="40" column="18"/>
+      </memberdef>
+      <memberdef kind="typedef" id="ghostl_8h_1a91fd0ef6c51e73d9daed224956877baf" prot="public" static="no">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>T *</type>
+        <definition>using std::function = typedef T*</definition>
+        <argsstring></argsstring>
+        <name>function</name>
+        <qualifiedname>std::function</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="107" column="18" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="ghostl_8h_1a3b77ddce6fb5d2c9de08f0d112a8337e" prot="public" static="no">
+        <type>decltype(nullptr)</type>
+        <definition>using std::nullptr_t = typedef decltype(nullptr)</definition>
+        <argsstring></argsstring>
+        <name>nullptr_t</name>
+        <qualifiedname>std::nullptr_t</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="108" column="5" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="ghostl_8h_1a4991d59c09ce15f1ba2e227f8621ba13" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void std::atomic_thread_fence</definition>
+        <argsstring>(std::memory_order order) noexcept</argsstring>
+        <name>atomic_thread_fence</name>
+        <qualifiedname>std::atomic_thread_fence</qualifiedname>
+        <param>
+          <type>std::memory_order</type>
+          <declname>order</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="75" column="17" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="75" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="function" id="ghostl_8h_1a6f2a78fff27f2ee1b24653b401e903ee" prot="public" static="no" const="no" explicit="no" inline="no" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>T &amp;&amp;</type>
+        <definition>T &amp;&amp; std::move</definition>
+        <argsstring>(T &amp;t) noexcept</argsstring>
+        <name>move</name>
+        <qualifiedname>std::move</qualifiedname>
+        <param>
+          <type>T &amp;</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="77" column="20" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="77" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="ghostl_8h_1abeb7d99782d0ae5a81a33650f8ea3c27" prot="public" static="no" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>T &amp;&amp;</type>
+        <definition>T &amp;&amp; std::forward</definition>
+        <argsstring>(typename identity&lt; T &gt;::type &amp;t) noexcept</argsstring>
+        <name>forward</name>
+        <qualifiedname>std::forward</qualifiedname>
+        <param>
+          <type>typename identity&lt; T &gt;::type &amp;</type>
+          <declname>t</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/ghostl.h" line="116" column="14" bodyfile="src/helper/SoftwareSerial/ghostl.h" bodystart="116" bodyend="119"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/SoftwareSerial/ghostl.h" line="32" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,733 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="EvoMotor_8h" kind="file" language="C++">
+    <compoundname>EvoMotor.h</compoundname>
+    <includes refid="EvoPWMDriver_8h" local="yes">../helper/EvoPWMDriver.h</includes>
+    <includes refid="SelectedController_8h" local="yes">../controllers/SelectedController.h</includes>
+    <includes refid="ESP32Encoder_8h" local="yes">../helper/ESP32Encoder/ESP32Encoder.h</includes>
+    <includes local="no">freertos/FreeRTOS.h</includes>
+    <includes local="no">freertos/task.h</includes>
+    <includes refid="EvoX1EV2_8h" local="yes">../EvoX1EV2.h</includes>
+    <includes refid="EvoParameters_8h" local="yes">../pybricks/EvoParameters.h</includes>
+    <includes refid="EvoMotorProfile_8h" local="yes">EvoMotorProfile.h</includes>
+    <includedby refid="Evo_8h" local="yes">src/Evo.h</includedby>
+    <includedby refid="EvoMotion_8h" local="yes">src/robotics/EvoMotion.h</includedby>
+    <includedby refid="EvoMotorPair_8h" local="yes">src/robotics/EvoMotorPair.h</includedby>
+    <includedby refid="EvoTrace_8h" local="yes">src/robotics/EvoTrace.h</includedby>
+    <incdepgraph>
+      <node id="21">
+        <label>../EvoX1EV2.h</label>
+        <link refid="EvoX1EV2_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>BoardChoice.h</label>
+        <link refid="BoardChoice_8h_source"/>
+      </node>
+      <node id="7">
+        <label>ControllerDefinition.h</label>
+        <link refid="ControllerDefinition_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>EvoController.h</label>
+        <link refid="EvoController_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>EvoX1E.h</label>
+        <link refid="EvoX1E_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>EvoX1P.h</label>
+        <link refid="EvoX1P_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>../controllers/SelectedController.h</label>
+        <link refid="SelectedController_8h_source"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>Adafruit_I2CDevice.h</label>
+        <link refid="Adafruit__I2CDevice_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>../helper/AdafruitSensors/Adafruit_PWMServoDriver.h</label>
+        <link refid="Adafruit__PWMServoDriver_8h"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>../helper/ESP32Encoder/ESP32Encoder.h</label>
+        <link refid="ESP32Encoder_8h_source"/>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>../helper/EvoBoardDisplay.h</label>
+        <link refid="EvoBoardDisplay_8h_source"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>EvoI2CDevice.h</label>
+        <link refid="EvoI2CDevice_8h_source"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>../helper/EvoPWMDriver.h</label>
+        <link refid="EvoPWMDriver_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>helper/EvoX1EV2Protocol.h</label>
+        <link refid="EvoX1EV2Protocol_8h_source"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>helper/Tones.h</label>
+        <link refid="Tones_8h_source"/>
+      </node>
+      <node id="12">
+        <label>U8g2/U8g2lib.h</label>
+        <link refid="U8g2lib_8h_source"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>U8x8lib.h</label>
+        <link refid="U8x8lib_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>clib/u8g2.h</label>
+        <link refid="u8g2_8h_source"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>clib/u8x8.h</label>
+        <link refid="u8x8_8h_source"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>EvoMotorProfile.h</label>
+        <link refid="EvoMotorProfile_8h"/>
+      </node>
+      <node id="34">
+        <label>../pybricks/EvoParameters.h</label>
+        <link refid="EvoParameters_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>Arduino.h</label>
+      </node>
+      <node id="22">
+        <label>SPI.h</label>
+      </node>
+      <node id="3">
+        <label>Wire.h</label>
+      </node>
+      <node id="30">
+        <label>driver/gpio.h</label>
+      </node>
+      <node id="31">
+        <label>driver/pcnt.h</label>
+      </node>
+      <node id="24">
+        <label>freertos/FreeRTOS.h</label>
+      </node>
+      <node id="33">
+        <label>freertos/portable.h</label>
+      </node>
+      <node id="25">
+        <label>freertos/semphr.h</label>
+      </node>
+      <node id="32">
+        <label>freertos/task.h</label>
+      </node>
+      <node id="18">
+        <label>limits.h</label>
+      </node>
+      <node id="16">
+        <label>stdarg.h</label>
+      </node>
+      <node id="17">
+        <label>stddef.h</label>
+      </node>
+      <node id="15">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>src/EVOX1.h</label>
+        <link refid="EVOX1_8h_source"/>
+      </node>
+      <node id="2">
+        <label>src/Evo.h</label>
+        <link refid="Evo_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>src/motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>src/pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>src/robotics/EvoMotion.h</label>
+        <link refid="EvoMotion_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>src/robotics/EvoMotorPair.h</label>
+        <link refid="EvoMotorPair_8h_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>src/robotics/EvoTrace.h</label>
+        <link refid="EvoTrace_8h_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structMotorPins" prot="public">MotorPins</innerclass>
+    <innerclass refid="structStop" prot="public">Stop</innerclass>
+    <innerclass refid="classEvoMotor" prot="public">EvoMotor</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3" prot="public" static="no" strong="no">
+        <type></type>
+        <name>MotorType</name>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a53a00f62d33156cf1939616942f3fde7" prot="public">
+          <name>GENERICWITHENCODER</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Generic motor with encoder </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3afe1af200edf0aacfb7b9721ef1d31229" prot="public">
+          <name>GENERICWITHOUTENCODER</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Generic motor without encoder </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3aa205c6489713024afeff4c9b317cc7e3" prot="public">
+          <name>EV3LargeMotor</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>EV3 Large Motor </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a3390414988bdc309762d948223485fa6" prot="public">
+          <name>EV3MediumMotor</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>EV3 Medium Motor </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3aeeadb54321e160838668b4a256731429" prot="public">
+          <name>GeekServoDCMotor</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GeekServo DC Motor </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a43cdb2d55e6a45c9b81a158a81d507bd" prot="public">
+          <name>ITERMK495</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>ITERMotor 495rpm </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3ace01d313f769400b4a1111c2ddacfa32" prot="public">
+          <name>ITERMK330</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>ITERMotor 330rpm </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a8b9852713a6944719756c6523a020673" prot="public">
+          <name>ITERMK195</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>ITERMotor 195rpm </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a11f738d220b218d14f372e7f83fb59f3" prot="public">
+          <name>EVOMotor300</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>EVO Motor 300 </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3ad57989a4121060bce339670d1b5b8f7b" prot="public">
+          <name>EVOMotor100</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>EVO Motor 100 </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3acdf7d1f8d17af59753b15aa556450add" prot="public">
+          <name>EVOMotor200</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>EVO Motor 200 </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Enumeration of different motor types supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotor.h" line="35" column="1" bodyfile="src/motors/EvoMotor.h" bodystart="36" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="enum" id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" prot="public" static="no" strong="no">
+        <type></type>
+        <name>MotorPort</name>
+        <enumvalue id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493a9808b46e2d406a1e70ebb182678eb396" prot="public">
+          <name>M1</name>
+          <initializer>= 8</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493a64b65340d5db828a81335b08a87346ca" prot="public">
+          <name>M2</name>
+          <initializer>= 10</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493a3a20456b77b5a99695ff09fcede047a4" prot="public">
+          <name>M3</name>
+          <initializer>= 12</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493aee2d528d4709f2b27aecc22948517d8b" prot="public">
+          <name>M4</name>
+          <initializer>= 14</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493a143e24f959b490325e0f239db0a42064" prot="public">
+          <name>M5</name>
+          <initializer>= 16</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1ab699736bb74479e355616050ebf95493a0ec7b9021e1caa50904888afd0dd5ec0" prot="public">
+          <name>M6</name>
+          <initializer>= 18</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Enumeration of available motor ports. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotor.h" line="54" column="1" bodyfile="src/motors/EvoMotor.h" bodystart="55" bodyend="62"/>
+      </memberdef>
+      <memberdef kind="enum" id="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>MotorStop</name>
+        <enumvalue id="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" prot="public">
+          <name>BRAKE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Motor is braking </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fae509e364ab4c8f25b108b70b0840b142" prot="public">
+          <name>COAST</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Motor is coasting </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" prot="public">
+          <name>HOLD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Motor is holding position </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Enumeration of motor states. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/motors/EvoMotor.h" line="68" column="1" bodyfile="src/motors/EvoMotor.h" bodystart="69" bodyend="73"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Class for controlling various types of motors with encoders using the EvoPWMDriver. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EVOMOTOR_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVOMOTOR_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../helper/EvoPWMDriver.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../controllers/SelectedController.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../helper/ESP32Encoder/ESP32Encoder.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;freertos/FreeRTOS.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;freertos/task.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../EvoX1EV2.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../pybricks/EvoParameters.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoMotorProfile_8h" kindref="compound">EvoMotorProfile.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">EvoMotionGroup;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="structMotorPins" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structMotorPins" kindref="compound">MotorPins</ref></highlight></codeline>
+<codeline lineno="24"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="25" refid="structMotorPins_1a02d4987a094466c28422be18bf7144b1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structMotorPins_1a02d4987a094466c28422be18bf7144b1" kindref="member">power1</ref>;<sp/></highlight></codeline>
+<codeline lineno="26" refid="structMotorPins_1a8c6d406240da77475781efc2d7055919" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structMotorPins_1a8c6d406240da77475781efc2d7055919" kindref="member">power2</ref>;<sp/></highlight></codeline>
+<codeline lineno="27" refid="structMotorPins_1a4cdd3158b3158006e55889173d95c0c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structMotorPins_1a4cdd3158b3158006e55889173d95c0c8" kindref="member">tach1</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="28" refid="structMotorPins_1ade81ff1dd75fda87f5b431acb4a8de02" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structMotorPins_1ade81ff1dd75fda87f5b431acb4a8de02" kindref="member">tach2</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="29"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3" kindref="member">MotorType</ref></highlight></codeline>
+<codeline lineno="36"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="37" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a53a00f62d33156cf1939616942f3fde7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a53a00f62d33156cf1939616942f3fde7" kindref="member">GENERICWITHENCODER</ref>,<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="38" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3afe1af200edf0aacfb7b9721ef1d31229" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3afe1af200edf0aacfb7b9721ef1d31229" kindref="member">GENERICWITHOUTENCODER</ref>,<sp/></highlight></codeline>
+<codeline lineno="39" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3aa205c6489713024afeff4c9b317cc7e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3aa205c6489713024afeff4c9b317cc7e3" kindref="member">EV3LargeMotor</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a3390414988bdc309762d948223485fa6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a3390414988bdc309762d948223485fa6" kindref="member">EV3MediumMotor</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="41" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3aeeadb54321e160838668b4a256731429" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3aeeadb54321e160838668b4a256731429" kindref="member">GeekServoDCMotor</ref>,<sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="42" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a43cdb2d55e6a45c9b81a158a81d507bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a43cdb2d55e6a45c9b81a158a81d507bd" kindref="member">ITERMK495</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="43" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3ace01d313f769400b4a1111c2ddacfa32" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3ace01d313f769400b4a1111c2ddacfa32" kindref="member">ITERMK330</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="44" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a8b9852713a6944719756c6523a020673" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a8b9852713a6944719756c6523a020673" kindref="member">ITERMK195</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="45" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a11f738d220b218d14f372e7f83fb59f3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a11f738d220b218d14f372e7f83fb59f3" kindref="member">EVOMotor300</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="46" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3ad57989a4121060bce339670d1b5b8f7b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3ad57989a4121060bce339670d1b5b8f7b" kindref="member">EVOMotor100</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3acdf7d1f8d17af59753b15aa556450add" kindref="member">EVOMotor200</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="48" refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3acdf7d1f8d17af59753b15aa556450add" refkind="member"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" kindref="member">MotorPort</ref></highlight></codeline>
+<codeline lineno="55"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>M1<sp/>=<sp/>8,</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>M2<sp/>=<sp/>10,</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>M3<sp/>=<sp/>12,</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>M4<sp/>=<sp/>14,</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/>M5<sp/>=<sp/>16,<sp/></highlight><highlight class="comment">//<sp/>EvoX1EV2<sp/>only</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/>M6<sp/>=<sp/>18<sp/><sp/></highlight><highlight class="comment">//<sp/>EvoX1EV2<sp/>only</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="70" refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">BRAKE</ref>,<sp/></highlight></codeline>
+<codeline lineno="71" refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fae509e364ab4c8f25b108b70b0840b142" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fae509e364ab4c8f25b108b70b0840b142" kindref="member">COAST</ref>,<sp/></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="73" refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" refkind="member"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="structStop" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structStop" kindref="compound">Stop</ref></highlight></codeline>
+<codeline lineno="77"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>COAST<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fae509e364ab4c8f25b108b70b0840b142" kindref="member">MotorStop::COAST</ref>,<sp/>BRAKE<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">MotorStop::BRAKE</ref>,<sp/>HOLD<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">MotorStop::HOLD</ref>;</highlight></codeline>
+<codeline lineno="79"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="classEvoMotor" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classEvoMotor" kindref="compound">EvoMotor</ref></highlight></codeline>
+<codeline lineno="93"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">friend</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal">EvoMotionGroup;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">friend</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classEvoMotorPair" kindref="compound">EvoMotorPair</ref>;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>runMode</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>NONE,</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>TIME,</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>COUNT,</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ANGLE,</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>TARGET,</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>STALLED,</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HOLDPOS,</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/>_runMode<sp/>=<sp/>runMode::NONE;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3" kindref="member">MotorType</ref><sp/>_motorType;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" kindref="member">MotorPort</ref><sp/>_motorPort;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structMotorPins" kindref="compound">MotorPins</ref><sp/>_motorPins{};</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref><sp/>*_board<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>_remotePort<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_remoteEncoderFlip<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/>_remoteOffset<sp/>=<sp/>0,<sp/>_remoteLastCount<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_maxSpd,<sp/>_minSpd;</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_motorFlip,<sp/>_encoderAvailable;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_countPerRevolution;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Motor<sp/>runtime<sp/>parameters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>_motorState<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fae509e364ab4c8f25b108b70b0840b142" kindref="member">COAST</ref>,<sp/>_motorStopBehaviour<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa8b23c50cc938e0b366df8d8eeeb1bf9f" kindref="member">BRAKE</ref>;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>_holdPower<sp/>=<sp/>2000;</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_stallThreshold<sp/>=<sp/>360;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_targetValue,<sp/>_targetSpeed,<sp/>_targetThen,<sp/>_targetEncoder<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_measuredSpeed<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_kp<sp/>=<sp/>2000,<sp/>_kd<sp/>=<sp/>5000;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>ESP32Encoder<sp/>encoder;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>EvoPWMDriver<sp/>&amp;driver<sp/>=<sp/>EvoPWMDriver::getInstance();</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>TaskHandle_t<sp/>motorTaskHandle<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>motorTaskSuspended<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>pauseMotorTask();</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>resumeMotorTask();</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>motorControlTask(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*parameter);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>motorSpeedTask(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*parameter);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>move(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Speed-controlled<sp/>moves,<sp/>see<sp/>EvoMotorMoves.cpp.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>EvoMotionGroup<sp/>*_group<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_gear<sp/>=<sp/>1,<sp/>_maxSpeed<sp/>=<sp/>5000;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref><sp/>_acceleration<sp/>=<sp/>2000;</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>EvoMotionGroup<sp/>&amp;group();</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>controlled();</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>haltControlled(<ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>how);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>mmPerDegree()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>groupOffset()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>setParameters(<ref refid="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" kindref="member">MotorPort</ref><sp/>motorPort,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>motorFlip,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>maxSpd,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>minSpd,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>kp,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>kd,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>encoderAvailable,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>countPerRevolution<sp/>=<sp/>0);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="159" refid="classEvoMotor_1ab4144aab7c6c12565cdebac96391f1d3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoMotor_1ab4144aab7c6c12565cdebac96391f1d3" kindref="member">EvoMotor</ref>(<ref refid="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" kindref="member">MotorPort</ref><sp/>motorPort,<sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3" kindref="member">MotorType</ref><sp/>motorType<sp/>=<sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a53a00f62d33156cf1939616942f3fde7" kindref="member">GENERICWITHENCODER</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>motorFlip<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>gearRatio<sp/>=<sp/>1);</highlight></codeline>
+<codeline lineno="161" refid="classEvoMotor_1aa5ca86f95a085ba49698642c5850cdd1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoMotor_1aa5ca86f95a085ba49698642c5850cdd1" kindref="member">EvoMotor</ref>(<ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref><sp/>&amp;board,<sp/><ref refid="EvoMotor_8h_1ab699736bb74479e355616050ebf95493" kindref="member">MotorPort</ref><sp/>motorPort,<sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3" kindref="member">MotorType</ref><sp/>motorType<sp/>=<sp/><ref refid="EvoMotor_8h_1a3f29f8952bca737db7bc832cd0a6d6f3a53a00f62d33156cf1939616942f3fde7" kindref="member">GENERICWITHENCODER</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>motorFlip<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167" refid="classEvoMotor_1a3bce08ea89742606c81582851c389ab8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a3bce08ea89742606c81582851c389ab8" kindref="member">begin</ref>();</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="classEvoMotor_1a9fa8b158812910747a764639a6134113" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a9fa8b158812910747a764639a6134113" kindref="member">flipEncoderDirection</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>flip);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180" refid="classEvoMotor_1abc8d2428917b40c1420706b4f0162232" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1abc8d2428917b40c1420706b4f0162232" kindref="member">setSpeedLimit</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>maxSpd,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>minSpd);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187" refid="classEvoMotor_1aafbf01e74f7d4bf03c1c7615cf9b8c95" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1aafbf01e74f7d4bf03c1c7615cf9b8c95" kindref="member">getSpeedLimit</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*maxSpd,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*minSpd);</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192" refid="classEvoMotor_1abbcad00bdaf3275b0164ecfa13ad966e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1abbcad00bdaf3275b0164ecfa13ad966e" kindref="member">setEncoderAvailable</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>avail);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="198" refid="classEvoMotor_1a944778da0033279bceb0026902577345" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a944778da0033279bceb0026902577345" kindref="member">isEncoderAvailable</ref>();</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203" refid="classEvoMotor_1a5b2f286924597207a538ee522cbdda4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5b2f286924597207a538ee522cbdda4a" kindref="member">setCountPerRevolution</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>countPerRevolution);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="classEvoMotor_1ab2e17c576940847b38a02c923859d3cb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ab2e17c576940847b38a02c923859d3cb" kindref="member">getCountPerRevolution</ref>();</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214" refid="classEvoMotor_1a81a3f806b55458d700aafc6c5d5f21d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a81a3f806b55458d700aafc6c5d5f21d4" kindref="member">setCount</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>count);</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"></highlight></codeline>
+<codeline lineno="220" refid="classEvoMotor_1ad3859f851356b2e878408fc06c036a70" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ad3859f851356b2e878408fc06c036a70" kindref="member">getCount</ref>();</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225" refid="classEvoMotor_1ae16e2596364e4322edf40e9cda5a768a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ae16e2596364e4322edf40e9cda5a768a" kindref="member">resetCount</ref>();</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="230" refid="classEvoMotor_1a49a24183c8f1684114e246e2b797ebb1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a49a24183c8f1684114e246e2b797ebb1" kindref="member">setAngle</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>degrees);</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="236" refid="classEvoMotor_1a28faa613ee6d55bc6d06f40a7c669125" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a28faa613ee6d55bc6d06f40a7c669125" kindref="member">getAngle</ref>();</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"></highlight></codeline>
+<codeline lineno="241" refid="classEvoMotor_1a47281b8e341fb6349fffbae7ebcebe90" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a47281b8e341fb6349fffbae7ebcebe90" kindref="member">resetAngle</ref>();</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247" refid="classEvoMotor_1a5eb90564a2077ec6938a2dbe9739b03d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5eb90564a2077ec6938a2dbe9739b03d" kindref="member">isStalled</ref>();</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252" refid="classEvoMotor_1aa49f3e7a159936f700e3623ee987da7f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1aa49f3e7a159936f700e3623ee987da7f" kindref="member">setStallThreshold</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>threshold);</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257" refid="classEvoMotor_1adf9244197dd011acb9251f255e575109" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1adf9244197dd011acb9251f255e575109" kindref="member">setStopBehaviour</ref>(<ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>motorStopState);</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="262" refid="classEvoMotor_1ad32a14a56a1d3c463cd0dd0db3de378b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ad32a14a56a1d3c463cd0dd0db3de378b" kindref="member">stop</ref>();</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267" refid="classEvoMotor_1a6edf0927edb7c319bc31f6e2620beb40" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a6edf0927edb7c319bc31f6e2620beb40" kindref="member">hold</ref>();</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight></codeline>
+<codeline lineno="273" refid="classEvoMotor_1a1765a3289194334dae18e6c247153024" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a1765a3289194334dae18e6c247153024" kindref="member">setHoldPower</ref>(uint16_t<sp/>power);</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight></codeline>
+<codeline lineno="278" refid="classEvoMotor_1ab4c99fbfbe3a027d2d6e4c692e7da077" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ab4c99fbfbe3a027d2d6e4c692e7da077" kindref="member">coast</ref>();</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight></codeline>
+<codeline lineno="283" refid="classEvoMotor_1a1d9542d3a6ee558e0fcd5705ec4ad90c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a1d9542d3a6ee558e0fcd5705ec4ad90c" kindref="member">brake</ref>();</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight></codeline>
+<codeline lineno="289" refid="classEvoMotor_1a580820b3328cbaa82acda794427ae279" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a580820b3328cbaa82acda794427ae279" kindref="member">run</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>);</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="297" refid="classEvoMotor_1a1995987be4d479325904f1aca2b8f581" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a1995987be4d479325904f1aca2b8f581" kindref="member">runCount</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>count,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>blocking<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight></codeline>
+<codeline lineno="305" refid="classEvoMotor_1a986a8cc81c95b6bdfa4b530dee27c8ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a986a8cc81c95b6bdfa4b530dee27c8ee" kindref="member">runAngle</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>degrees,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>blocking<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"></highlight></codeline>
+<codeline lineno="313" refid="classEvoMotor_1af17bf5cc456bdde4da82bac1b184a259" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1af17bf5cc456bdde4da82bac1b184a259" kindref="member">runTime</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>timeMS,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>blocking<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight></codeline>
+<codeline lineno="322" refid="classEvoMotor_1adf49cff95e155537fc66c859f583ebf3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1adf49cff95e155537fc66c859f583ebf3" kindref="member">runTarget</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a8253e0ad8a70110eacec23d615493ff7" kindref="member">angle</ref>,<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>then<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">MotorStop::HOLD</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>blocking<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="323"><highlight class="normal"></highlight></codeline>
+<codeline lineno="329" refid="classEvoMotor_1ae7631696972fa1f46e6867b783b1f8dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ae7631696972fa1f46e6867b783b1f8dc" kindref="member">setTargetPD</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>kp,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>kd);</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"></highlight></codeline>
+<codeline lineno="336" refid="classEvoMotor_1afb115b5a2d484ff07dff67f0b60955dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1afb115b5a2d484ff07dff67f0b60955dc" kindref="member">getTargetPD</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*kp,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*kd);</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight></codeline>
+<codeline lineno="343" refid="classEvoMotor_1a62ccc4393b54d91717677acb0887cb7c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a62ccc4393b54d91717677acb0887cb7c" kindref="member">runUntilStalled</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>blocking<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="344"><highlight class="normal"></highlight></codeline>
+<codeline lineno="349" refid="classEvoMotor_1a1f29bf3fb57e9e7b8b9c36aaa6c3d453" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a1f29bf3fb57e9e7b8b9c36aaa6c3d453" kindref="member">getSpeed</ref>();</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"></highlight></codeline>
+<codeline lineno="351"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>----<sp/>Functions<sp/>in<sp/>degrees<sp/>and<sp/>degrees<sp/>per<sp/>second,<sp/>like<sp/>Pybricks<sp/>----</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="352"><highlight class="normal"></highlight></codeline>
+<codeline lineno="354" refid="classEvoMotor_1a8253e0ad8a70110eacec23d615493ff7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a8253e0ad8a70110eacec23d615493ff7" kindref="member">angle</ref>();</highlight></codeline>
+<codeline lineno="356" refid="classEvoMotor_1a0b49f4c9a3ffa6cc593ef0749a23dc11" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a0b49f4c9a3ffa6cc593ef0749a23dc11" kindref="member">reset_angle</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a8253e0ad8a70110eacec23d615493ff7" kindref="member">angle</ref><sp/>=<sp/>0);</highlight></codeline>
+<codeline lineno="358" refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>();</highlight></codeline>
+<codeline lineno="360" refid="classEvoMotor_1a5b442e95203de92c15a79f27a3171b01" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5b442e95203de92c15a79f27a3171b01" kindref="member">stalled</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="362" refid="classEvoMotor_1a241e883993d40e723ca8913dea1b676a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a241e883993d40e723ca8913dea1b676a" kindref="member">done</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"></highlight></codeline>
+<codeline lineno="365" refid="classEvoMotor_1aac42991bd4130c5b48d33318ff22f62d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1aac42991bd4130c5b48d33318ff22f62d" kindref="member">run_speed</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>);</highlight></codeline>
+<codeline lineno="367" refid="classEvoMotor_1aea92a8cfa42638fcbbe5ff92dbd7b286" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1aea92a8cfa42638fcbbe5ff92dbd7b286" kindref="member">dc</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>duty);</highlight></codeline>
+<codeline lineno="369" refid="classEvoMotor_1ae9e907d6489f6261d3f9153229e665c5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1ae9e907d6489f6261d3f9153229e665c5" kindref="member">run_time</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/>uint32_t<sp/>time,<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>then<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>wait<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="371" refid="classEvoMotor_1a6763b268ec7377a2ba02ed913fdb4a75" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a6763b268ec7377a2ba02ed913fdb4a75" kindref="member">run_angle</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>rotation_angle,<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>then<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>wait<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="373" refid="classEvoMotor_1a8dc3bc22ddab5a050cb0b2e3e0ce9b4d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a8dc3bc22ddab5a050cb0b2e3e0ce9b4d" kindref="member">run_target</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>target_angle,<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>then<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fa9cfa27b414cab750fb14ec07cdf5cf6a" kindref="member">HOLD</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>wait<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="375" refid="classEvoMotor_1aad18a3be6d413779df88293d20b4c400" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1aad18a3be6d413779df88293d20b4c400" kindref="member">run_until_stalled</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40f" kindref="member">MotorStop</ref><sp/>then<sp/>=<sp/><ref refid="EvoMotor_8h_1a3fd9015b7911abf9a34b57933dadd40fae509e364ab4c8f25b108b70b0840b142" kindref="member">COAST</ref>,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>duty_limit<sp/>=<sp/>100);</highlight></codeline>
+<codeline lineno="377" refid="classEvoMotor_1a1b328f6457f319b399c5429b69cb24fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a1b328f6457f319b399c5429b69cb24fc" kindref="member">track_target</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>target_angle);</highlight></codeline>
+<codeline lineno="378"><highlight class="normal"></highlight></codeline>
+<codeline lineno="380" refid="classEvoMotor_1a89d95fffb3c466be44a5bcc1005c58a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a89d95fffb3c466be44a5bcc1005c58a7" kindref="member">limits</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a5bc3f0be630b61567d20813db1cdd87d" kindref="member">speed</ref>,<sp/><ref refid="structevolib_1_1Acceleration" kindref="compound">evolib::Acceleration</ref><sp/>acceleration);</highlight></codeline>
+<codeline lineno="382" refid="classEvoMotor_1a911bbfdaa96fe41272cc11a550b581ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoMotor_1a911bbfdaa96fe41272cc11a550b581ab" kindref="member">set_profile</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structEvoMotorProfile" kindref="compound">EvoMotorProfile</ref><sp/>&amp;profile);</highlight></codeline>
+<codeline lineno="384" refid="classEvoMotor_1af1dc9a0e14e35ba99ce47e0fbbd1d4f2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*<ref refid="classEvoMotor_1af1dc9a0e14e35ba99ce47e0fbbd1d4f2" kindref="member">last_error</ref>()<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="385"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="386"><highlight class="normal"></highlight></codeline>
+<codeline lineno="387"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/motors/EvoMotor.h"/>
+  </compounddef>
+</doxygen>

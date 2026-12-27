@@ -1,0 +1,457 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevo__imumaths_1_1Matrix" kind="class" language="C++" prot="public">
+    <compoundname>evo_imumaths::Matrix</compoundname>
+    <templateparamlist>
+      <param>
+        <type>uint8_t</type>
+        <declname>N</declname>
+        <defname>N</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevo__imumaths_1_1Matrix_1a9721954df2baab04c0da3b7591d8f206" prot="private" static="no" mutable="no">
+        <type>double</type>
+        <definition>double evo_imumaths::Matrix&lt; N &gt;::_cell_data[N *N]</definition>
+        <argsstring>[N *N]</argsstring>
+        <name>_cell_data</name>
+        <qualifiedname>evo_imumaths::Matrix::_cell_data</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="178" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="178" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a687b984e65bb6921bfef2da3d87d99dd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Matrix&lt; N &gt;::Matrix</definition>
+        <argsstring>()</argsstring>
+        <name>Matrix</name>
+        <qualifiedname>evo_imumaths::Matrix::Matrix</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="36" column="3" bodyfile="src/helper/utility/matrix.h" bodystart="36" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1af597ee2d60bafe43d3d2731feea7c83c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Matrix&lt; N &gt;::Matrix</definition>
+        <argsstring>(const Matrix &amp;m)</argsstring>
+        <name>Matrix</name>
+        <qualifiedname>evo_imumaths::Matrix::Matrix</qualifiedname>
+        <param>
+          <type>const Matrix &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="38" column="3" bodyfile="src/helper/utility/matrix.h" bodystart="38" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1af00b3b6d694ddc2944539d522481fc8a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evo_imumaths::Matrix&lt; N &gt;::~Matrix</definition>
+        <argsstring>()</argsstring>
+        <name>~Matrix</name>
+        <qualifiedname>evo_imumaths::Matrix::~Matrix</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="44" column="3" bodyfile="src/helper/utility/matrix.h" bodystart="44" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a311efe2164f6f8ad5fbda693318d3ce8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix &amp;</type>
+        <definition>Matrix &amp; evo_imumaths::Matrix&lt; N &gt;::operator=</definition>
+        <argsstring>(const Matrix &amp;m)</argsstring>
+        <name>operator=</name>
+        <qualifiedname>evo_imumaths::Matrix::operator=</qualifiedname>
+        <param>
+          <type>const Matrix &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="46" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="46" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a1b03fb314f009acd6f9c3941f4396226" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; N &gt;</type>
+        <definition>Vector&lt; N &gt; evo_imumaths::Matrix&lt; N &gt;::row_to_vector</definition>
+        <argsstring>(int i) const</argsstring>
+        <name>row_to_vector</name>
+        <qualifiedname>evo_imumaths::Matrix::row_to_vector</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="53" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="53" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a840232025ed6ec626559f52f935fac37" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Vector&lt; N &gt;</type>
+        <definition>Vector&lt; N &gt; evo_imumaths::Matrix&lt; N &gt;::col_to_vector</definition>
+        <argsstring>(int j) const</argsstring>
+        <name>col_to_vector</name>
+        <qualifiedname>evo_imumaths::Matrix::col_to_vector</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>j</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="61" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="61" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a7423c6caa859c63e158e683ae3cb0f34" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Matrix&lt; N &gt;::vector_to_row</definition>
+        <argsstring>(const Vector&lt; N &gt; &amp;v, int i)</argsstring>
+        <name>vector_to_row</name>
+        <qualifiedname>evo_imumaths::Matrix::vector_to_row</qualifiedname>
+        <param>
+          <type>const Vector&lt; N &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="69" column="8" bodyfile="src/helper/utility/matrix.h" bodystart="69" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1aa34550338fa7c56070e0d299049e6054" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void evo_imumaths::Matrix&lt; N &gt;::vector_to_col</definition>
+        <argsstring>(const Vector&lt; N &gt; &amp;v, int j)</argsstring>
+        <name>vector_to_col</name>
+        <qualifiedname>evo_imumaths::Matrix::vector_to_col</qualifiedname>
+        <param>
+          <type>const Vector&lt; N &gt; &amp;</type>
+          <declname>v</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>j</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="75" column="8" bodyfile="src/helper/utility/matrix.h" bodystart="75" bodyend="79"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a1d25deffb49a913f2294b907177fedb9" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Matrix&lt; N &gt;::operator()</definition>
+        <argsstring>(int i, int j) const</argsstring>
+        <name>operator()</name>
+        <qualifiedname>evo_imumaths::Matrix::operator()</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>i</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>j</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="81" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="81" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1ac673ed70ce2571ac699b56a451a16218" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Matrix&lt; N &gt;::operator()</definition>
+        <argsstring>(int i, int j)</argsstring>
+        <name>operator()</name>
+        <qualifiedname>evo_imumaths::Matrix::operator()</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>i</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>j</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="82" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="82" bodyend="82"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a6b3abdb02547e7f652e60964c0edb00a" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Matrix&lt; N &gt;::cell</definition>
+        <argsstring>(int i, int j) const</argsstring>
+        <name>cell</name>
+        <qualifiedname>evo_imumaths::Matrix::cell</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>i</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>j</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="84" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="84" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1af56006bbea62a6cfaf9ea748d7c7c208" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double &amp;</type>
+        <definition>double &amp; evo_imumaths::Matrix&lt; N &gt;::cell</definition>
+        <argsstring>(int i, int j)</argsstring>
+        <name>cell</name>
+        <qualifiedname>evo_imumaths::Matrix::cell</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>i</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>j</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="85" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="85" bodyend="85"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a0f1f2a2a0ed6f04332c840e5c6e394a0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix</type>
+        <definition>Matrix evo_imumaths::Matrix&lt; N &gt;::operator+</definition>
+        <argsstring>(const Matrix &amp;m) const</argsstring>
+        <name>operator+</name>
+        <qualifiedname>evo_imumaths::Matrix::operator+</qualifiedname>
+        <param>
+          <type>const Matrix &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="87" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="87" bodyend="93"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a934aec8d1e0a956f7339f88531ca5fbd" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix</type>
+        <definition>Matrix evo_imumaths::Matrix&lt; N &gt;::operator-</definition>
+        <argsstring>(const Matrix &amp;m) const</argsstring>
+        <name>operator-</name>
+        <qualifiedname>evo_imumaths::Matrix::operator-</qualifiedname>
+        <param>
+          <type>const Matrix &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="95" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="95" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1ae8052bcecbf04ad14285d63ed432e9a5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix</type>
+        <definition>Matrix evo_imumaths::Matrix&lt; N &gt;::operator*</definition>
+        <argsstring>(double scalar) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>evo_imumaths::Matrix::operator*</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="103" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="103" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a6d844eb04bfee9fa7789b1cbb7e9c849" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix</type>
+        <definition>Matrix evo_imumaths::Matrix&lt; N &gt;::operator*</definition>
+        <argsstring>(const Matrix &amp;m) const</argsstring>
+        <name>operator*</name>
+        <qualifiedname>evo_imumaths::Matrix::operator*</qualifiedname>
+        <param>
+          <type>const Matrix &amp;</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="111" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="111" bodyend="120"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a7413746085f98d016ade9d6afceed7d0" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix</type>
+        <definition>Matrix evo_imumaths::Matrix&lt; N &gt;::transpose</definition>
+        <argsstring>() const</argsstring>
+        <name>transpose</name>
+        <qualifiedname>evo_imumaths::Matrix::transpose</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="122" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="122" bodyend="130"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a15e2e77dc6ca4b60173b5f35e2d6aa55" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix&lt; N - 1 &gt;</type>
+        <definition>Matrix&lt; N - 1 &gt; evo_imumaths::Matrix&lt; N &gt;::minor_matrix</definition>
+        <argsstring>(int row, int col) const</argsstring>
+        <name>minor_matrix</name>
+        <qualifiedname>evo_imumaths::Matrix::minor_matrix</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>row</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>col</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="132" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="132" bodyend="146"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a7e825ff9779895db3e4f1d3573d3f850" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Matrix&lt; N &gt;::determinant</definition>
+        <argsstring>() const</argsstring>
+        <name>determinant</name>
+        <qualifiedname>evo_imumaths::Matrix::determinant</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="148" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="148" bodyend="154"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a4431b4c9f66142ade7b57fe29dee6084" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>Matrix</type>
+        <definition>Matrix evo_imumaths::Matrix&lt; N &gt;::invert</definition>
+        <argsstring>() const</argsstring>
+        <name>invert</name>
+        <qualifiedname>evo_imumaths::Matrix::invert</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="156" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="156" bodyend="168"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1abbee62539a651284753524197eaf0014" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Matrix&lt; N &gt;::trace</definition>
+        <argsstring>() const</argsstring>
+        <name>trace</name>
+        <qualifiedname>evo_imumaths::Matrix::trace</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="170" column="10" bodyfile="src/helper/utility/matrix.h" bodystart="170" bodyend="175"/>
+      </memberdef>
+      <memberdef kind="function" id="classevo__imumaths_1_1Matrix_1a97673849f2197e8ee378633222fad59e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double evo_imumaths::Matrix&lt; 1 &gt;::determinant</definition>
+        <argsstring>() const</argsstring>
+        <name>determinant</name>
+        <qualifiedname>evo_imumaths::Matrix::determinant</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/utility/matrix.h" line="181" column="33" bodyfile="src/helper/utility/matrix.h" bodystart="181" bodyend="181"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/helper/utility/matrix.h" line="34" column="12" bodyfile="src/helper/utility/matrix.h" bodystart="34" bodyend="179"/>
+    <listofallmembers>
+      <member refid="classevo__imumaths_1_1Matrix_1a9721954df2baab04c0da3b7591d8f206" prot="private" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>_cell_data</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a6b3abdb02547e7f652e60964c0edb00a" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>cell</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1af56006bbea62a6cfaf9ea748d7c7c208" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>cell</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a840232025ed6ec626559f52f935fac37" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>col_to_vector</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a7e825ff9779895db3e4f1d3573d3f850" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>determinant</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a97673849f2197e8ee378633222fad59e" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>determinant</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a4431b4c9f66142ade7b57fe29dee6084" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>invert</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a687b984e65bb6921bfef2da3d87d99dd" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>Matrix</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1af597ee2d60bafe43d3d2731feea7c83c" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>Matrix</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a15e2e77dc6ca4b60173b5f35e2d6aa55" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>minor_matrix</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a1d25deffb49a913f2294b907177fedb9" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator()</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1ac673ed70ce2571ac699b56a451a16218" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator()</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1ae8052bcecbf04ad14285d63ed432e9a5" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator*</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a6d844eb04bfee9fa7789b1cbb7e9c849" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator*</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a0f1f2a2a0ed6f04332c840e5c6e394a0" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator+</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a934aec8d1e0a956f7339f88531ca5fbd" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator-</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a311efe2164f6f8ad5fbda693318d3ce8" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>operator=</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a1b03fb314f009acd6f9c3941f4396226" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>row_to_vector</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1abbee62539a651284753524197eaf0014" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>trace</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a7413746085f98d016ade9d6afceed7d0" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>transpose</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1aa34550338fa7c56070e0d299049e6054" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>vector_to_col</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1a7423c6caa859c63e158e683ae3cb0f34" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>vector_to_row</name></member>
+      <member refid="classevo__imumaths_1_1Matrix_1af00b3b6d694ddc2944539d522481fc8a" prot="public" virt="non-virtual"><scope>evo_imumaths::Matrix</scope><name>~Matrix</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

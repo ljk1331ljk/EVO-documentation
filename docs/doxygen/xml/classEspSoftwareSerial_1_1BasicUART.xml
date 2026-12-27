@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classEspSoftwareSerial_1_1BasicUART" kind="class" language="C++" prot="public">
+    <compoundname>EspSoftwareSerial::BasicUART</compoundname>
+    <basecompoundref refid="classEspSoftwareSerial_1_1UARTBase" prot="public" virt="non-virtual">EspSoftwareSerial::UARTBase</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>class GpioCapabilities</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1a420284d3b8e0b72b2df0e35fa1a3a5ff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::BasicUART</definition>
+        <argsstring>()</argsstring>
+        <name>BasicUART</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::BasicUART</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="437" column="9" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="437" bodyend="439"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1af67eda2a6d3c162c08330d0c8ed290f7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::BasicUART</definition>
+        <argsstring>(int8_t rxPin, int8_t txPin=-1, bool invert=false)</argsstring>
+        <name>BasicUART</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::BasicUART</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>rxPin</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>txPin</declname>
+          <defval>-1</defval>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>invert</declname>
+          <defval>false</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Ctor to set defaults for pins. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>rxPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the GPIO pin used for RX </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>txPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>-1 for onewire protocol, GPIO pin used for twowire TX </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="443" column="9" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="443" bodyend="445"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1afbd24a4dcef7eecc0a5c4aa5afb402c8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::begin</definition>
+        <argsstring>(uint32_t baud, Config config, int8_t rxPin, int8_t txPin, bool invert, int bufCapacity=64, int isrBufCapacity=0)</argsstring>
+        <name>begin</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::begin</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>baud</declname>
+        </param>
+        <param>
+          <type>Config</type>
+          <declname>config</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>rxPin</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>txPin</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>invert</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>bufCapacity</declname>
+          <defval>64</defval>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>isrBufCapacity</declname>
+          <defval>0</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configure the BasicUART object for use. <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>baud</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the TX/RX bitrate </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>config</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>sets databits, parity, and stop bit count </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rxPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>-1 or default: either no RX pin, or keeps the rxPin set in the ctor </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>txPin</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>-1 or default: either no TX pin (onewire), or keeps the txPin set in the ctor </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>invert</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>true: uses invert line level logic </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bufCapacity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the capacity for the received bytes buffer </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>isrBufCapacity</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>0: derived from bufCapacity. The capacity of the internal asynchronous bit receive buffer, a suggested size is bufCapacity times the sum of start, data, parity and stop bit count. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="457" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="457" bodyend="471"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1a8569681bda6ae5d3f618ada98f57d4f2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::begin</definition>
+        <argsstring>(uint32_t baud, Config config, int8_t rxPin, int8_t txPin)</argsstring>
+        <name>begin</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::begin</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>baud</declname>
+        </param>
+        <param>
+          <type>Config</type>
+          <declname>config</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>rxPin</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>txPin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="472" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="472" bodyend="476"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1a113204dc94e944de10460e69fe536ec5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::begin</definition>
+        <argsstring>(uint32_t baud, Config config, int8_t rxPin)</argsstring>
+        <name>begin</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::begin</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>baud</declname>
+        </param>
+        <param>
+          <type>Config</type>
+          <declname>config</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>rxPin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="477" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="477" bodyend="481"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1a5af10d49c58548a5c4b5506f3ee2cdc5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::begin</definition>
+        <argsstring>(uint32_t baud, Config config=SWSERIAL_8N1)</argsstring>
+        <name>begin</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::begin</qualifiedname>
+        <param>
+          <type>uint32_t</type>
+          <declname>baud</declname>
+        </param>
+        <param>
+          <type>Config</type>
+          <declname>config</declname>
+          <defval>SWSERIAL_8N1</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="482" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="482" bodyend="485"/>
+      </memberdef>
+      <memberdef kind="function" id="classEspSoftwareSerial_1_1BasicUART_1a7ff61b8d43d00bddc5c4bee4497ba989" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;::setTransmitEnablePin</definition>
+        <argsstring>(int8_t txEnablePin)</argsstring>
+        <name>setTransmitEnablePin</name>
+        <qualifiedname>EspSoftwareSerial::BasicUART::setTransmitEnablePin</qualifiedname>
+        <param>
+          <type>int8_t</type>
+          <declname>txEnablePin</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="486" column="14" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="486" bodyend="490"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>EspSoftwareSerial::UARTBase</label>
+        <link refid="classEspSoftwareSerial_1_1UARTBase"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>EspSoftwareSerial::BasicUART&lt; GpioCapabilities &gt;</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>EspSoftwareSerial::UARTBase</label>
+        <link refid="classEspSoftwareSerial_1_1UARTBase"/>
+      </node>
+    </collaborationgraph>
+    <location file="src/helper/SoftwareSerial/SoftwareSerial.h" line="431" column="5" bodyfile="src/helper/SoftwareSerial/SoftwareSerial.h" bodystart="432" bodyend="491"/>
+    <listofallmembers>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1af493ddba04b273b16a322bf0aa8b71a6" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>available</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a858f40ec3954b3ee7c0313813c6a5ac7" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>availableForWrite</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1a420284d3b8e0b72b2df0e35fa1a3a5ff" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>BasicUART</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1af67eda2a6d3c162c08330d0c8ed290f7" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>BasicUART</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a555318cb45da02baf034d42390cb1ff8" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>baudRate</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1afbd24a4dcef7eecc0a5c4aa5afb402c8" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>begin</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1a8569681bda6ae5d3f618ada98f57d4f2" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>begin</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1a113204dc94e944de10460e69fe536ec5" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>begin</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1a5af10d49c58548a5c4b5506f3ee2cdc5" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>begin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a1370204db1a85b74c10f8a682706f06d" prot="public" virt="non-virtual" ambiguityscope="EspSoftwareSerial::UARTBase::"><scope>EspSoftwareSerial::BasicUART</scope><name>begin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a1d132893de678b3198349105a634e700" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>beginRx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae1e167da094390beb207466c709ac14b" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>beginTx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a73664bc32f0116296891e761883e29d9" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>enableIntTx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1af9781c401d80304397d23f8be38a17fb" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>enableRx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa5c269019111b452246e05fb58b0cbfe" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>enableRxGPIOPullUp</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aefb4e71c95086ab29ebec0025ddc253e" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>enableTx</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3c66bf11c00dfc3d22c5a1697108884c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>enableTxGPIOOpenDrain</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ad4459438dcfd058767ccd5c46c6e7bb9" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>end</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a7ee5b04f9da2c07db501f3bd022539fb" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>flush</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a69d0dca9bbecc32dd7839e68eed5cd5e" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>isListening</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1acc3074dbed3a3fcdde5f74b9323b5028" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>listen</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae64a600fd41cb6cd5f0bac4544f9a476" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>m_invert</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8cef550d98328e414a9ddf9c4d55435c" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>m_rxPin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a6d28b1da3e3e35c604c871f5cb8b1f5b" prot="protected" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>m_txPin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a5fa1ddae4f9ebe2d5ddf3f2d9b6da92a" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>onReceive</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a20313a7a9cc128ff220f1b67d0099472" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>onReceive</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1abc2c980be3cb41c7f28a8f6e9511f80c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>operator bool</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a32295a4b1a2a73c0167e34fbd7536f5c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>operator=</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8c11dd0db5c5cb4b0cc434464ec0f322" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>overflow</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a3df9f659b6dc500fe137e561954b7293" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>parityEven</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aea8dfc8e16e3e3ac2c9ccfccccd0a820" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>parityOdd</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a6ae23983d1ad081162fadd0e8ec8b9ca" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>peek</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aaf39d1102f2e56b8c78d4b5d13322e5c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>perform_work</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ac0988a039765484eb92bf2ba5ba72462" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>read</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1adbb50d2b55b5aeaed0762bea66b41461" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>read</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a8c086682749799e2cdf3ebaefc5e380c" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>read</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a885ef20486d93417371dabe2a82da042" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>readBytes</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a061caadb2de199eae94186dc200579ff" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>readBytes</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a2a2cf142407b76ebb2dfafb4673a744a" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>readParity</name></member>
+      <member refid="classEspSoftwareSerial_1_1BasicUART_1a7ff61b8d43d00bddc5c4bee4497ba989" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>setTransmitEnablePin</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a48a1435f6912556d15962aa00b08894f" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>stopListening</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a2842563f24c3eb6e653f5bfd1a9cba83" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>UARTBase</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aa7993ab3033ac8051479b0f63a5ea10b" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>UARTBase</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a43efa32403cea679a7d38b26ec6e51c4" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>UARTBase</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aac67490eee1902cc4f2747bbbdc632da" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1ae48a1fddec0a831f830d6f904dfffa8f" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1aad19b5b4d08ec4ebc5813e3286801f75" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a54ada866066e07b8f8ccd1f555852b32" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a5e24bb80cf5ae755846c59567be256a8" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1a747681269533be3e3e7fc0e954cf6c82" prot="public" virt="non-virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>write</name></member>
+      <member refid="classEspSoftwareSerial_1_1UARTBase_1acea90ea2a484277957b7d087d904cfe8" prot="public" virt="virtual"><scope>EspSoftwareSerial::BasicUART</scope><name>~UARTBase</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

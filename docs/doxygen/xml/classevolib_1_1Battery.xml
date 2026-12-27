@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="classevolib_1_1Battery" kind="class" language="C++" prot="public">
+    <compoundname>evolib::Battery</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classevolib_1_1Battery_1aba56380e96bde4db69abec5a5d9cb5f5" prot="private" static="no" mutable="no">
+        <type>SelectedEvoController &amp;</type>
+        <definition>SelectedEvoController&amp; evolib::Battery::_board</definition>
+        <argsstring></argsstring>
+        <name>_board</name>
+        <qualifiedname>evolib::Battery::_board</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="95" column="31" bodyfile="src/pybricks/EvoHub.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classevolib_1_1Battery_1aea507641f7e1a31386fa0e3691c8dfa8" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>evolib::Battery::Battery</definition>
+        <argsstring>(SelectedEvoController &amp;board)</argsstring>
+        <name>Battery</name>
+        <qualifiedname>evolib::Battery::Battery</qualifiedname>
+        <param>
+          <type>SelectedEvoController &amp;</type>
+          <declname>board</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="90" column="18" bodyfile="src/pybricks/EvoHub.h" bodystart="90" bodyend="90"/>
+      </memberdef>
+      <memberdef kind="function" id="classevolib_1_1Battery_1a459aad59a0bbc546b074e85cb1bc7605" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int evolib::Battery::voltage</definition>
+        <argsstring>()</argsstring>
+        <name>voltage</name>
+        <qualifiedname>evolib::Battery::voltage</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Millivolts, or 0 if the battery cannot be read. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoHub.h" line="92" column="13"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/pybricks/EvoHub.h" line="87" column="5" bodyfile="src/pybricks/EvoHub.h" bodystart="88" bodyend="96"/>
+    <listofallmembers>
+      <member refid="classevolib_1_1Battery_1aba56380e96bde4db69abec5a5d9cb5f5" prot="private" virt="non-virtual"><scope>evolib::Battery</scope><name>_board</name></member>
+      <member refid="classevolib_1_1Battery_1aea507641f7e1a31386fa0e3691c8dfa8" prot="public" virt="non-virtual"><scope>evolib::Battery</scope><name>Battery</name></member>
+      <member refid="classevolib_1_1Battery_1a459aad59a0bbc546b074e85cb1bc7605" prot="public" virt="non-virtual"><scope>evolib::Battery</scope><name>voltage</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
