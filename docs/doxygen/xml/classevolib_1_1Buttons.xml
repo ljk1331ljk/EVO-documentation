@@ -16,7 +16,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="159" column="24" bodyfile="src/pybricks/EvoSensors.h" bodystart="159" bodyend="-1"/>
+        <location file="src/pybricks/EvoSensors.h" line="97" column="24" bodyfile="src/pybricks/EvoSensors.h" bodystart="97" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -36,7 +36,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="153" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="153" bodyend="153"/>
+        <location file="src/pybricks/EvoSensors.h" line="91" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="91" bodyend="91"/>
       </memberdef>
       <memberdef kind="function" id="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>
@@ -51,7 +51,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="155" column="13" bodyfile="src/pybricks/EvoSensors.h" bodystart="155" bodyend="155"/>
+        <location file="src/pybricks/EvoSensors.h" line="93" column="13" bodyfile="src/pybricks/EvoSensors.h" bodystart="93" bodyend="93"/>
       </memberdef>
       <memberdef kind="function" id="classevolib_1_1Buttons_1a66e38f42ff6e875ecd23c03dc33c66b4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -69,7 +69,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="156" column="14" bodyfile="src/pybricks/EvoSensors.h" bodystart="156" bodyend="156"/>
+        <location file="src/pybricks/EvoSensors.h" line="94" column="14" bodyfile="src/pybricks/EvoSensors.h" bodystart="94" bodyend="94"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -77,7 +77,7 @@
     <detaileddescription>
 <para>The three-button module on an analog pin. </para>
     </detaileddescription>
-    <location file="src/pybricks/EvoSensors.h" line="150" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="151" bodyend="160"/>
+    <location file="src/pybricks/EvoSensors.h" line="88" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="89" bodyend="98"/>
     <listofallmembers>
       <member refid="classevolib_1_1Buttons_1a6369ee0319b8f37c6c60528e074701e8" prot="private" virt="non-virtual"><scope>evolib::Buttons</scope><name>_buttons</name></member>
       <member refid="classevolib_1_1Buttons_1a120adb1e7e48e60501c9661c2490ba04" prot="public" virt="non-virtual"><scope>evolib::Buttons</scope><name>Buttons</name></member>

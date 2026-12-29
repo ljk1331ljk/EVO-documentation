@@ -9,6 +9,16 @@ Board
 .. doxygenfunction:: EvoController::begin
    :project: API
 
+Saved board check
+-----------------
+
+Each board saves which Evo model it is. ``begin()`` prints a warning on the
+serial monitor if that is not the board your program was made for. It does not
+stop the program. Call ``Serial.begin()`` first to see it.
+
+.. doxygenfunction:: EvoController::getSavedBoardName
+   :project: API
+
 I2C Control Functions
 ---------------------
 

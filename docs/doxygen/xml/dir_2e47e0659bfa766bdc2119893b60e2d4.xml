@@ -9,6 +9,7 @@
     <innerdir refid="dir_b4c12ccad2f8015b64bb6216ab47c3d0">src/helper/U8g2</innerdir>
     <innerdir refid="dir_32a8ec17d489ffcc0e0c260e38883998">src/helper/utility</innerdir>
     <innerfile refid="EvoBoardDisplay_8h">EvoBoardDisplay.h</innerfile>
+    <innerfile refid="EvoBoardId_8h">EvoBoardId.h</innerfile>
     <innerfile refid="EvoBQ25887_8h">EvoBQ25887.h</innerfile>
     <innerfile refid="EvoHC05_8h">EvoHC05.h</innerfile>
     <innerfile refid="EvoI2CDevice_8h">EvoI2CDevice.h</innerfile>

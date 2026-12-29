@@ -281,6 +281,21 @@
         </inbodydescription>
         <location file="src/EvoX1EV2.h" line="24" column="33" bodyfile="src/EvoX1EV2.h" bodystart="24" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="classEvoX1EV2_1a2a804d289044a36008b7ba07952979d2" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr const char *</type>
+        <definition>constexpr const char* EvoX1EV2::MODEL</definition>
+        <argsstring></argsstring>
+        <name>MODEL</name>
+        <qualifiedname>EvoX1EV2::MODEL</qualifiedname>
+        <initializer>= NAME</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/EvoX1EV2.h" line="25" column="33" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a1b9690dfe7c2756f46641a90075dfef5" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
         <definition>constexpr bool EvoX1EV2::HAS_RGB_LED</definition>
@@ -294,7 +309,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="25" column="27" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="26" column="27" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a6b5c83a923d5a9f73b32fa375b4359d0" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -309,7 +324,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="25" column="40" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="26" column="40" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a605e44c87e3631d89bbba61eeb936cd8" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -324,7 +339,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="25" column="53" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="26" column="53" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aad05dc980d4397107981bcf94a90f834" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -339,7 +354,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="25" column="65" bodyfile="src/EvoX1EV2.h" bodystart="25" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="26" column="65" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a78219a352a3ebd9333dfa7978283e328" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -354,7 +369,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="26" column="27" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="27" column="27" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a7d1f94a3dd0b98d9d7cea74c0e14b024" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -369,7 +384,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="26" column="48" bodyfile="src/EvoX1EV2.h" bodystart="26" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="27" column="48" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a930eab434dffb8114b39abbb70d0764c" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -384,7 +399,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="27" column="27" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="28" column="27" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aaf643f73beb7b472fdc397f142202475" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -399,7 +414,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="27" column="49" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="28" column="49" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ac60b0832ec34c8a32efe67333b4d52bc" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -414,7 +429,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="27" column="59" bodyfile="src/EvoX1EV2.h" bodystart="27" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="28" column="59" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a1a990a97a45dca9e929397c09bafa31f" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -429,7 +444,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="28" column="27" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="29" column="27" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ac1b048cdc4bd2b4809f2f87fa5c52ee0" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -444,7 +459,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="28" column="41" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="29" column="41" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a5814dab69670ae91d9880de2b558bfd1" prot="public" static="yes" mutable="no">
         <type>constexpr bool</type>
@@ -459,7 +474,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="28" column="59" bodyfile="src/EvoX1EV2.h" bodystart="28" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="29" column="59" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1abfef1154ca8905e925397f3b24e866a6" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -474,7 +489,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="29" column="30" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="30" column="30" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a0e4c783ce2089c64e6df628c47926f92" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -489,7 +504,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="29" column="43" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="30" column="43" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a73182d5273a457ca7ad4572eea3906bb" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -504,7 +519,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="29" column="56" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="30" column="56" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a2fbc6cd63566c710ab088749411acf94" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -519,7 +534,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="29" column="68" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="30" column="68" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a5644ecd6753d0e7e488c1763b05bc23b" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -534,7 +549,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="29" column="82" bodyfile="src/EvoX1EV2.h" bodystart="29" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="30" column="82" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a5650dc81ee7d65d3de1904ed3c4450cf" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -549,7 +564,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="30" column="30" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="31" column="30" bodyfile="src/EvoX1EV2.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a6470b2937342919eb8e2c0f7d0d9336c" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -564,7 +579,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="30" column="37" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="31" column="37" bodyfile="src/EvoX1EV2.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ad7d9859450bc86080ede8436a1d8bebc" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -579,7 +594,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="30" column="44" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="31" column="44" bodyfile="src/EvoX1EV2.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ae6ced59928eb65d6eecb6d9f1649c0a2" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -594,7 +609,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="30" column="51" bodyfile="src/EvoX1EV2.h" bodystart="30" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="31" column="51" bodyfile="src/EvoX1EV2.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1abfc2fa9baf576a56a7a7d4eba20dc9ab" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -609,7 +624,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="34" column="30" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="35" column="30" bodyfile="src/EvoX1EV2.h" bodystart="35" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a1b1babf91a304ceff5961997a7c3ff61" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -624,7 +639,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="34" column="42" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="35" column="42" bodyfile="src/EvoX1EV2.h" bodystart="35" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a26ce584930ef7b02f06b238c19405c5c" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -639,7 +654,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="34" column="53" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="35" column="53" bodyfile="src/EvoX1EV2.h" bodystart="35" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ae2b82dd5ae805ab187c73298225cfc11" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint16_t</type>
@@ -654,7 +669,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="35" column="31" bodyfile="src/EvoX1EV2.h" bodystart="35" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="36" column="31" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a8bd5be5af9229e61f21cd3004e3a33e0" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -669,7 +684,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="36" column="30" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="37" column="30" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aee433cd6ad53c6ff5d8f683d355c3384" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -684,7 +699,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="36" column="40" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="37" column="40" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aad31f34dc404cfa2f3663037ffe2f0b2" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -699,7 +714,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="36" column="50" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="37" column="50" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a0db7451ed52efd03e5e567d1d76b7c5e" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -714,7 +729,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="36" column="60" bodyfile="src/EvoX1EV2.h" bodystart="36" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="37" column="60" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a0d12f8c8fcf70e492687fa430728f561" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -729,7 +744,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="30" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="30" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ad31f9edf678675b215c0628bdb4ed8bb" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -744,7 +759,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="36" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="36" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aa83763fb987d3bd7dbd6018684c116d8" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -759,7 +774,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="42" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="42" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a0456e059c68875cabef9b120f3be4a3c" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -774,7 +789,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="48" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="48" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a3a14c1b06fef17482c4b2fafead8c53a" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -789,7 +804,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="54" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="54" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aeeacae78cda3803d43616b48a57f31b4" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -804,7 +819,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="60" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="60" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a046d4f3d01ec92badc86aebb3fc9c1ad" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -819,7 +834,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="66" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="66" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aa3cf7f03ae8bf6406f8e49ca3404c19a" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -834,7 +849,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="37" column="72" bodyfile="src/EvoX1EV2.h" bodystart="37" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="38" column="72" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a7ab6c81de5546db3337aeee52418b3f4" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -849,7 +864,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="38" column="30" bodyfile="src/EvoX1EV2.h" bodystart="38" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="39" column="30" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a1c061d3a0ca36fe225f33fec19567de6" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -864,7 +879,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="39" column="30" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="40" column="30" bodyfile="src/EvoX1EV2.h" bodystart="40" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a07ba9478461a5fddb9101ea45ca2cb85" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -879,7 +894,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="39" column="45" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="40" column="45" bodyfile="src/EvoX1EV2.h" bodystart="40" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1aa7eb2cdfc7b7b64d4ce9aa7e73271115" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -894,7 +909,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="39" column="59" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="40" column="59" bodyfile="src/EvoX1EV2.h" bodystart="40" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1afd365e4492942ccfd32a285115192159" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -909,7 +924,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="39" column="84" bodyfile="src/EvoX1EV2.h" bodystart="39" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="40" column="84" bodyfile="src/EvoX1EV2.h" bodystart="40" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-attrib">
@@ -925,7 +940,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="98" column="14" bodyfile="src/EvoX1EV2.h" bodystart="98" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="99" column="14" bodyfile="src/EvoX1EV2.h" bodystart="99" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a89dbe5a43b8e27878cfc81b79794f288" prot="private" static="no" mutable="no">
         <type>uint32_t</type>
@@ -940,7 +955,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="99" column="14" bodyfile="src/EvoX1EV2.h" bodystart="99" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="100" column="14" bodyfile="src/EvoX1EV2.h" bodystart="100" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a3312a23785d6d99de603fe1039c31998" prot="private" static="no" mutable="no">
         <type>SemaphoreHandle_t</type>
@@ -955,7 +970,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="100" column="23" bodyfile="src/EvoX1EV2.h" bodystart="100" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="101" column="23" bodyfile="src/EvoX1EV2.h" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a13807b29ab068256fea85b31d315c8eb" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -970,7 +985,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="101" column="10" bodyfile="src/EvoX1EV2.h" bodystart="101" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="102" column="10" bodyfile="src/EvoX1EV2.h" bodystart="102" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a1feeb745aa5d9eeb297eac632562128e" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -985,7 +1000,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="101" column="25" bodyfile="src/EvoX1EV2.h" bodystart="101" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="102" column="25" bodyfile="src/EvoX1EV2.h" bodystart="102" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a9d05980d80d488bf3b996b8083fd6aa6" prot="private" static="no" mutable="no">
         <type>uint8_t</type>
@@ -1000,7 +1015,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="102" column="13" bodyfile="src/EvoX1EV2.h" bodystart="102" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="103" column="13" bodyfile="src/EvoX1EV2.h" bodystart="103" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a147c05e900e3d2c99c058a4c2eb094d8" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -1015,7 +1030,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="103" column="10" bodyfile="src/EvoX1EV2.h" bodystart="103" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="104" column="10" bodyfile="src/EvoX1EV2.h" bodystart="104" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a7b4f1a0d76adb37cf20440335922b3d1" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -1030,7 +1045,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="103" column="16" bodyfile="src/EvoX1EV2.h" bodystart="103" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="104" column="16" bodyfile="src/EvoX1EV2.h" bodystart="104" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a514da50ec99a721cb3cee70ca5423c6f" prot="private" static="no" mutable="no">
         <type>volatile uint32_t</type>
@@ -1045,7 +1060,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="104" column="23" bodyfile="src/EvoX1EV2.h" bodystart="104" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="105" column="23" bodyfile="src/EvoX1EV2.h" bodystart="105" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ac4cba9f7c29cf72b8f4b2f0ca378a701" prot="private" static="no" mutable="no">
         <type>uint16_t</type>
@@ -1060,7 +1075,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="105" column="14" bodyfile="src/EvoX1EV2.h" bodystart="105" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="106" column="14" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1a9f77760c0ee26b4f245af92f65fadd89" prot="private" static="no" mutable="no">
         <type>uint32_t</type>
@@ -1075,7 +1090,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="106" column="14" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="107" column="14" bodyfile="src/EvoX1EV2.h" bodystart="107" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1ada3d190352f90c3cfca932a91c3f0389" prot="private" static="no" mutable="no">
         <type>uint32_t</type>
@@ -1090,7 +1105,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="106" column="22" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="107" column="22" bodyfile="src/EvoX1EV2.h" bodystart="107" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1afc09467dbb4a0227f4a5779960fa4382" prot="private" static="no" mutable="no">
         <type>uint32_t</type>
@@ -1105,7 +1120,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="106" column="30" bodyfile="src/EvoX1EV2.h" bodystart="106" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="107" column="30" bodyfile="src/EvoX1EV2.h" bodystart="107" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1afbf60d6e76ca366b04594efebbe01d37" prot="private" static="no" mutable="no">
         <type>uint8_t</type>
@@ -1120,7 +1135,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="107" column="13" bodyfile="src/EvoX1EV2.h" bodystart="107" bodyend="-1"/>
+        <location file="src/EvoX1EV2.h" line="108" column="13" bodyfile="src/EvoX1EV2.h" bodystart="108" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1EV2_1af51abdac92d2ad72c9dc1d84bc855c36" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -1135,7 +1150,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="108" column="10" bodyfile="src/EvoX1EV2.h" bodystart="108" bodyend="108"/>
+        <location file="src/EvoX1EV2.h" line="109" column="10" bodyfile="src/EvoX1EV2.h" bodystart="109" bodyend="109"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-func">
@@ -1155,7 +1170,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="32" column="30" bodyfile="src/EvoX1EV2.h" bodystart="32" bodyend="32"/>
+        <location file="src/EvoX1EV2.h" line="33" column="30" bodyfile="src/EvoX1EV2.h" bodystart="33" bodyend="33"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a94b17996bae70c073b638d4b9f4111c8" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr MotorPinDefinition</type>
@@ -1172,7 +1187,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="33" column="41" bodyfile="src/EvoX1EV2.h" bodystart="33" bodyend="33"/>
+        <location file="src/EvoX1EV2.h" line="34" column="41" bodyfile="src/EvoX1EV2.h" bodystart="34" bodyend="34"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1affb4bad51bf6f76382accd5b47bfd7d5" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> *</type>
@@ -1186,7 +1201,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="51" column="21"/>
+        <location file="src/EvoX1EV2.h" line="52" column="21"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -1215,7 +1230,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="42" column="14" bodyfile="src/EvoX1EV2.h" bodystart="42" bodyend="47"/>
+        <location file="src/EvoX1EV2.h" line="43" column="14" bodyfile="src/EvoX1EV2.h" bodystart="43" bodyend="48"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a425987c82ad3b267f66b22645c43ba15" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
@@ -1229,7 +1244,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="48" column="5"/>
+        <location file="src/EvoX1EV2.h" line="49" column="5"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a0c06d32ae09e0ad386bd18019411ab76" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type></type>
@@ -1246,7 +1261,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="49" column="5"/>
+        <location file="src/EvoX1EV2.h" line="50" column="5"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a3c07654b6397dd925da90e4ae5bbcf62" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classEvoX1EV2" kindref="compound">EvoX1EV2</ref> &amp;</type>
@@ -1263,7 +1278,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="50" column="14"/>
+        <location file="src/EvoX1EV2.h" line="51" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a224817db3b6d8b81622d998a28b94e70" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1282,7 +1297,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="52" column="10"/>
+        <location file="src/EvoX1EV2.h" line="53" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a3ad02b70709195a011232a5b4fae463b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1296,7 +1311,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="53" column="10"/>
+        <location file="src/EvoX1EV2.h" line="54" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a34ad05873bbb0d39f0d474dc70a542f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
@@ -1311,7 +1326,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="55" column="11"/>
+        <location file="src/EvoX1EV2.h" line="56" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1afd5acffdb4b4797ae42b16c6fdafb520" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
@@ -1325,7 +1340,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="56" column="11"/>
+        <location file="src/EvoX1EV2.h" line="57" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a038233989d7debba871452ea175ea72d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
@@ -1339,7 +1354,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="57" column="11"/>
+        <location file="src/EvoX1EV2.h" line="58" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a639ff2bbb86d2248811b719bf7afbbb9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1362,7 +1377,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="59" column="10"/>
+        <location file="src/EvoX1EV2.h" line="60" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ad3a694a29680db93618d2432ff7a25e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1390,7 +1405,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="62" column="10"/>
+        <location file="src/EvoX1EV2.h" line="63" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a769abd013921ba428b1e1d0081e51138" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -1404,7 +1419,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="63" column="10" bodyfile="src/EvoX1EV2.h" bodystart="63" bodyend="63"/>
+        <location file="src/EvoX1EV2.h" line="64" column="10" bodyfile="src/EvoX1EV2.h" bodystart="64" bodyend="64"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ae492c5f5d1c359cfaa08433a5a2524b1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1422,7 +1437,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="67" column="10"/>
+        <location file="src/EvoX1EV2.h" line="68" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1af23c75478c4c9799236202b631ba8fa7" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -1436,7 +1451,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="68" column="10" bodyfile="src/EvoX1EV2.h" bodystart="68" bodyend="68"/>
+        <location file="src/EvoX1EV2.h" line="69" column="10" bodyfile="src/EvoX1EV2.h" bodystart="69" bodyend="69"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ac331ba7df25d80eea282439baeaa7ee1" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>uint8_t</type>
@@ -1450,7 +1465,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="69" column="13" bodyfile="src/EvoX1EV2.h" bodystart="69" bodyend="69"/>
+        <location file="src/EvoX1EV2.h" line="70" column="13" bodyfile="src/EvoX1EV2.h" bodystart="70" bodyend="70"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ae113f813fa0a8af3d57246d0f9939339" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1468,7 +1483,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="70" column="10"/>
+        <location file="src/EvoX1EV2.h" line="71" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1abbf3c7fccf1959cffe1cb6c3f4deacb1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1487,7 +1502,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="71" column="10"/>
+        <location file="src/EvoX1EV2.h" line="72" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1af7a7557903c3acb9788920185de672dd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1505,7 +1520,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="72" column="10"/>
+        <location file="src/EvoX1EV2.h" line="73" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1acd0965e4c8ed7a6559f5d3ebefe5c7a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1519,7 +1534,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="73" column="10"/>
+        <location file="src/EvoX1EV2.h" line="74" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a6c55da3d95688f307705c2732a3590f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1542,7 +1557,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="75" column="10"/>
+        <location file="src/EvoX1EV2.h" line="76" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a94771301aad1c416b18466cbe3950dba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1564,7 +1579,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="76" column="10"/>
+        <location file="src/EvoX1EV2.h" line="77" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1aa3035fa65db4ac73fe984aca51153e2d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1582,7 +1597,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="77" column="10"/>
+        <location file="src/EvoX1EV2.h" line="78" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a84f4de0d3a68989d3f950104f8cc8443" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -1597,7 +1612,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="79" column="10" bodyfile="src/EvoX1EV2.h" bodystart="79" bodyend="79"/>
+        <location file="src/EvoX1EV2.h" line="80" column="10" bodyfile="src/EvoX1EV2.h" bodystart="80" bodyend="80"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a62a5aa2adce3fcd0e914658b18bfa66e" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>uint32_t</type>
@@ -1611,7 +1626,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="80" column="14" bodyfile="src/EvoX1EV2.h" bodystart="80" bodyend="80"/>
+        <location file="src/EvoX1EV2.h" line="81" column="14" bodyfile="src/EvoX1EV2.h" bodystart="81" bodyend="81"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1aeccfbb38a806d755ee2c9d66cce2d402" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -1630,7 +1645,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="84" column="10" bodyfile="src/EvoX1EV2.h" bodystart="84" bodyend="84"/>
+        <location file="src/EvoX1EV2.h" line="85" column="10" bodyfile="src/EvoX1EV2.h" bodystart="85" bodyend="85"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ace64c6ae2d86a2b133ca4b4a6679da48" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>uint8_t</type>
@@ -1644,7 +1659,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="85" column="13" bodyfile="src/EvoX1EV2.h" bodystart="85" bodyend="85"/>
+        <location file="src/EvoX1EV2.h" line="86" column="13" bodyfile="src/EvoX1EV2.h" bodystart="86" bodyend="86"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a84a7ef01f952ab7f8cfa8e08784d8f80" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1659,7 +1674,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="87" column="10"/>
+        <location file="src/EvoX1EV2.h" line="88" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1af9aa6e955513c8f729dd5aba7e859773" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1682,7 +1697,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="89" column="10"/>
+        <location file="src/EvoX1EV2.h" line="90" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ae3a9c5d24016ade7e7f531a01d41cb9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1704,7 +1719,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="90" column="10"/>
+        <location file="src/EvoX1EV2.h" line="91" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1ae904adcce7db9f7c679fab02c66f2d83" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1718,7 +1733,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="91" column="10"/>
+        <location file="src/EvoX1EV2.h" line="92" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a0fa2ed4d7a1238776112917f67f6ee07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1732,7 +1747,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="92" column="10"/>
+        <location file="src/EvoX1EV2.h" line="93" column="10"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -1748,7 +1763,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="94" column="10"/>
+        <location file="src/EvoX1EV2.h" line="95" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a78f21efcf94fac0c56282dbecabc44c2" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -1770,7 +1785,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="95" column="10"/>
+        <location file="src/EvoX1EV2.h" line="96" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a2c817f22675020952706ce5cec03585e" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1805,7 +1820,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="96" column="10"/>
+        <location file="src/EvoX1EV2.h" line="97" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1EV2_1a4c74c7378db288215ab9d2e673a1f194" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -1827,7 +1842,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/EvoX1EV2.h" line="97" column="10"/>
+        <location file="src/EvoX1EV2.h" line="98" column="10"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -1859,7 +1874,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="src/EvoX1EV2.h" line="15" column="1" bodyfile="src/EvoX1EV2.h" bodystart="15" bodyend="109"/>
+    <location file="src/EvoX1EV2.h" line="15" column="1" bodyfile="src/EvoX1EV2.h" bodystart="15" bodyend="110"/>
     <listofallmembers>
       <member refid="classEvoX1EV2_1a13807b29ab068256fea85b31d315c8eb" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_batchSupported</name></member>
       <member refid="classEvoX1EV2_1a147c05e900e3d2c99c058a4c2eb094d8" prot="private" virt="non-virtual"><scope>EvoX1EV2</scope><name>_begun</name></member>
@@ -1918,6 +1933,7 @@
       <member refid="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getI2CChannelCount</name></member>
       <member refid="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getMotorCount</name></member>
       <member refid="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getRGBCount</name></member>
+      <member refid="classEvoController_1a1ee2951875292f24c42d67f270629227" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getSavedBoardName</name></member>
       <member refid="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getServoCount</name></member>
       <member refid="classEvoX1EV2_1afd5acffdb4b4797ae42b16c6fdafb520" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>getTopBattery</name></member>
       <member refid="classEvoX1EV2_1a5650dc81ee7d65d3de1904ed3c4450cf" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>GPIO1</name></member>
@@ -1961,6 +1977,7 @@
       <member refid="classEvoX1EV2_1a41e403302bfaa82a869b9a8271e6a2cb" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>ID</name></member>
       <member refid="classEvoX1EV2_1ace64c6ae2d86a2b133ca4b4a6679da48" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>lastStatus</name></member>
       <member refid="classEvoX1EV2_1ad75939c5fed8d6d217a9bd2f143174e2" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Miso</name></member>
+      <member refid="classEvoX1EV2_1a2a804d289044a36008b7ba07952979d2" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>MODEL</name></member>
       <member refid="classEvoX1EV2_1aece6dbf0d9498c4ff47485cde6503322" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>Mosi</name></member>
       <member refid="classEvoX1EV2_1abfef1154ca8905e925397f3b24e866a6" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>MOTOR_COUNT</name></member>
       <member refid="classEvoX1EV2_1ad3a694a29680db93618d2432ff7a25e0" prot="public" virt="non-virtual"><scope>EvoX1EV2</scope><name>motorBatch</name></member>

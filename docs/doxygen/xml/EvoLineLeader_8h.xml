@@ -132,6 +132,22 @@
         <location file="src/sensors/EvoLineLeader.h" line="16" column="9" bodyfile="src/sensors/EvoLineLeader.h" bodystart="16" bodyend="-1"/>
       </memberdef>
     </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="EvoLineLeader_8h_1a3c601c6fefae3d72246e8082eec228d4" prot="public" static="no">
+        <type>EvoLineLeader</type>
+        <definition>using EvoLineSensor =  EvoLineLeader</definition>
+        <argsstring></argsstring>
+        <name>EvoLineSensor</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The same sensor under its MicroPython name. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/sensors/EvoLineLeader.h" line="74" column="1" bodyfile="src/sensors/EvoLineLeader.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -183,7 +199,9 @@
 <codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">byte</highlight><highlight class="normal"><sp/>getOversamplingRatio();</highlight></codeline>
 <codeline lineno="71"><highlight class="normal">};</highlight></codeline>
 <codeline lineno="72"><highlight class="normal"></highlight></codeline>
-<codeline lineno="73"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal">EvoLineSensor<sp/>=<sp/>EvoLineLeader;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
     </programlisting>
     <location file="src/sensors/EvoLineLeader.h"/>
   </compounddef>

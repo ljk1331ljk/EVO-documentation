@@ -64,7 +64,7 @@
     <briefdescription>
     </briefdescription>
     <detaileddescription>
-<para>Speeds of <ref refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" kindref="member">straight()</ref> and <ref refid="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" kindref="member">turn()</ref>. </para>
+<para>Speeds of <ref refid="classEvoMotorPair_1a38bafccd9f7d017bb0107209e0482436" kindref="member">straight()</ref> and <ref refid="classEvoMotorPair_1a9f0aa07a029f51c91a361c326314d33c" kindref="member">turn()</ref>. </para>
     </detaileddescription>
     <collaborationgraph>
       <node id="1">

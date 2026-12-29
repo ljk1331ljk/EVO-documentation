@@ -3,26 +3,254 @@
   <compounddef id="EvoSensors_8h" kind="file" language="C++">
     <compoundname>EvoSensors.h</compoundname>
     <includes refid="EvoParameters_8h" local="yes">EvoParameters.h</includes>
-    <includes refid="EvoMotion_8h" local="yes">../robotics/EvoMotion.h</includes>
     <includes refid="EV3ColorSensor_8h" local="yes">../sensors/EV3ColorSensor.h</includes>
     <includes refid="EV3TouchSensor_8h" local="yes">../sensors/EV3TouchSensor.h</includes>
+    <includes refid="EvoIMU_8h" local="yes">../sensors/EvoIMU.h</includes>
     <includes refid="EvoRGBColorSensor_8h" local="yes">../sensors/EvoRGBColorSensor.h</includes>
     <includes refid="EvoTOF_8h" local="yes">../sensors/EvoTOF.h</includes>
     <includes refid="EvoTriButton_8h" local="yes">../sensors/EvoTriButton.h</includes>
     <includedby refid="Evo_8h" local="yes">src/Evo.h</includedby>
     <incdepgraph>
-      <node id="24">
+      <node id="32">
         <label>../EvoX1EV2.h</label>
         <link refid="EvoX1EV2_8h_source"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="33" relation="include">
         </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>BoardChoice.h</label>
+        <link refid="BoardChoice_8h_source"/>
+      </node>
+      <node id="19">
+        <label>ControllerDefinition.h</label>
+        <link refid="ControllerDefinition_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>EvoController.h</label>
+        <link refid="EvoController_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>EvoX1E.h</label>
+        <link refid="EvoX1E_8h_source"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>EvoX1P.h</label>
+        <link refid="EvoX1P_8h_source"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>../controllers/SelectedController.h</label>
+        <link refid="SelectedController_8h_source"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>../helper/AdafruitSensors/Adafruit_BNO055.h</label>
+        <link refid="Adafruit__BNO055_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>Adafruit_I2CDevice.h</label>
+        <link refid="Adafruit__I2CDevice_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>../helper/AdafruitSensors/Adafruit_PWMServoDriver.h</label>
+        <link refid="Adafruit__PWMServoDriver_8h"/>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>Adafruit_Sensor.h</label>
+        <link refid="Adafruit__Sensor_8h_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>../helper/AdafruitSensors/Adafruit_TCS34725.h</label>
+        <link refid="Adafruit__TCS34725_8h"/>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>../helper/ESP32Encoder/ESP32Encoder.h</label>
+        <link refid="ESP32Encoder_8h_source"/>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>../helper/EvoBoardDisplay.h</label>
+        <link refid="EvoBoardDisplay_8h_source"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>EvoI2CDevice.h</label>
+        <link refid="EvoI2CDevice_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>../helper/EvoPWMDriver.h</label>
+        <link refid="EvoPWMDriver_8h_source"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>../helper/EvoSensorPort.h</label>
+        <link refid="EvoSensorPort_8h_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>helper/EvoX1EV2Protocol.h</label>
+        <link refid="EvoX1EV2Protocol_8h_source"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>Delegate.h</label>
+        <link refid="Delegate_8h_source"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>SoftwareSerial/SoftwareSerial.h</label>
+        <link refid="SoftwareSerial_8h_source"/>
         <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>circular_queue.h</label>
+        <link refid="circular__queue_8h_source"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>helper/Tones.h</label>
+        <link refid="Tones_8h_source"/>
+      </node>
+      <node id="24">
+        <label>U8g2/U8g2lib.h</label>
+        <link refid="U8g2lib_8h_source"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>U8x8lib.h</label>
+        <link refid="U8x8lib_8h_source"/>
         <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>clib/u8g2.h</label>
+        <link refid="u8g2_8h_source"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>clib/u8x8.h</label>
+        <link refid="u8x8_8h_source"/>
+        <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="27" relation="include">
         </childnode>
@@ -31,245 +259,79 @@
         <childnode refid="29" relation="include">
         </childnode>
       </node>
-      <node id="9">
-        <label>BoardChoice.h</label>
-        <link refid="BoardChoice_8h_source"/>
-      </node>
-      <node id="11">
-        <label>ControllerDefinition.h</label>
-        <link refid="ControllerDefinition_8h_source"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-      </node>
-      <node id="12">
-        <label>EvoController.h</label>
-        <link refid="EvoController_8h_source"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="13" relation="include">
-        </childnode>
-      </node>
-      <node id="10">
-        <label>EvoX1E.h</label>
-        <link refid="EvoX1E_8h_source"/>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-      </node>
-      <node id="23">
-        <label>EvoX1P.h</label>
-        <link refid="EvoX1P_8h_source"/>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-      </node>
-      <node id="8">
-        <label>../controllers/SelectedController.h</label>
-        <link refid="SelectedController_8h_source"/>
-        <childnode refid="9" relation="include">
-        </childnode>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="24" relation="include">
-        </childnode>
-      </node>
-      <node id="31">
-        <label>Adafruit_I2CDevice.h</label>
-        <link refid="Adafruit__I2CDevice_8h_source"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="7" relation="include">
-        </childnode>
-      </node>
-      <node id="30">
-        <label>../helper/AdafruitSensors/Adafruit_PWMServoDriver.h</label>
-        <link refid="Adafruit__PWMServoDriver_8h"/>
-        <childnode refid="31" relation="include">
-        </childnode>
-        <childnode refid="3" relation="include">
-        </childnode>
-      </node>
-      <node id="51">
-        <label>../helper/AdafruitSensors/Adafruit_TCS34725.h</label>
-        <link refid="Adafruit__TCS34725_8h"/>
-        <childnode refid="52" relation="include">
-        </childnode>
-        <childnode refid="31" relation="include">
-        </childnode>
-      </node>
-      <node id="32">
-        <label>../helper/ESP32Encoder/ESP32Encoder.h</label>
-        <link refid="ESP32Encoder_8h_source"/>
-        <childnode refid="33" relation="include">
-        </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="35" relation="include">
-        </childnode>
-        <childnode refid="36" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-      </node>
-      <node id="13">
-        <label>../helper/EvoBoardDisplay.h</label>
-        <link refid="EvoBoardDisplay_8h_source"/>
-        <childnode refid="14" relation="include">
-        </childnode>
-        <childnode refid="15" relation="include">
-        </childnode>
-      </node>
-      <node id="14">
-        <label>EvoI2CDevice.h</label>
-        <link refid="EvoI2CDevice_8h_source"/>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="7" relation="include">
-        </childnode>
-        <childnode refid="11" relation="include">
-        </childnode>
-      </node>
-      <node id="6">
-        <label>../helper/EvoPWMDriver.h</label>
-        <link refid="EvoPWMDriver_8h_source"/>
-        <childnode refid="7" relation="include">
-        </childnode>
-        <childnode refid="8" relation="include">
-        </childnode>
-        <childnode refid="30" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
-        </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-      </node>
-      <node id="39">
-        <label>../helper/EvoSensorPort.h</label>
-        <link refid="EvoSensorPort_8h_source"/>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="3" relation="include">
-        </childnode>
-        <childnode refid="40" relation="include">
-        </childnode>
-        <childnode refid="41" relation="include">
-        </childnode>
-        <childnode refid="8" relation="include">
-        </childnode>
-      </node>
-      <node id="29">
-        <label>helper/EvoX1EV2Protocol.h</label>
-        <link refid="EvoX1EV2Protocol_8h_source"/>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-      </node>
-      <node id="46">
-        <label>Delegate.h</label>
-        <link refid="Delegate_8h_source"/>
-        <childnode refid="40" relation="include">
-        </childnode>
-        <childnode refid="47" relation="include">
-        </childnode>
-      </node>
-      <node id="41">
-        <label>SoftwareSerial/SoftwareSerial.h</label>
-        <link refid="SoftwareSerial_8h_source"/>
-        <childnode refid="42" relation="include">
-        </childnode>
-        <childnode refid="48" relation="include">
-        </childnode>
-      </node>
-      <node id="42">
-        <label>circular_queue.h</label>
-        <link refid="circular__queue_8h_source"/>
-        <childnode refid="43" relation="include">
-        </childnode>
-        <childnode refid="44" relation="include">
-        </childnode>
-        <childnode refid="45" relation="include">
-        </childnode>
-        <childnode refid="46" relation="include">
-        </childnode>
-      </node>
-      <node id="26">
-        <label>helper/Tones.h</label>
-        <link refid="Tones_8h_source"/>
-      </node>
-      <node id="15">
-        <label>U8g2/U8g2lib.h</label>
-        <link refid="U8g2lib_8h_source"/>
-        <childnode refid="16" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-      </node>
-      <node id="16">
-        <label>U8x8lib.h</label>
-        <link refid="U8x8lib_8h_source"/>
-        <childnode refid="17" relation="include">
-        </childnode>
-      </node>
-      <node id="22">
-        <label>clib/u8g2.h</label>
-        <link refid="u8g2_8h_source"/>
-        <childnode refid="17" relation="include">
-        </childnode>
-      </node>
-      <node id="17">
-        <label>clib/u8x8.h</label>
-        <link refid="u8x8_8h_source"/>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
-        </childnode>
-      </node>
-      <node id="54">
+      <node id="64">
         <label>../helper/VL53L0X.h</label>
         <link refid="VL53L0X_8h_source"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="7" relation="include">
+        <childnode refid="23" relation="include">
         </childnode>
       </node>
-      <node id="5">
-        <label>../motors/EvoMotor.h</label>
-        <link refid="EvoMotor_8h"/>
+      <node id="41">
+        <label>../utility/imumaths.h</label>
+        <link refid="imumaths_8h_source"/>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>matrix.h</label>
+        <link refid="matrix_8h_source"/>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="8" relation="include">
+        <childnode refid="43" relation="include">
         </childnode>
-        <childnode refid="32" relation="include">
+        <childnode refid="44" relation="include">
         </childnode>
-        <childnode refid="27" relation="include">
+      </node>
+      <node id="46">
+        <label>quaternion.h</label>
+        <link refid="quaternion_8h_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>vector.h</label>
+        <link refid="vector_8h_source"/>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>../motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
         </childnode>
         <childnode refid="35" relation="include">
         </childnode>
-        <childnode refid="24" relation="include">
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
         </childnode>
         <childnode refid="2" relation="include">
         </childnode>
-        <childnode refid="37" relation="include">
+        <childnode refid="59" relation="include">
         </childnode>
       </node>
-      <node id="37">
+      <node id="59">
         <label>EvoMotorProfile.h</label>
         <link refid="EvoMotorProfile_8h"/>
       </node>
@@ -288,54 +350,66 @@
         </childnode>
         <childnode refid="38" relation="include">
         </childnode>
-        <childnode refid="49" relation="include">
+        <childnode refid="39" relation="include">
         </childnode>
-        <childnode refid="50" relation="include">
+        <childnode refid="60" relation="include">
         </childnode>
-        <childnode refid="53" relation="include">
+        <childnode refid="63" relation="include">
         </childnode>
-        <childnode refid="55" relation="include">
+        <childnode refid="65" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>../robotics/EvoMotion.h</label>
+        <link refid="EvoMotion_8h"/>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
         </childnode>
       </node>
       <node id="4">
-        <label>../robotics/EvoMotion.h</label>
-        <link refid="EvoMotion_8h"/>
+        <label>../sensors/EV3ColorSensor.h</label>
+        <link refid="EV3ColorSensor_8h_source"/>
         <childnode refid="5" relation="include">
-        </childnode>
-        <childnode refid="37" relation="include">
         </childnode>
       </node>
       <node id="38">
-        <label>../sensors/EV3ColorSensor.h</label>
-        <link refid="EV3ColorSensor_8h_source"/>
-        <childnode refid="39" relation="include">
-        </childnode>
-      </node>
-      <node id="49">
         <label>../sensors/EV3TouchSensor.h</label>
         <link refid="EV3TouchSensor_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="39" relation="include">
+        <childnode refid="5" relation="include">
         </childnode>
       </node>
-      <node id="50">
+      <node id="39">
+        <label>../sensors/EvoIMU.h</label>
+        <link refid="EvoIMU_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+      </node>
+      <node id="60">
         <label>../sensors/EvoRGBColorSensor.h</label>
         <link refid="EvoRGBColorSensor_8h"/>
-        <childnode refid="14" relation="include">
+        <childnode refid="22" relation="include">
         </childnode>
-        <childnode refid="51" relation="include">
+        <childnode refid="61" relation="include">
         </childnode>
       </node>
-      <node id="53">
+      <node id="63">
         <label>../sensors/EvoTOF.h</label>
         <link refid="EvoTOF_8h"/>
-        <childnode refid="14" relation="include">
+        <childnode refid="22" relation="include">
         </childnode>
-        <childnode refid="54" relation="include">
+        <childnode refid="64" relation="include">
         </childnode>
       </node>
-      <node id="55">
+      <node id="65">
         <label>../sensors/EvoTriButton.h</label>
         <link refid="EvoTriButton_8h"/>
         <childnode refid="3" relation="include">
@@ -344,62 +418,71 @@
       <node id="3">
         <label>Arduino.h</label>
       </node>
-      <node id="25">
+      <node id="33">
         <label>SPI.h</label>
       </node>
-      <node id="48">
+      <node id="15">
         <label>Stream.h</label>
       </node>
-      <node id="52">
+      <node id="62">
         <label>WProgram.h</label>
       </node>
-      <node id="7">
+      <node id="23">
         <label>Wire.h</label>
       </node>
-      <node id="45">
+      <node id="12">
         <label>algorithm</label>
       </node>
-      <node id="43">
+      <node id="10">
         <label>atomic</label>
       </node>
-      <node id="47">
+      <node id="14">
         <label>cstddef</label>
       </node>
-      <node id="33">
+      <node id="55">
         <label>driver/gpio.h</label>
       </node>
-      <node id="34">
+      <node id="56">
         <label>driver/pcnt.h</label>
       </node>
-      <node id="27">
+      <node id="35">
         <label>freertos/FreeRTOS.h</label>
       </node>
-      <node id="36">
+      <node id="58">
         <label>freertos/portable.h</label>
       </node>
-      <node id="28">
+      <node id="36">
         <label>freertos/semphr.h</label>
       </node>
-      <node id="35">
+      <node id="57">
         <label>freertos/task.h</label>
       </node>
-      <node id="40">
+      <node id="7">
         <label>functional</label>
       </node>
-      <node id="21">
+      <node id="29">
         <label>limits.h</label>
       </node>
-      <node id="44">
+      <node id="45">
+        <label>math.h</label>
+      </node>
+      <node id="11">
         <label>memory</label>
       </node>
-      <node id="19">
+      <node id="27">
         <label>stdarg.h</label>
       </node>
-      <node id="20">
+      <node id="28">
         <label>stddef.h</label>
       </node>
-      <node id="18">
+      <node id="6">
         <label>stdint.h</label>
+      </node>
+      <node id="47">
+        <label>stdlib.h</label>
+      </node>
+      <node id="43">
+        <label>string.h</label>
       </node>
     </incdepgraph>
     <invincdepgraph>
@@ -420,153 +503,99 @@
         </childnode>
       </node>
     </invincdepgraph>
-    <innerclass refid="classevolib_1_1ColorSensor" prot="public">evolib::ColorSensor</innerclass>
-    <innerclass refid="classevolib_1_1DistanceSensor" prot="public">evolib::DistanceSensor</innerclass>
-    <innerclass refid="classevolib_1_1IMU" prot="public">evolib::IMU</innerclass>
-    <innerclass refid="structevolib_1_1IMU_1_1Tilt" prot="public">evolib::IMU::Tilt</innerclass>
+    <innerclass refid="classevolib_1_1EvoColorSensor" prot="public">evolib::EvoColorSensor</innerclass>
     <innerclass refid="classevolib_1_1TouchSensor" prot="public">evolib::TouchSensor</innerclass>
     <innerclass refid="classevolib_1_1EV3ColorSensor" prot="public">evolib::EV3ColorSensor</innerclass>
     <innerclass refid="classevolib_1_1Buttons" prot="public">evolib::Buttons</innerclass>
     <innernamespace refid="namespaceevolib">evolib</innernamespace>
     <briefdescription>
-<para>Pybricks-style sensors: ColorSensor, DistanceSensor, IMU, TouchSensor, <ref refid="classEV3ColorSensor" kindref="compound">EV3ColorSensor</ref> and Buttons. </para>
+<para>Pybricks-style sensors: EvoColorSensor, TouchSensor, <ref refid="classEV3ColorSensor" kindref="compound">EV3ColorSensor</ref> and Buttons. <ref refid="classEvoIMU" kindref="compound">EvoIMU</ref> and <ref refid="classEvoTOF" kindref="compound">EvoTOF</ref> are in their own files. </para>
     </briefdescription>
     <detaileddescription>
 <para>Sensors connect at the first reading. begin() is optional and tells whether the sensor answers. I2C sensors and the screen may be used from several tasks. </para>
     </detaileddescription>
     <programlisting>
 <codeline lineno="1"><highlight class="normal"></highlight></codeline>
-<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EVO_SENSORS_H</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_SENSORS_H</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="11"><highlight class="normal"></highlight></codeline>
-<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoParameters_8h" kindref="compound">EvoParameters.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../robotics/EvoMotion.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>EVO_SENSORS_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_SENSORS_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="EvoParameters_8h" kindref="compound">EvoParameters.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EV3ColorSensor.h&quot;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EV3TouchSensor.h&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoRGBColorSensor.h&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoTOF.h&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoTriButton.h&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="19"><highlight class="normal"></highlight></codeline>
-<codeline lineno="20"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Not<sp/>included<sp/>here:<sp/>its<sp/>headers<sp/>define<sp/>a<sp/>namespace<sp/>called<sp/>imu,<sp/>a<sp/>likely<sp/>variable<sp/>name.</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref>;</highlight></codeline>
-<codeline lineno="22"><highlight class="normal"></highlight></codeline>
-<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">evolib</highlight></codeline>
-<codeline lineno="24"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="26" refid="classevolib_1_1ColorSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1ColorSensor" kindref="compound">ColorSensor</ref></highlight></codeline>
-<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>MaxColors<sp/>=<sp/>12;</highlight></codeline>
-<codeline lineno="30"><highlight class="normal"></highlight></codeline>
-<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1ColorSensor" kindref="compound">ColorSensor</ref>(I2CChannel<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
-<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin();</highlight></codeline>
-<codeline lineno="33"><highlight class="normal"></highlight></codeline>
-<codeline lineno="35" refid="classevolib_1_1ColorSensor_1a6d4f7ce06271d3ff776ca7395b241bad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/><ref refid="classevolib_1_1ColorSensor_1a6d4f7ce06271d3ff776ca7395b241bad" kindref="member">color</ref>();</highlight></codeline>
-<codeline lineno="37" refid="classevolib_1_1ColorSensor_1abdd73a63a3593a94a701181e9baf10f3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/><ref refid="classevolib_1_1ColorSensor_1abdd73a63a3593a94a701181e9baf10f3" kindref="member">hsv</ref>();</highlight></codeline>
-<codeline lineno="39" refid="classevolib_1_1ColorSensor_1abc5a525e5ebf7d22489be84ed5466a26" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1ColorSensor_1abc5a525e5ebf7d22489be84ed5466a26" kindref="member">reflection</ref>();</highlight></codeline>
-<codeline lineno="40"><highlight class="normal"></highlight></codeline>
-<codeline lineno="42" refid="classevolib_1_1ColorSensor_1a237bee6cfd745323bb1dbb1b1cb16513" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1ColorSensor_1a237bee6cfd745323bb1dbb1b1cb16513" kindref="member">detectable_colors</ref>(std::initializer_list&lt;Color&gt;<sp/>colors);</highlight></codeline>
-<codeline lineno="44" refid="classevolib_1_1ColorSensor_1a3ce4955c3f6c5bb5e68dee602cf44260" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1ColorSensor_1a3ce4955c3f6c5bb5e68dee602cf44260" kindref="member">reflection_range</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>black,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>white);</highlight></codeline>
-<codeline lineno="46" refid="classevolib_1_1ColorSensor_1a36f261080471ff5a71e9dc2ac831cb71" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1ColorSensor_1a36f261080471ff5a71e9dc2ac831cb71" kindref="member">light</ref>();</highlight></codeline>
-<codeline lineno="47"><highlight class="normal"></highlight></codeline>
-<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEvoRGBColorSensor" kindref="compound">EvoRGBColorSensor</ref><sp/>_sensor;</highlight></codeline>
-<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_ready<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_black<sp/>=<sp/>0,<sp/>_white<sp/>=<sp/>1024;</highlight></codeline>
-<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/>_colors[MaxColors]<sp/>=<sp/>{<ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(0),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(60),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(120),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(240),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(0,<sp/>0,<sp/>100),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(0,<sp/>0,<sp/>0)};</highlight></codeline>
-<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_count<sp/>=<sp/>6;</highlight></codeline>
-<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>read(uint16_t<sp/>(&amp;rgbc)[4]);</highlight></codeline>
-<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
-<codeline lineno="56"><highlight class="normal"></highlight></codeline>
-<codeline lineno="58" refid="classevolib_1_1DistanceSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1DistanceSensor" kindref="compound">DistanceSensor</ref></highlight></codeline>
-<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1DistanceSensor" kindref="compound">DistanceSensor</ref>(I2CChannel<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
-<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin();</highlight></codeline>
-<codeline lineno="64" refid="classevolib_1_1DistanceSensor_1a1a505e97988d9a46b5469a27167170fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1DistanceSensor_1a1a505e97988d9a46b5469a27167170fc" kindref="member">distance</ref>();</highlight></codeline>
-<codeline lineno="65"><highlight class="normal"></highlight></codeline>
-<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEvoTOF" kindref="compound">EvoTOF</ref><sp/>_sensor;</highlight></codeline>
-<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_ready<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoIMU.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoRGBColorSensor.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoTOF.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../sensors/EvoTriButton.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal">evolib</highlight></codeline>
+<codeline lineno="22"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="24" refid="classevolib_1_1EvoColorSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1EvoColorSensor" kindref="compound">EvoColorSensor</ref></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">constexpr</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>MaxColors<sp/>=<sp/>12;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1EvoColorSensor" kindref="compound">EvoColorSensor</ref>(I2CChannel<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin();</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="classevolib_1_1EvoColorSensor_1a37c6c0619696d9c08c8ffcceb7c52117" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/><ref refid="classevolib_1_1EvoColorSensor_1a37c6c0619696d9c08c8ffcceb7c52117" kindref="member">color</ref>();</highlight></codeline>
+<codeline lineno="35" refid="classevolib_1_1EvoColorSensor_1a991a8bff60821952e2ecf344237be9cf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/><ref refid="classevolib_1_1EvoColorSensor_1a991a8bff60821952e2ecf344237be9cf" kindref="member">hsv</ref>();</highlight></codeline>
+<codeline lineno="37" refid="classevolib_1_1EvoColorSensor_1ab015b31aec3aa7468985bf8c36671ff5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1EvoColorSensor_1ab015b31aec3aa7468985bf8c36671ff5" kindref="member">reflection</ref>();</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="classevolib_1_1EvoColorSensor_1a46dc8de9df19ade99c977d86bfcccca1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1EvoColorSensor_1a46dc8de9df19ade99c977d86bfcccca1" kindref="member">detectable_colors</ref>(std::initializer_list&lt;Color&gt;<sp/>colors);</highlight></codeline>
+<codeline lineno="42" refid="classevolib_1_1EvoColorSensor_1a32ccefaf96840bbf0f97e23d5c763346" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1EvoColorSensor_1a32ccefaf96840bbf0f97e23d5c763346" kindref="member">reflection_range</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>black,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>white);</highlight></codeline>
+<codeline lineno="44" refid="classevolib_1_1EvoColorSensor_1acda61717e79d346c2149f4346caebc77" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1EvoColorSensor_1acda61717e79d346c2149f4346caebc77" kindref="member">light</ref>();</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEvoRGBColorSensor" kindref="compound">EvoRGBColorSensor</ref><sp/>_sensor;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_ready<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_black<sp/>=<sp/>0,<sp/>_white<sp/>=<sp/>1024;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/>_colors[MaxColors]<sp/>=<sp/>{<ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(0),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(60),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(120),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(240),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(0,<sp/>0,<sp/>100),<sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref>(0,<sp/>0,<sp/>0)};</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_count<sp/>=<sp/>6;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>read(uint16_t<sp/>(&amp;rgbc)[4]);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>names<sp/>before<sp/>all<sp/>of<sp/>them<sp/>had<sp/>Evo<sp/>in<sp/>front.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal">ColorSensor<sp/>=<sp/>EvoColorSensor;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal">DistanceSensor<sp/>=<sp/><ref refid="classEvoTOF" kindref="compound">::EvoTOF</ref>;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal">IMU<sp/>=<sp/><ref refid="classEvoIMU" kindref="compound">::EvoIMU</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="classevolib_1_1TouchSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1TouchSensor" kindref="compound">TouchSensor</ref></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1TouchSensor" kindref="compound">TouchSensor</ref>(SensorPort<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>pressed()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>_sensor.getButton();<sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEV3TouchSensor" kindref="compound">::EV3TouchSensor</ref><sp/>_sensor;</highlight></codeline>
 <codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
 <codeline lineno="70"><highlight class="normal"></highlight></codeline>
-<codeline lineno="75" refid="classevolib_1_1IMU" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>EvoHeading</highlight></codeline>
-<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">Tilt</highlight></codeline>
-<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>pitch,<sp/>roll;</highlight></codeline>
-<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight></codeline>
-<codeline lineno="82"><highlight class="normal"></highlight></codeline>
-<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref>(I2CChannel<sp/>port)<sp/>:<sp/>_port(port)<sp/>{}</highlight></codeline>
-<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1IMU" kindref="compound">~IMU</ref>();</highlight></codeline>
-<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref><sp/>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref><sp/>&amp;operator=(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU" kindref="compound">IMU</ref><sp/>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin();</highlight></codeline>
-<codeline lineno="88"><highlight class="normal"></highlight></codeline>
-<codeline lineno="90" refid="classevolib_1_1IMU_1a251c16331ec395ef76cf31a380215ece" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU_1a251c16331ec395ef76cf31a380215ece" kindref="member">ready</ref>();</highlight></codeline>
-<codeline lineno="92" refid="classevolib_1_1IMU_1aeea9c85011c8f07244ecd68b97bd7d43" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU_1aeea9c85011c8f07244ecd68b97bd7d43" kindref="member">stationary</ref>();</highlight></codeline>
-<codeline lineno="94" refid="classevolib_1_1IMU_1ae2773104dd147f2882f04fece59f9f61" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU_1ae2773104dd147f2882f04fece59f9f61" kindref="member">heading</ref>();</highlight></codeline>
-<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>reset_heading(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>angle<sp/>=<sp/>0);</highlight></codeline>
-<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Tilt<sp/>tilt();</highlight></codeline>
-<codeline lineno="98" refid="classevolib_1_1IMU_1a697d020fca7bc6869e905d09e7f30cd4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU_1a697d020fca7bc6869e905d09e7f30cd4" kindref="member">angular_velocity</ref>(Axis<sp/>axis);</highlight></codeline>
-<codeline lineno="100" refid="classevolib_1_1IMU_1a3943877e9ce2e0b5b1492580882fbdfb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU_1a3943877e9ce2e0b5b1492580882fbdfb" kindref="member">acceleration</ref>(Axis<sp/>axis);</highlight></codeline>
-<codeline lineno="101"><highlight class="normal"></highlight></codeline>
-<codeline lineno="103" refid="classevolib_1_1IMU_1aeee4afd67b71ff87e3f9c6cd71ffc5b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1IMU_1aeee4afd67b71ff87e3f9c6cd71ffc5b7" kindref="member">startHeading</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>latestHeading(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>&amp;degrees,<sp/>uint32_t<sp/>&amp;us)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="105"><highlight class="normal"></highlight></codeline>
-<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>I2CChannel<sp/>_port;</highlight></codeline>
-<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>_address<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref><sp/>*_sensor<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_last<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>_turned<sp/>=<sp/>0,<sp/>_offset<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>_measuredUs<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_restarted<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>TaskHandle_t<sp/>_task<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>portMUX_TYPE<sp/>_mux<sp/>=<sp/>portMUX_INITIALIZER_UNLOCKED;</highlight></codeline>
-<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>read(uint8_t<sp/>reg,<sp/>uint8_t<sp/>*data,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
-<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>vector(uint8_t<sp/>reg,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>scale,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>(&amp;v)[3]);</highlight></codeline>
-<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>measure();</highlight></codeline>
-<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>run(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*imu);</highlight></codeline>
-<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
-<codeline lineno="121"><highlight class="normal"></highlight></codeline>
-<codeline lineno="123" refid="classevolib_1_1TouchSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1TouchSensor" kindref="compound">TouchSensor</ref></highlight></codeline>
-<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1TouchSensor" kindref="compound">TouchSensor</ref>(SensorPort<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
-<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>pressed()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>_sensor.getButton();<sp/>}</highlight></codeline>
-<codeline lineno="128"><highlight class="normal"></highlight></codeline>
-<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEV3TouchSensor" kindref="compound">::EV3TouchSensor</ref><sp/>_sensor;</highlight></codeline>
-<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
-<codeline lineno="132"><highlight class="normal"></highlight></codeline>
-<codeline lineno="134" refid="classevolib_1_1EV3ColorSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1EV3ColorSensor" kindref="compound">EV3ColorSensor</ref></highlight></codeline>
-<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1EV3ColorSensor" kindref="compound">EV3ColorSensor</ref>(SensorPort<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
-<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin();</highlight></codeline>
-<codeline lineno="140" refid="classevolib_1_1EV3ColorSensor_1a171c3d7122b3becedf6c2b8e6b3f262d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/><ref refid="classevolib_1_1EV3ColorSensor_1a171c3d7122b3becedf6c2b8e6b3f262d" kindref="member">color</ref>();</highlight></codeline>
-<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>reflection();</highlight></codeline>
-<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>ambient();</highlight></codeline>
-<codeline lineno="143"><highlight class="normal"></highlight></codeline>
-<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEV3ColorSensor" kindref="compound">::EV3ColorSensor</ref><sp/>_sensor;</highlight></codeline>
-<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_ready<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
-<codeline lineno="148"><highlight class="normal"></highlight></codeline>
-<codeline lineno="150" refid="classevolib_1_1Buttons" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1Buttons" kindref="compound">Buttons</ref></highlight></codeline>
-<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1Buttons" kindref="compound">Buttons</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pin)<sp/>:<sp/>_buttons(pin)<sp/>{}</highlight></codeline>
-<codeline lineno="155" refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" kindref="member">pressed</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>_buttons.getButtonPressed();<sp/>}</highlight></codeline>
-<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" kindref="member">pressed</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>button)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" kindref="member">pressed</ref>()<sp/>==<sp/>button;<sp/>}</highlight></codeline>
-<codeline lineno="157"><highlight class="normal"></highlight></codeline>
-<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>::EvoTriButton<sp/>_buttons;</highlight></codeline>
-<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
-<codeline lineno="161"><highlight class="normal">}</highlight></codeline>
-<codeline lineno="162"><highlight class="normal"></highlight></codeline>
-<codeline lineno="163"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="72" refid="classevolib_1_1EV3ColorSensor" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1EV3ColorSensor" kindref="compound">EV3ColorSensor</ref></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1EV3ColorSensor" kindref="compound">EV3ColorSensor</ref>(SensorPort<sp/>port)<sp/>:<sp/>_sensor(port)<sp/>{}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>begin();</highlight></codeline>
+<codeline lineno="78" refid="classevolib_1_1EV3ColorSensor_1a171c3d7122b3becedf6c2b8e6b3f262d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structevolib_1_1Color" kindref="compound">Color</ref><sp/><ref refid="classevolib_1_1EV3ColorSensor_1a171c3d7122b3becedf6c2b8e6b3f262d" kindref="member">color</ref>();</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>reflection();</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>ambient();</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classEV3ColorSensor" kindref="compound">::EV3ColorSensor</ref><sp/>_sensor;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_ready<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="classevolib_1_1Buttons" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classevolib_1_1Buttons" kindref="compound">Buttons</ref></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="classevolib_1_1Buttons" kindref="compound">Buttons</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pin)<sp/>:<sp/>_buttons(pin)<sp/>{}</highlight></codeline>
+<codeline lineno="93" refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" kindref="member">pressed</ref>()<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>_buttons.getButtonPressed();<sp/>}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" kindref="member">pressed</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>button)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="classevolib_1_1Buttons_1ab14adbd11a32a00a4679f438ce219c8d" kindref="member">pressed</ref>()<sp/>==<sp/>button;<sp/>}</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>::EvoTriButton<sp/>_buttons;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="99"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
     </programlisting>
     <location file="src/pybricks/EvoSensors.h"/>
   </compounddef>

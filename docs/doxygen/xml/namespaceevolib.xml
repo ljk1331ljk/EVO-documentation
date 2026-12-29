@@ -7,12 +7,10 @@
     <innerclass refid="structevolib_1_1Button" prot="public">evolib::Button</innerclass>
     <innerclass refid="classevolib_1_1Buttons" prot="public">evolib::Buttons</innerclass>
     <innerclass refid="structevolib_1_1Color" prot="public">evolib::Color</innerclass>
-    <innerclass refid="classevolib_1_1ColorSensor" prot="public">evolib::ColorSensor</innerclass>
-    <innerclass refid="classevolib_1_1DistanceSensor" prot="public">evolib::DistanceSensor</innerclass>
     <innerclass refid="classevolib_1_1EV3ColorSensor" prot="public">evolib::EV3ColorSensor</innerclass>
+    <innerclass refid="classevolib_1_1EvoColorSensor" prot="public">evolib::EvoColorSensor</innerclass>
     <innerclass refid="classevolib_1_1Hub" prot="public">evolib::Hub</innerclass>
     <innerclass refid="classevolib_1_1HubButtons" prot="public">evolib::HubButtons</innerclass>
-    <innerclass refid="classevolib_1_1IMU" prot="public">evolib::IMU</innerclass>
     <innerclass refid="classevolib_1_1Light" prot="public">evolib::Light</innerclass>
     <innerclass refid="classevolib_1_1PressedButtons" prot="public">evolib::PressedButtons</innerclass>
     <innerclass refid="classevolib_1_1Screen" prot="public">evolib::Screen</innerclass>
@@ -52,6 +50,50 @@
         <inbodydescription>
         </inbodydescription>
         <location file="src/pybricks/EvoParameters.h" line="14" column="5" bodyfile="src/pybricks/EvoParameters.h" bodystart="15" bodyend="19"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="EvoSensors_8h_1aefc2b148b541eb6a0ae77b2a77d3dbcb" prot="public" static="no">
+        <type><ref refid="classevolib_1_1EvoColorSensor" kindref="compound">EvoColorSensor</ref></type>
+        <definition>using evolib::ColorSensor = typedef EvoColorSensor</definition>
+        <argsstring></argsstring>
+        <name>ColorSensor</name>
+        <qualifiedname>evolib::ColorSensor</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="56" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EvoSensors_8h_1a457c6c2e8a7e61f4e4daa496dd28c00d" prot="public" static="no">
+        <type><ref refid="classEvoTOF" kindref="compound">::EvoTOF</ref></type>
+        <definition>using evolib::DistanceSensor = typedef ::EvoTOF</definition>
+        <argsstring></argsstring>
+        <name>DistanceSensor</name>
+        <qualifiedname>evolib::DistanceSensor</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="57" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="EvoSensors_8h_1aa9b6373aca532f9decc705685b4e648d" prot="public" static="no">
+        <type><ref refid="classEvoIMU" kindref="compound">::EvoIMU</ref></type>
+        <definition>using evolib::IMU = typedef ::EvoIMU</definition>
+        <argsstring></argsstring>
+        <name>IMU</name>
+        <qualifiedname>evolib::IMU</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/pybricks/EvoSensors.h" line="58" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="58" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">

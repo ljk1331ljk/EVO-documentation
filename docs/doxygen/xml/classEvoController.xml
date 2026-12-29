@@ -36,6 +36,21 @@
         </inbodydescription>
         <location file="src/controllers/EvoController.h" line="14" column="16"/>
       </memberdef>
+      <memberdef kind="function" id="classEvoController_1a1ee2951875292f24c42d67f270629227" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>String</type>
+        <definition>String EvoController::getSavedBoardName</definition>
+        <argsstring>() const</argsstring>
+        <name>getSavedBoardName</name>
+        <qualifiedname>EvoController::getSavedBoardName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>The board that is saved on the board itself, such as &quot;EvoX1EV2&quot;, or &quot;&quot; if none is. begin() prints a warning if it is not the board of this program; call Serial.begin() first to see it. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoController.h" line="17" column="12"/>
+      </memberdef>
       <memberdef kind="function" id="classEvoController_1af92859d985067f30ab6f166604907765" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>EvoControllerId</type>
         <definition>EvoControllerId EvoController::getControllerId</definition>
@@ -48,7 +63,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="15" column="21"/>
+        <location file="src/controllers/EvoController.h" line="18" column="21"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint8_t</type>
@@ -62,7 +77,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="16" column="13"/>
+        <location file="src/controllers/EvoController.h" line="19" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint8_t</type>
@@ -76,7 +91,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="17" column="13"/>
+        <location file="src/controllers/EvoController.h" line="20" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1aef4d86b7deba8cab6e44e61c505b822d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint8_t</type>
@@ -90,7 +105,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="18" column="13"/>
+        <location file="src/controllers/EvoController.h" line="21" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1adb2afa66ed91b818ac330ce5c179304d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint8_t</type>
@@ -104,7 +119,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="19" column="13"/>
+        <location file="src/controllers/EvoController.h" line="22" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint8_t</type>
@@ -118,7 +133,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="20" column="13"/>
+        <location file="src/controllers/EvoController.h" line="23" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ac1621de89a3c4638eeab072be58f9182" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -132,7 +147,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="22" column="10"/>
+        <location file="src/controllers/EvoController.h" line="25" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a9a0ac6659647f2a179facdeeedcde5c3" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -146,7 +161,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="23" column="10"/>
+        <location file="src/controllers/EvoController.h" line="26" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a48d6694d1baabbbc05edbe0bdfe9f8ea" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -160,7 +175,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="24" column="10"/>
+        <location file="src/controllers/EvoController.h" line="27" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a2f54e636edc5f7dc20b9d281b68ed001" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -174,7 +189,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="25" column="10"/>
+        <location file="src/controllers/EvoController.h" line="28" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a03a2a69e425623218e93a1f14b107e37" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -188,7 +203,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="26" column="10"/>
+        <location file="src/controllers/EvoController.h" line="29" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a3edc48c20d71bd74fe2daccf99397766" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -202,7 +217,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="27" column="10"/>
+        <location file="src/controllers/EvoController.h" line="30" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ae786d4fe27f717419ab1dd2064eb08c1" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -216,7 +231,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="28" column="10"/>
+        <location file="src/controllers/EvoController.h" line="31" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a037ff4e5b8cd4f3fe5fa24f6f791a65a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -230,7 +245,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="29" column="10"/>
+        <location file="src/controllers/EvoController.h" line="32" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ad34ba27ea5b738951f58ef018d66780b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -244,7 +259,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="30" column="10"/>
+        <location file="src/controllers/EvoController.h" line="33" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a2705a943ef7617460f32efe20d7da75c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -258,7 +273,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="31" column="10"/>
+        <location file="src/controllers/EvoController.h" line="34" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a80ea81a7db77eb39b1645ed720e035b4" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -272,7 +287,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="32" column="10"/>
+        <location file="src/controllers/EvoController.h" line="35" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a66fd6814e06b22cd1b666d17ea71dfad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
@@ -286,7 +301,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="34" column="11"/>
+        <location file="src/controllers/EvoController.h" line="37" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a6efea07fdc807b9a54624650d1b31374" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
@@ -300,7 +315,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="35" column="11"/>
+        <location file="src/controllers/EvoController.h" line="38" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a537a870e65507db4c9e3336f99fd1940" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>float</type>
@@ -314,7 +329,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="36" column="11"/>
+        <location file="src/controllers/EvoController.h" line="39" column="11"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1abb7e84d86333d4e245d4fc2c4d512d9b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -328,7 +343,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="38" column="10"/>
+        <location file="src/controllers/EvoController.h" line="41" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a2130699e00f6e8f20b7d953ef6344303" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -347,7 +362,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="39" column="10"/>
+        <location file="src/controllers/EvoController.h" line="42" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a3bac9c661b6d507454f9a44ff53c3458" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -366,7 +381,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="40" column="10"/>
+        <location file="src/controllers/EvoController.h" line="43" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1acfd8c456210f51062e9ca7d18b211302" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -385,7 +400,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="41" column="10"/>
+        <location file="src/controllers/EvoController.h" line="44" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a859e12687f36e2bf921e9a29b43cd399" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -407,7 +422,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="42" column="10"/>
+        <location file="src/controllers/EvoController.h" line="45" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a01bd57f91644b063031d2627ccb5af94" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -429,7 +444,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="43" column="10"/>
+        <location file="src/controllers/EvoController.h" line="46" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1aa82d81b1162745d8c315090807f8ec1e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -451,7 +466,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="44" column="10"/>
+        <location file="src/controllers/EvoController.h" line="47" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ad4d9c134f75aa171108d2b46c4ca5fbe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>ButtonState</type>
@@ -470,7 +485,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="45" column="17"/>
+        <location file="src/controllers/EvoController.h" line="48" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1aae41fd074592299f8e8162c4a7b8c9b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -494,7 +509,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="50" column="10"/>
+        <location file="src/controllers/EvoController.h" line="53" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a7dd61f3e1f403b592f18356b3a1c0ec4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -517,7 +532,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="51" column="10"/>
+        <location file="src/controllers/EvoController.h" line="54" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a091064f9d880af3cb77b16088f2d95cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -540,7 +555,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="52" column="10"/>
+        <location file="src/controllers/EvoController.h" line="55" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a21a80b7d2fba3ee8690509c2cdbad366" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>ButtonState</type>
@@ -558,7 +573,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="53" column="17"/>
+        <location file="src/controllers/EvoController.h" line="56" column="17"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ab2453aeb27661c640af4d5063bae20cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -586,7 +601,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="55" column="10"/>
+        <location file="src/controllers/EvoController.h" line="58" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1ae61cabdb921dc65bfb0037ff290ca55a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -600,7 +615,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="56" column="10"/>
+        <location file="src/controllers/EvoController.h" line="59" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1af933d270b1aa7ae967263826da7fc5aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -627,7 +642,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="59" column="10"/>
+        <location file="src/controllers/EvoController.h" line="62" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a513a387cb5b71b044581226a7eaf71f7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -658,7 +673,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="62" column="10"/>
+        <location file="src/controllers/EvoController.h" line="65" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>uint8_t</type>
@@ -673,7 +688,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoController.h" line="64" column="13"/>
+        <location file="src/controllers/EvoController.h" line="67" column="13"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -693,7 +708,7 @@
         </childnode>
       </node>
     </inheritancegraph>
-    <location file="src/controllers/EvoController.h" line="9" column="1" bodyfile="src/controllers/EvoController.h" bodystart="10" bodyend="65"/>
+    <location file="src/controllers/EvoController.h" line="9" column="1" bodyfile="src/controllers/EvoController.h" bodystart="10" bodyend="68"/>
     <listofallmembers>
       <member refid="classEvoController_1a6d5ae59ffe96c457732616edcea9b5d1" prot="public" virt="non-virtual"><scope>EvoController</scope><name>begin</name></member>
       <member refid="classEvoBoardDisplay_1a293220040d3c14d9ba01a33d9ae6eb03" prot="protected" virt="non-virtual"><scope>EvoController</scope><name>beginDisplay</name></member>
@@ -717,6 +732,7 @@
       <member refid="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getI2CChannelCount</name></member>
       <member refid="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getMotorCount</name></member>
       <member refid="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getRGBCount</name></member>
+      <member refid="classEvoController_1a1ee2951875292f24c42d67f270629227" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getSavedBoardName</name></member>
       <member refid="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getServoCount</name></member>
       <member refid="classEvoController_1a6efea07fdc807b9a54624650d1b31374" prot="public" virt="non-virtual"><scope>EvoController</scope><name>getTopBattery</name></member>
       <member refid="classEvoController_1a03a2a69e425623218e93a1f14b107e37" prot="public" virt="non-virtual"><scope>EvoController</scope><name>hasBatteryCharger</name></member>

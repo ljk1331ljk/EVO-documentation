@@ -149,4 +149,5 @@ Library Showcases
 
    ../Robotics/Pybricks
    ../Robotics/EvoMotorPair
+   ../Robotics/GyroDriving
    ../Robotics/EvoTrace

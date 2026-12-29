@@ -16,7 +16,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="145" column="26" bodyfile="src/pybricks/EvoSensors.h" bodystart="145" bodyend="-1"/>
+        <location file="src/pybricks/EvoSensors.h" line="83" column="26" bodyfile="src/pybricks/EvoSensors.h" bodystart="83" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classevolib_1_1EV3ColorSensor_1adbcd7a7fc09a47b72ad691d8747fe039" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -31,7 +31,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="146" column="14" bodyfile="src/pybricks/EvoSensors.h" bodystart="146" bodyend="-1"/>
+        <location file="src/pybricks/EvoSensors.h" line="84" column="14" bodyfile="src/pybricks/EvoSensors.h" bodystart="84" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -51,7 +51,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="137" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="137" bodyend="137"/>
+        <location file="src/pybricks/EvoSensors.h" line="75" column="9" bodyfile="src/pybricks/EvoSensors.h" bodystart="75" bodyend="75"/>
       </memberdef>
       <memberdef kind="function" id="classevolib_1_1EV3ColorSensor_1ac46ff7ec7bdfec36040f9d36251739a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -65,7 +65,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="138" column="14"/>
+        <location file="src/pybricks/EvoSensors.h" line="76" column="14"/>
       </memberdef>
       <memberdef kind="function" id="classevolib_1_1EV3ColorSensor_1a171c3d7122b3becedf6c2b8e6b3f262d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="structevolib_1_1Color" kindref="compound">Color</ref></type>
@@ -80,7 +80,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="140" column="15"/>
+        <location file="src/pybricks/EvoSensors.h" line="78" column="15"/>
       </memberdef>
       <memberdef kind="function" id="classevolib_1_1EV3ColorSensor_1a924e3802bfeb978aabb83f34fe5221ad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -94,7 +94,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="141" column="13"/>
+        <location file="src/pybricks/EvoSensors.h" line="79" column="13"/>
       </memberdef>
       <memberdef kind="function" id="classevolib_1_1EV3ColorSensor_1ab61503eef7b971f93c2561f514c0120b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -108,7 +108,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/pybricks/EvoSensors.h" line="142" column="13"/>
+        <location file="src/pybricks/EvoSensors.h" line="80" column="13"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -116,7 +116,7 @@
     <detaileddescription>
 <para>EV3 color sensor on a LEGO sensor port of the EVOX1. </para>
     </detaileddescription>
-    <location file="src/pybricks/EvoSensors.h" line="134" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="135" bodyend="147"/>
+    <location file="src/pybricks/EvoSensors.h" line="72" column="5" bodyfile="src/pybricks/EvoSensors.h" bodystart="73" bodyend="85"/>
     <listofallmembers>
       <member refid="classevolib_1_1EV3ColorSensor_1adbcd7a7fc09a47b72ad691d8747fe039" prot="private" virt="non-virtual"><scope>evolib::EV3ColorSensor</scope><name>_ready</name></member>
       <member refid="classevolib_1_1EV3ColorSensor_1a865ae9b48311ce1a68044687c60ac338" prot="private" virt="non-virtual"><scope>evolib::EV3ColorSensor</scope><name>_sensor</name></member>

@@ -50,6 +50,36 @@
         </inbodydescription>
         <location file="src/sensors/EvoTOF.h" line="20" column="15" bodyfile="src/sensors/EvoTOF.h" bodystart="20" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="classEvoTOF_1ac9a0ceb611aa0fd16971b2d7b9a52032" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoTOF::_ready</definition>
+        <argsstring></argsstring>
+        <name>_ready</name>
+        <qualifiedname>EvoTOF::_ready</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/sensors/EvoTOF.h" line="21" column="10" bodyfile="src/sensors/EvoTOF.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classEvoTOF_1a0157b5c3f895dabaa5af766c4a77f80b" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool EvoTOF::_continuous</definition>
+        <argsstring></argsstring>
+        <name>_continuous</name>
+        <qualifiedname>EvoTOF::_continuous</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/sensors/EvoTOF.h" line="21" column="18" bodyfile="src/sensors/EvoTOF.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
       <memberdef kind="function" id="classEvoTOF_1a4eb1edc1570215ca0fbaf2025f3f381b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
@@ -79,7 +109,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="27" column="5"/>
+        <location file="src/sensors/EvoTOF.h" line="28" column="5"/>
       </memberdef>
       <memberdef kind="function" id="classEvoTOF_1aba683af3952b3de2aabb4d4224405840" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -111,7 +141,22 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="35" column="10"/>
+        <location file="src/sensors/EvoTOF.h" line="36" column="10"/>
+      </memberdef>
+      <memberdef kind="function" id="classEvoTOF_1aa10a2fbeefc1f93c366187dce33bfeca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int EvoTOF::distance</definition>
+        <argsstring>()</argsstring>
+        <name>distance</name>
+        <qualifiedname>EvoTOF::distance</qualifiedname>
+        <briefdescription>
+<para>Distance in mm, or 2000 when nothing is in range or the sensor does not answer. Used like a Pybricks UltrasonicSensor. Starts the sensor if <ref refid="classEvoTOF_1aba683af3952b3de2aabb4d4224405840" kindref="member">begin()</ref> was not called. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/sensors/EvoTOF.h" line="42" column="9"/>
       </memberdef>
       <memberdef kind="function" id="classEvoTOF_1a1bb2ed69aeef41ae436036b2047936d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -129,7 +174,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="41" column="9"/>
+        <location file="src/sensors/EvoTOF.h" line="48" column="9"/>
       </memberdef>
       <memberdef kind="function" id="classEvoTOF_1ac9eeebeb930ec0edb340bc96b4206b8e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -147,7 +192,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="47" column="9"/>
+        <location file="src/sensors/EvoTOF.h" line="54" column="9"/>
       </memberdef>
       <memberdef kind="function" id="classEvoTOF_1a6929e2ef34dcfc9a29e81fd60aeec3d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -176,7 +221,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="53" column="10"/>
+        <location file="src/sensors/EvoTOF.h" line="60" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoTOF_1a0be4a1e1e540d6de2563c78cff0d612f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -191,7 +236,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="58" column="10"/>
+        <location file="src/sensors/EvoTOF.h" line="65" column="10"/>
       </memberdef>
       <memberdef kind="function" id="classEvoTOF_1a2c73bbbff25cd2d4bab93f35e6b938bb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -206,7 +251,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/sensors/EvoTOF.h" line="63" column="10"/>
+        <location file="src/sensors/EvoTOF.h" line="70" column="10"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -214,10 +259,13 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="src/sensors/EvoTOF.h" line="15" column="1" bodyfile="src/sensors/EvoTOF.h" bodystart="16" bodyend="64"/>
+    <location file="src/sensors/EvoTOF.h" line="15" column="1" bodyfile="src/sensors/EvoTOF.h" bodystart="16" bodyend="71"/>
     <listofallmembers>
       <member refid="classEvoTOF_1aa4ac8bc95fb7655c9e677913de22b6a1" prot="private" virt="non-virtual"><scope>EvoTOF</scope><name>_channel</name></member>
+      <member refid="classEvoTOF_1a0157b5c3f895dabaa5af766c4a77f80b" prot="private" virt="non-virtual"><scope>EvoTOF</scope><name>_continuous</name></member>
+      <member refid="classEvoTOF_1ac9a0ceb611aa0fd16971b2d7b9a52032" prot="private" virt="non-virtual"><scope>EvoTOF</scope><name>_ready</name></member>
       <member refid="classEvoTOF_1aba683af3952b3de2aabb4d4224405840" prot="public" virt="non-virtual"><scope>EvoTOF</scope><name>begin</name></member>
+      <member refid="classEvoTOF_1aa10a2fbeefc1f93c366187dce33bfeca" prot="public" virt="non-virtual"><scope>EvoTOF</scope><name>distance</name></member>
       <member refid="classEvoTOF_1a4eb1edc1570215ca0fbaf2025f3f381b" prot="public" virt="non-virtual"><scope>EvoTOF</scope><name>EvoTOF</name></member>
       <member refid="classEvoTOF_1a1bb2ed69aeef41ae436036b2047936d9" prot="public" virt="non-virtual"><scope>EvoTOF</scope><name>getDistance</name></member>
       <member refid="classEvoTOF_1ac9eeebeb930ec0edb340bc96b4206b8e" prot="public" virt="non-virtual"><scope>EvoTOF</scope><name>getDistanceContinuous</name></member>

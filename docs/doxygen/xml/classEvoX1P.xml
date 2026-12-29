@@ -34,6 +34,21 @@
         </inbodydescription>
         <location file="src/controllers/EvoX1P.h" line="10" column="33" bodyfile="src/controllers/EvoX1P.h" bodystart="10" bodyend="-1"/>
       </memberdef>
+      <memberdef kind="variable" id="classEvoX1P_1af86041c4bee9725e40c1e43e78673ea9" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>constexpr const char *</type>
+        <definition>constexpr const char* EvoX1P::MODEL</definition>
+        <argsstring></argsstring>
+        <name>MODEL</name>
+        <qualifiedname>EvoX1P::MODEL</qualifiedname>
+        <initializer>= &quot;EvoX1P&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/controllers/EvoX1P.h" line="11" column="33" bodyfile="src/controllers/EvoX1P.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ab8a7370fc66f257e8a73e6d9e414d863" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
         <definition>constexpr bool EvoX1P::HAS_RGB_LED</definition>
@@ -47,7 +62,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="18" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="18" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="19" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="19" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1aa8fc0600ca4cd3edfdf718ea00bb80ef" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -62,7 +77,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="19" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="19" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="20" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="20" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a668da2dfced2d30a1b5333deb290a1af" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -77,7 +92,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="20" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="20" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="21" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="21" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a7f0a646cd5ea8d8f6239f2c7f6ede06c" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -92,7 +107,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="21" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="21" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="22" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="22" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a43875ddcf69832ec559f646b441d30a1" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -107,7 +122,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="22" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="22" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="23" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="23" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a2e0b18dae8eac0c22f1684faad791bc5" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -122,7 +137,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="23" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="23" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="24" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="24" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ab18918d5620966b13d63e8788a52fc2a" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -137,7 +152,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="24" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="24" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="25" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="25" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a9991eccc3f587ed3b5174d737dadcf4a" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -152,7 +167,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="25" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="25" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="26" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="26" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a457c4d30a7ad7be5b05ccfb508e437fa" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -167,7 +182,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="26" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="26" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="27" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="27" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a4e73f272991ddb69b349c82141a27290" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -182,7 +197,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="27" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="27" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="28" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="28" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a87254c87258fd54e85628f71fff3179a" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -197,7 +212,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="28" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="28" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="29" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="29" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a4bfe7769c63a1c4ed060e828856154c1" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr bool</type>
@@ -212,7 +227,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="29" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="29" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="30" column="27" bodyfile="src/controllers/EvoX1P.h" bodystart="30" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1aa2eafa4af639d12aa6f4ff55e5ea5c50" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -227,7 +242,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="30" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="30" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="31" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="31" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a8823083d163a5b0d04ccc8afdf06445b" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -242,7 +257,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="31" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="31" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="32" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="32" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a729c8b314c9997e7722e5c8b1376b9eb" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -257,7 +272,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="32" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="32" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="33" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="33" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1af74f8e45785fe18cff37b4f6fd0dd5df" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -272,7 +287,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="33" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="33" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="34" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="34" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a31b9a8e24e0f8b758fa8269e31db71ff" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -287,7 +302,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="34" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="34" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="35" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="35" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a3694b84cb60a0871c02d1bda8599d9e9" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -302,7 +317,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="35" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="35" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="36" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a49e518395d98b1751c00acff6c5930de" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -317,7 +332,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="35" column="38" bodyfile="src/controllers/EvoX1P.h" bodystart="35" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="36" column="38" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1abe4bfc75874f1fb1b8f3d5c85d3e83d8" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -332,7 +347,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="35" column="46" bodyfile="src/controllers/EvoX1P.h" bodystart="35" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="36" column="46" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a5bc58ccfb50aa965ae782b8c3c26e4a7" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -347,7 +362,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="35" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="35" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="36" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ab72bdb9a9fe7e9f1cb74bf4379fc4c70" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -362,7 +377,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a396e96641929bde67231ff0a409012a4" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -377,7 +392,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="38" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="38" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a3dc679d6fbdc449fa92ba8659ca10ad6" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -392,7 +407,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="46" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="46" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a1fb768b8830d31fc7b7b95fed98732ad" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -407,7 +422,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a2ae4df398da0af4de4461aad2176b3fb" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -422,7 +437,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="62" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="62" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a3a9de35f2d696f7d02a6afd2508f07a2" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -437,7 +452,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="70" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="70" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a2990ae8213975786ae47c42c66f17e56" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -452,7 +467,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="78" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="78" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a1276d6bc81694399b837c2f41bfb09bf" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -467,7 +482,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="36" column="86" bodyfile="src/controllers/EvoX1P.h" bodystart="36" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="37" column="86" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ae560bede57167d0081acdd0f2cffd733" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -482,7 +497,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1aea1ddcf0d0d3cb62900103388d07f42d" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -497,7 +512,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="39" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="39" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a4a263d7e35d8d4507277d4cf7ba0f1b4" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -512,7 +527,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="48" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="48" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ade04a2103687ac26dbd9bcab76ccb79a" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -527,7 +542,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="57" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="57" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ae44c3b70c5758651508d11eff66116ef" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -542,7 +557,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="66" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="66" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1adf368b6bb7c99defa5757be71b47adbf" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -557,7 +572,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="75" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="75" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ada25bebef3bd48ed041fc9582581d43d" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -572,7 +587,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="84" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="84" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a109536e14922ede319e837c01a512912" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -587,7 +602,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="37" column="93" bodyfile="src/controllers/EvoX1P.h" bodystart="37" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="38" column="93" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a76ddacc69404c210ccf4db21c5aea5a8" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -602,7 +617,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="38" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="39" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="39" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a16bf21ebd72a9572ac77db847bd6cc63" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -617,7 +632,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="38" column="38" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="39" column="38" bodyfile="src/controllers/EvoX1P.h" bodystart="39" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a8ff5d091a98cca774a19ce611df5632c" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -632,7 +647,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="38" column="46" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="39" column="46" bodyfile="src/controllers/EvoX1P.h" bodystart="39" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1af2ab12b9d1f9258f63a4e54fc24f0dc0" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -647,7 +662,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="38" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="38" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="39" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="39" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a78d815bc2c05d2c565dc4e036b15dec1" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -662,7 +677,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ac1c7212e8daa8d49a25e8ec6ee9b51b9" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -677,7 +692,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="36" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="36" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a6a660952fca564c1dd54438acc3fc00a" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -692,7 +707,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="42" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="42" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a97cbe57173c8a70cb59e073f21fb2be6" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -707,7 +722,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="48" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="48" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a25690296b07221487fdb056cb7fb8844" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -722,7 +737,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="54" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a36deedb2adad386053361a5a4089f23f" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -737,7 +752,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="60" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="60" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a3b167dc885f6337b9013c5212132c520" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -752,7 +767,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="66" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="66" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a70aecb3492173565d74b7bc8cfe97538" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -767,7 +782,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="46" column="72" bodyfile="src/controllers/EvoX1P.h" bodystart="46" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="47" column="72" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1af4d3ce2e04170ee2f050ca3fa685909e" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -782,7 +797,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="47" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="48" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="48" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1afc04cd2fad8689dfaa4e957d3714f972" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -797,7 +812,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="47" column="42" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="48" column="42" bodyfile="src/controllers/EvoX1P.h" bodystart="48" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1abfaa943e10700e61f2669195065390bd" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -812,7 +827,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="47" column="56" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="48" column="56" bodyfile="src/controllers/EvoX1P.h" bodystart="48" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a6334a9fd5982b7ae3b8dc43b52932083" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -827,7 +842,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="47" column="70" bodyfile="src/controllers/EvoX1P.h" bodystart="47" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="48" column="70" bodyfile="src/controllers/EvoX1P.h" bodystart="48" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ae0fad89b6aec027615bb2bf2af61b44f" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -842,7 +857,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="52" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="52" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="53" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="53" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ae2aaaea0dd1110517e94f083f2832067" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -857,7 +872,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="52" column="42" bodyfile="src/controllers/EvoX1P.h" bodystart="52" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="53" column="42" bodyfile="src/controllers/EvoX1P.h" bodystart="53" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1afad4b00889a3d212adf7b27f78bb32f0" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -872,7 +887,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="52" column="56" bodyfile="src/controllers/EvoX1P.h" bodystart="52" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="53" column="56" bodyfile="src/controllers/EvoX1P.h" bodystart="53" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1aef189ce19bf9046d1d2bfd0405d428df" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -887,7 +902,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="60" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="60" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="61" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="61" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a94914f76558bfd6de5ca65c7ddaaa973" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -902,7 +917,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="60" column="40" bodyfile="src/controllers/EvoX1P.h" bodystart="60" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="61" column="40" bodyfile="src/controllers/EvoX1P.h" bodystart="61" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1aeb452d636b136678400fecd20df4cc6d" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -917,7 +932,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="60" column="50" bodyfile="src/controllers/EvoX1P.h" bodystart="60" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="61" column="50" bodyfile="src/controllers/EvoX1P.h" bodystart="61" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1aeee2fdb09ea30060288d472e73d07550" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -932,7 +947,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="60" column="60" bodyfile="src/controllers/EvoX1P.h" bodystart="60" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="61" column="60" bodyfile="src/controllers/EvoX1P.h" bodystart="61" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1ac8c6abfbbcef356d322feced2b9d08ad" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -947,7 +962,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="61" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="61" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="62" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="62" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a7ec7fade54147bb8f181ddc87bf90c07" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -962,7 +977,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="62" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="62" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="63" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="63" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a4c06552e08eb89ca37cad8882fdfe5db" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -977,7 +992,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="62" column="45" bodyfile="src/controllers/EvoX1P.h" bodystart="62" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="63" column="45" bodyfile="src/controllers/EvoX1P.h" bodystart="63" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a3f4118edec83cf11fd195bcfc94f3b0e" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -992,7 +1007,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="62" column="59" bodyfile="src/controllers/EvoX1P.h" bodystart="62" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="63" column="59" bodyfile="src/controllers/EvoX1P.h" bodystart="63" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a55cf1d9fdfdae4e59f0821e1c1390f59" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -1007,7 +1022,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="62" column="83" bodyfile="src/controllers/EvoX1P.h" bodystart="62" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="63" column="83" bodyfile="src/controllers/EvoX1P.h" bodystart="63" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classEvoX1P_1a87c89aeee9084a9f60a207ac22aa0e92" prot="public" static="yes" mutable="no">
         <type>constexpr uint8_t</type>
@@ -1022,7 +1037,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="62" column="108" bodyfile="src/controllers/EvoX1P.h" bodystart="62" bodyend="-1"/>
+        <location file="src/controllers/EvoX1P.h" line="63" column="108" bodyfile="src/controllers/EvoX1P.h" bodystart="63" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -1046,7 +1061,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="12" column="5" bodyfile="src/controllers/EvoX1P.h" bodystart="12" bodyend="17"/>
+        <location file="src/controllers/EvoX1P.h" line="13" column="5" bodyfile="src/controllers/EvoX1P.h" bodystart="13" bodyend="18"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-func">
@@ -1066,7 +1081,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="39" column="41" bodyfile="src/controllers/EvoX1P.h" bodystart="39" bodyend="45"/>
+        <location file="src/controllers/EvoX1P.h" line="40" column="41" bodyfile="src/controllers/EvoX1P.h" bodystart="40" bodyend="46"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1P_1abb0cf954b9b10a93cc2b8f2f17d5acfe" prot="public" static="yes" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr uint8_t</type>
@@ -1084,7 +1099,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="48" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="48" bodyend="51"/>
+        <location file="src/controllers/EvoX1P.h" line="49" column="30" bodyfile="src/controllers/EvoX1P.h" bodystart="49" bodyend="52"/>
       </memberdef>
       <memberdef kind="function" id="classEvoX1P_1a9fc254b5c4908c706af17a9d8bcdc839" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -1098,7 +1113,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/controllers/EvoX1P.h" line="53" column="17" bodyfile="src/controllers/EvoX1P.h" bodystart="53" bodyend="59"/>
+        <location file="src/controllers/EvoX1P.h" line="54" column="17" bodyfile="src/controllers/EvoX1P.h" bodystart="54" bodyend="60"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -1127,7 +1142,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="src/controllers/EvoX1P.h" line="6" column="1" bodyfile="src/controllers/EvoX1P.h" bodystart="7" bodyend="63"/>
+    <location file="src/controllers/EvoX1P.h" line="6" column="1" bodyfile="src/controllers/EvoX1P.h" bodystart="7" bodyend="64"/>
     <listofallmembers>
       <member refid="classEvoX1P_1a55cf1d9fdfdae4e59f0821e1c1390f59" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>BATTERY_CHARGER_ADDRESS</name></member>
       <member refid="classEvoController_1a6d5ae59ffe96c457732616edcea9b5d1" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>begin</name></member>
@@ -1162,6 +1177,7 @@
       <member refid="classEvoController_1a4bded96a12d98dc43ccc3bdb8945aba5" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>getI2CChannelCount</name></member>
       <member refid="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>getMotorCount</name></member>
       <member refid="classEvoController_1a325788ccb184027c2f3a0e6b855c5aea" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>getRGBCount</name></member>
+      <member refid="classEvoController_1a1ee2951875292f24c42d67f270629227" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>getSavedBoardName</name></member>
       <member refid="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>getServoCount</name></member>
       <member refid="classEvoController_1a6efea07fdc807b9a54624650d1b31374" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>getTopBattery</name></member>
       <member refid="classEvoX1P_1a3694b84cb60a0871c02d1bda8599d9e9" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>GPIO1A</name></member>
@@ -1202,6 +1218,7 @@
       <member refid="classEvoX1P_1a70aecb3492173565d74b7bc8cfe97538" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>I2C8</name></member>
       <member refid="classEvoX1P_1a31b9a8e24e0f8b758fa8269e31db71ff" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>I2C_CHANNEL_COUNT</name></member>
       <member refid="classEvoX1P_1ac77613384f6dab420d26717d68a59506" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>ID</name></member>
+      <member refid="classEvoX1P_1af86041c4bee9725e40c1e43e78673ea9" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>MODEL</name></member>
       <member refid="classEvoX1P_1ae560bede57167d0081acdd0f2cffd733" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>MOTOR11</name></member>
       <member refid="classEvoX1P_1aea1ddcf0d0d3cb62900103388d07f42d" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>MOTOR12</name></member>
       <member refid="classEvoX1P_1a4a263d7e35d8d4507277d4cf7ba0f1b4" prot="public" virt="non-virtual"><scope>EvoX1P</scope><name>MOTOR21</name></member>

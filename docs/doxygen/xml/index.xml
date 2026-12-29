@@ -566,24 +566,6 @@
     <member refid="structevolib_1_1Color_1a93f09dad88052f09ad35953941a6601f" kind="function"><name>rgb</name></member>
     <member refid="structevolib_1_1Color_1a2e351cc196c045f60bc07b3949eaa705" kind="function"><name>name</name></member>
   </compound>
-  <compound refid="classevolib_1_1ColorSensor" kind="class"><name>evolib::ColorSensor</name>
-    <member refid="classevolib_1_1ColorSensor_1a8dc09f3c53c769a15005f6cc2095995f" kind="variable"><name>MaxColors</name></member>
-    <member refid="classevolib_1_1ColorSensor_1aaa4e9b6231cbcb4053e83de213f4d044" kind="variable"><name>_sensor</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a4be4bd3000ed8a7c1719c75f832684e7" kind="variable"><name>_ready</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a2543c28625d745419ff98a476412b7a1" kind="variable"><name>_black</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a67651b103db09cd86beb62670c60f521" kind="variable"><name>_white</name></member>
-    <member refid="classevolib_1_1ColorSensor_1af44e673dfbef7c6bea19b38c5ae0e1ad" kind="variable"><name>_colors</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a07b47aa88ea90a16f38bfa3cd525ca5b" kind="variable"><name>_count</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a519806ef31ef34cd9afce520bec65e58" kind="function"><name>ColorSensor</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a1b772248b2758152df4522bfcb811b3a" kind="function"><name>begin</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a6d4f7ce06271d3ff776ca7395b241bad" kind="function"><name>color</name></member>
-    <member refid="classevolib_1_1ColorSensor_1abdd73a63a3593a94a701181e9baf10f3" kind="function"><name>hsv</name></member>
-    <member refid="classevolib_1_1ColorSensor_1abc5a525e5ebf7d22489be84ed5466a26" kind="function"><name>reflection</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a237bee6cfd745323bb1dbb1b1cb16513" kind="function"><name>detectable_colors</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a3ce4955c3f6c5bb5e68dee602cf44260" kind="function"><name>reflection_range</name></member>
-    <member refid="classevolib_1_1ColorSensor_1a36f261080471ff5a71e9dc2ac831cb71" kind="function"><name>light</name></member>
-    <member refid="classevolib_1_1ColorSensor_1afc7002716bc95756dc1e5ae74e62c41b" kind="function"><name>read</name></member>
-  </compound>
   <compound refid="classDelegate" kind="class"><name>Delegate</name>
   </compound>
   <compound refid="classdelegate_1_1detail_1_1Delegate" kind="class"><name>delegate::detail::Delegate</name>
@@ -880,13 +862,6 @@
     <member refid="classDFRobot__HuskyLens_1ae26968f6c9b98a3abfbd0615fc93f961" kind="function"><name>readArrowParameterDirect</name></member>
     <member refid="classDFRobot__HuskyLens_1ab8bdb3ae671770588f83af9fda6c7a07" kind="function"><name>readCount</name></member>
   </compound>
-  <compound refid="classevolib_1_1DistanceSensor" kind="class"><name>evolib::DistanceSensor</name>
-    <member refid="classevolib_1_1DistanceSensor_1a26cb80b5d6e13c3656b4821019f6bf95" kind="variable"><name>_sensor</name></member>
-    <member refid="classevolib_1_1DistanceSensor_1ac19a1011d83fd7e109b73ccc03e303c7" kind="variable"><name>_ready</name></member>
-    <member refid="classevolib_1_1DistanceSensor_1aebf87b50a4531209492a3e8a3475fb7a" kind="function"><name>DistanceSensor</name></member>
-    <member refid="classevolib_1_1DistanceSensor_1a1d872f4e6993c4dd3b209959da04c43a" kind="function"><name>begin</name></member>
-    <member refid="classevolib_1_1DistanceSensor_1a1a505e97988d9a46b5469a27167170fc" kind="function"><name>distance</name></member>
-  </compound>
   <compound refid="classESP32Encoder" kind="class"><name>ESP32Encoder</name>
     <member refid="classESP32Encoder_1a0c8d67c7c01892e9682de79c4a15a02d" kind="variable"><name>encoders</name></member>
     <member refid="classESP32Encoder_1ae9b631723c09a0fb341f6a7066016af4" kind="variable"><name>useInternalWeakPullResistors</name></member>
@@ -996,6 +971,13 @@
     <member refid="classEvoBoardDisplay_1ab07cd85a33759f9bc64aa4691a5a9b75" kind="function"><name>drawTriangle</name></member>
     <member refid="classEvoBoardDisplay_1a2fa6c6cbe032d1d60a64fa5773252468" kind="function"><name>selectDisplay</name></member>
     <member refid="classEvoBoardDisplay_1a293220040d3c14d9ba01a33d9ae6eb03" kind="function"><name>beginDisplay</name></member>
+  </compound>
+  <compound refid="structEvoBoardId" kind="struct"><name>EvoBoardId</name>
+    <member refid="structEvoBoardId_1acfca2cf79fc900720e12a7b63654b711" kind="variable"><name>model</name></member>
+    <member refid="structEvoBoardId_1a61c3d82a204b786e21ec04141b701ea4" kind="variable"><name>revision</name></member>
+    <member refid="structEvoBoardId_1af83de1e06e649e15e1534205d381f63b" kind="variable"><name>source</name></member>
+    <member refid="structEvoBoardId_1a1b4d5e118aa8dc54abe3055ec03d2811" kind="function"><name>read</name></member>
+    <member refid="structEvoBoardId_1aad89a3933cec51d93c9b0d531d5c1367" kind="function"><name>check</name></member>
   </compound>
   <compound refid="classEvoBQ25887" kind="class"><name>EvoBQ25887</name>
     <member refid="classEvoBQ25887_1afa1ceaba2cdc0a690518b264948c60cf" kind="variable"><name>rawCellVoltageLimitReg</name></member>
@@ -1258,9 +1240,28 @@
     <member refid="classEvoBQ25887_1a6bfa7858feb1ccfd5cc1147e39aa17ef" kind="function"><name>write16</name></member>
     <member refid="classEvoBQ25887_1a12621e1eeb3d5554b15d1f9e829aa264" kind="function"><name>write32</name></member>
   </compound>
+  <compound refid="classevolib_1_1EvoColorSensor" kind="class"><name>evolib::EvoColorSensor</name>
+    <member refid="classevolib_1_1EvoColorSensor_1a8366e4faf0f690cf7a274888e3c775f8" kind="variable"><name>MaxColors</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1afec3a71fd50a471afee6bd0bd4fbabb9" kind="variable"><name>_sensor</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a18fccf67cce529e721a0d1b12f361ee7" kind="variable"><name>_ready</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a75a272464f7b0a30cea4ae7dfa29ce68" kind="variable"><name>_black</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a9e9ec226c759caa4bc7da25dabae9189" kind="variable"><name>_white</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a376318d6d378dd30bc1267e17a80e145" kind="variable"><name>_colors</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a0a31d18272a0dca9bc2dafe018262581" kind="variable"><name>_count</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a64edf1f485e90760c508bf1c2c0c6da4" kind="function"><name>EvoColorSensor</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a88a5afaf716dcbe6b76287b1b230f422" kind="function"><name>begin</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a37c6c0619696d9c08c8ffcceb7c52117" kind="function"><name>color</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a991a8bff60821952e2ecf344237be9cf" kind="function"><name>hsv</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1ab015b31aec3aa7468985bf8c36671ff5" kind="function"><name>reflection</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a46dc8de9df19ade99c977d86bfcccca1" kind="function"><name>detectable_colors</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a32ccefaf96840bbf0f97e23d5c763346" kind="function"><name>reflection_range</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1acda61717e79d346c2149f4346caebc77" kind="function"><name>light</name></member>
+    <member refid="classevolib_1_1EvoColorSensor_1a52cf89f500995058ceccba6b7b47c883" kind="function"><name>read</name></member>
+  </compound>
   <compound refid="classEvoController" kind="class"><name>EvoController</name>
     <member refid="classEvoController_1a6d5ae59ffe96c457732616edcea9b5d1" kind="function"><name>begin</name></member>
     <member refid="classEvoController_1a21e41c2cb694aaf4778c79e581391524" kind="function"><name>getControllerName</name></member>
+    <member refid="classEvoController_1a1ee2951875292f24c42d67f270629227" kind="function"><name>getSavedBoardName</name></member>
     <member refid="classEvoController_1af92859d985067f30ab6f166604907765" kind="function"><name>getControllerId</name></member>
     <member refid="classEvoController_1ac6a0078e83a17786135fd8d4c6889711" kind="function"><name>getMotorCount</name></member>
     <member refid="classEvoController_1ac7913b1ca026cfb34e5f091c65aa17e8" kind="function"><name>getServoCount</name></member>
@@ -1334,21 +1335,45 @@
     <member refid="classEvoHuskyLens_1a9227d62ac356c1bd7a639e3612d16eb9" kind="function"><name>printResult</name></member>
   </compound>
   <compound refid="classEvoIMU" kind="class"><name>EvoIMU</name>
-    <member refid="classEvoIMU_1abb162898a6e20f20448561da2ad06041" kind="variable"><name>bno</name></member>
     <member refid="classEvoIMU_1a11daab9ca830423edfc56162d93f2d1c" kind="variable"><name>_channel</name></member>
-    <member refid="classEvoIMU_1a2f3fe81d593026fbdac2c3b91a2e1fc2" kind="variable"><name>i2CDevice</name></member>
-    <member refid="classEvoIMU_1a277730cfa2c1a7becbfa11c29ebc14ba" kind="variable"><name>event</name></member>
+    <member refid="classEvoIMU_1aa6c70685a6fb4cb05d6c4119a5f42d52" kind="variable"><name>_address</name></member>
+    <member refid="classEvoIMU_1a8abc5b55ecbcebe0b5a0bb604d2d4a3d" kind="variable"><name>_sensor</name></member>
+    <member refid="classEvoIMU_1a00d46d125726087d3e19d17cbc29bb0a" kind="variable"><name>_gyroOnly</name></member>
+    <member refid="classEvoIMU_1a23ba96b4cbec438645367e57ede502ac" kind="variable"><name>_last</name></member>
+    <member refid="classEvoIMU_1a0579c85b908bfca27f5221a093c22e8f" kind="variable"><name>_turned</name></member>
+    <member refid="classEvoIMU_1a9655fac28481e7f64b6ae04cde930ae3" kind="variable"><name>_offset</name></member>
+    <member refid="classEvoIMU_1a4c9f6fc43f317f53e5c38767beeef144" kind="variable"><name>_measuredUs</name></member>
+    <member refid="classEvoIMU_1a2287693cd78bcdc0b7ec6bf14ca32878" kind="variable"><name>_restarted</name></member>
+    <member refid="classEvoIMU_1a0092206f93df44fec0c1b6bb40e6556d" kind="variable"><name>_task</name></member>
+    <member refid="classEvoIMU_1a1f010b39f721463fdff5081d5ba3974d" kind="variable"><name>_mux</name></member>
     <member refid="classEvoIMU_1a3fa73405a2f00b7077e5819ee99a1b93" kind="variable"><name>_referenceHeading</name></member>
     <member refid="classEvoIMU_1a50e1dccc00ff50a33b365c90388f7765" kind="variable"><name>_lastRelativeHeading</name></member>
     <member refid="classEvoIMU_1a7070cf04f11dcd0f30a0e1f5d1e4d3a1" kind="variable"><name>_rotationCount</name></member>
     <member refid="classEvoIMU_1a51e69fc63cfbac0b0f41d5de1cef4363" kind="function"><name>EvoIMU</name></member>
+    <member refid="classEvoIMU_1ac3c0a2df1c9dd2ac5e61bfe1cb76357e" kind="function"><name>~EvoIMU</name></member>
+    <member refid="classEvoIMU_1a0f87635c068c110e8e4cadb3a7106989" kind="function"><name>EvoIMU</name></member>
+    <member refid="classEvoIMU_1afd4c6e23cc65928d8a13f4e92b97c00f" kind="function"><name>operator=</name></member>
     <member refid="classEvoIMU_1afeed70b2d57d5bb8a51321d7c0849940" kind="function"><name>begin</name></member>
+    <member refid="classEvoIMU_1a4532729eb17b6fbf53afe76c00bc454f" kind="function"><name>ready</name></member>
+    <member refid="classEvoIMU_1a2b904d74490142ec48fde83e407a34ab" kind="function"><name>stationary</name></member>
+    <member refid="classEvoIMU_1a8d672a0a119c85bec20e2b4ec7e198b9" kind="function"><name>heading</name></member>
+    <member refid="classEvoIMU_1a6edb0ff66c351956865acace7d464440" kind="function"><name>reset_heading</name></member>
+    <member refid="classEvoIMU_1aa7ae3ad7421bffd3d6e8f4ece7ae7d3b" kind="function"><name>tilt</name></member>
+    <member refid="classEvoIMU_1ae7aa69a99c85eb88da1833f54319c607" kind="function"><name>angular_velocity</name></member>
+    <member refid="classEvoIMU_1ac540d6abf48d26af9fcc4b4e4693a483" kind="function"><name>acceleration</name></member>
     <member refid="classEvoIMU_1a4af97044a66d4461a1d35bb880bedcdf" kind="function"><name>resetHeading</name></member>
     <member refid="classEvoIMU_1ab4bf57c161ad7cd08002e421fcf64f56" kind="function"><name>getRelativeHeading</name></member>
     <member refid="classEvoIMU_1aa7e673a65cf11d49f92e6a967a11e643" kind="function"><name>getEuler</name></member>
     <member refid="classEvoIMU_1a0a103a455da0312dc9637e6baa4c4f98" kind="function"><name>getEulerX</name></member>
     <member refid="classEvoIMU_1a3767d1ed4d54688006a9c5e265fa0cc6" kind="function"><name>getEulerY</name></member>
     <member refid="classEvoIMU_1aebac966af1b6e4a433c7d39639954704" kind="function"><name>getEulerZ</name></member>
+    <member refid="classEvoIMU_1a2e90814dae4fff0f2545678e06e90eb2" kind="function"><name>startHeading</name></member>
+    <member refid="classEvoIMU_1aa3e5ed059dc635b4d991a7145611f06f" kind="function"><name>latestHeading</name></member>
+    <member refid="classEvoIMU_1ae66a1a75f9c2abea296bb3db813ad74c" kind="function"><name>start</name></member>
+    <member refid="classEvoIMU_1a00e9dc066f21445343effecb72410c27" kind="function"><name>read</name></member>
+    <member refid="classEvoIMU_1a691be2528ca840474a02d069b090319f" kind="function"><name>vector</name></member>
+    <member refid="classEvoIMU_1a78d572203cf2b8967759408e785cf0ce" kind="function"><name>measure</name></member>
+    <member refid="classEvoIMU_1a4304a2b2056be2047c7893e251b9260e" kind="function"><name>run</name></member>
   </compound>
   <compound refid="classEvoLineLeader" kind="class"><name>EvoLineLeader</name>
     <member refid="classEvoLineLeader_1a0f3d645836e4b8e495b03e8c615f0579" kind="variable"><name>_address</name></member>
@@ -1497,6 +1522,7 @@
     <member refid="classEvoMotorPair_1a721506f6966e156f7329c0f5249aea92" kind="variable"><name>_settings</name></member>
     <member refid="classEvoMotorPair_1a6ad91a64a246e0667d5a3ef348fa534c" kind="function"><name>ready</name></member>
     <member refid="classEvoMotorPair_1a980c61f41f276c19d0b47d2ff0a73ef7" kind="function"><name>haltControlled</name></member>
+    <member refid="classEvoMotorPair_1a72a6dd1edef836a015f5094759190642" kind="function"><name>resetGyro</name></member>
     <member refid="classEvoMotorPair_1ab6d688269333731496b0fdc71fec2087" kind="function"><name>path</name></member>
     <member refid="classEvoMotorPair_1a419f7a7bd775d66bb640e3b41eab0513" kind="function"><name>straightLimits</name></member>
     <member refid="classEvoMotorPair_1a868429d48be4758dbdeb6d28b371193f" kind="function"><name>turnLimits</name></member>
@@ -1504,11 +1530,11 @@
     <member refid="classEvoMotorPair_1afc70569ac585af5b1322bace74db3f61" kind="function"><name>EvoMotorPair</name></member>
     <member refid="classEvoMotorPair_1ab73850fe5727199da6bb98777782d8ea" kind="function"><name>set_robot</name></member>
     <member refid="classEvoMotorPair_1a69567b6a6aa870dbe5831f59a05f3c30" kind="function"><name>begin</name></member>
-    <member refid="classEvoMotorPair_1ac2d06ef5dc96bff3ab7d70c00b76d367" kind="function"><name>straight</name></member>
-    <member refid="classEvoMotorPair_1a19c31c5f18222916c8a9bee987fd3c17" kind="function"><name>turn</name></member>
-    <member refid="classEvoMotorPair_1a5153597781f5c231943033ba206a147e" kind="function"><name>arc</name></member>
-    <member refid="classEvoMotorPair_1ad0aa9bbc982c0f742aad458c30a68542" kind="function"><name>arc_distance</name></member>
-    <member refid="classEvoMotorPair_1ab0b1fb5fb5bd2b4cd8cc87ea1c8d3744" kind="function"><name>drive</name></member>
+    <member refid="classEvoMotorPair_1a38bafccd9f7d017bb0107209e0482436" kind="function"><name>straight</name></member>
+    <member refid="classEvoMotorPair_1a9f0aa07a029f51c91a361c326314d33c" kind="function"><name>turn</name></member>
+    <member refid="classEvoMotorPair_1a3bc0060d74ce820946d0c2fbfc8f280d" kind="function"><name>arc</name></member>
+    <member refid="classEvoMotorPair_1a3ac3d4a79c24da5b95368e58bbf9c096" kind="function"><name>arc_distance</name></member>
+    <member refid="classEvoMotorPair_1a261f4b084d10572c6734adefc77daf1c" kind="function"><name>drive</name></member>
     <member refid="classEvoMotorPair_1a15020dd3c956c13f07d0531c99a9979d" kind="function"><name>use_gyro</name></member>
     <member refid="classEvoMotorPair_1ad98f1eab029d0e31780ab48ecf36206e" kind="function"><name>use_gyro</name></member>
     <member refid="classEvoMotorPair_1af2307c9c689b5038f2ca7e067a17d6fc" kind="function"><name>done</name></member>
@@ -1679,8 +1705,11 @@
     <member refid="classEvoTOF_1aa4ac8bc95fb7655c9e677913de22b6a1" kind="variable"><name>_channel</name></member>
     <member refid="classEvoTOF_1a54668ce29fedeeb52f5e10d0eb0701a4" kind="variable"><name>lox</name></member>
     <member refid="classEvoTOF_1a74f089063779dbecec1c3649855c5036" kind="variable"><name>i2CDevice</name></member>
+    <member refid="classEvoTOF_1ac9a0ceb611aa0fd16971b2d7b9a52032" kind="variable"><name>_ready</name></member>
+    <member refid="classEvoTOF_1a0157b5c3f895dabaa5af766c4a77f80b" kind="variable"><name>_continuous</name></member>
     <member refid="classEvoTOF_1a4eb1edc1570215ca0fbaf2025f3f381b" kind="function"><name>EvoTOF</name></member>
     <member refid="classEvoTOF_1aba683af3952b3de2aabb4d4224405840" kind="function"><name>begin</name></member>
+    <member refid="classEvoTOF_1aa10a2fbeefc1f93c366187dce33bfeca" kind="function"><name>distance</name></member>
     <member refid="classEvoTOF_1a1bb2ed69aeef41ae436036b2047936d9" kind="function"><name>getDistance</name></member>
     <member refid="classEvoTOF_1ac9eeebeb930ec0edb340bc96b4206b8e" kind="function"><name>getDistanceContinuous</name></member>
     <member refid="classEvoTOF_1a6929e2ef34dcfc9a29e81fd60aeec3d4" kind="function"><name>setLongRange</name></member>
@@ -1724,6 +1753,7 @@
   <compound refid="classEvoX1E" kind="class"><name>EvoX1E</name>
     <member refid="classEvoX1E_1a3390d98caf7640c2634b7d4e326944bd" kind="variable"><name>ID</name></member>
     <member refid="classEvoX1E_1ae37458bbc74858f5d96b8b373c6844a7" kind="variable"><name>NAME</name></member>
+    <member refid="classEvoX1E_1a56c84b55e87e367e076d3def63333790" kind="variable"><name>MODEL</name></member>
     <member refid="classEvoX1E_1a3b8cd63f57251a1b5945608f790dca9a" kind="variable"><name>HAS_RGB_LED</name></member>
     <member refid="classEvoX1E_1ae82365d70e6bbef327439287252aaf81" kind="variable"><name>HAS_DISPLAY</name></member>
     <member refid="classEvoX1E_1a20d908d7894dbadaabe545b77f447b70" kind="variable"><name>HAS_BUZZER</name></member>
@@ -1824,6 +1854,7 @@
     <member refid="classEvoX1EV2_1ac371eb8ae780ce76e598bacc1a29fdad" kind="variable"><name>Scl1</name></member>
     <member refid="classEvoX1EV2_1a41e403302bfaa82a869b9a8271e6a2cb" kind="variable"><name>ID</name></member>
     <member refid="classEvoX1EV2_1a5008e87a68313bea7ba80499ab6e912a" kind="variable"><name>NAME</name></member>
+    <member refid="classEvoX1EV2_1a2a804d289044a36008b7ba07952979d2" kind="variable"><name>MODEL</name></member>
     <member refid="classEvoX1EV2_1a1b9690dfe7c2756f46641a90075dfef5" kind="variable"><name>HAS_RGB_LED</name></member>
     <member refid="classEvoX1EV2_1a6b5c83a923d5a9f73b32fa375b4359d0" kind="variable"><name>HAS_DISPLAY</name></member>
     <member refid="classEvoX1EV2_1a605e44c87e3631d89bbba61eeb936cd8" kind="variable"><name>HAS_BUZZER</name></member>
@@ -1923,6 +1954,7 @@
   <compound refid="classEvoX1P" kind="class"><name>EvoX1P</name>
     <member refid="classEvoX1P_1ac77613384f6dab420d26717d68a59506" kind="variable"><name>ID</name></member>
     <member refid="classEvoX1P_1a8509f6859ad1d95a63f70516c38cd8a4" kind="variable"><name>NAME</name></member>
+    <member refid="classEvoX1P_1af86041c4bee9725e40c1e43e78673ea9" kind="variable"><name>MODEL</name></member>
     <member refid="classEvoX1P_1ab8a7370fc66f257e8a73e6d9e414d863" kind="variable"><name>HAS_RGB_LED</name></member>
     <member refid="classEvoX1P_1aa8fc0600ca4cd3edfdf718ea00bb80ef" kind="variable"><name>HAS_DISPLAY</name></member>
     <member refid="classEvoX1P_1a668da2dfced2d30a1b5333deb290a1af" kind="variable"><name>HAS_BUZZER</name></member>
@@ -2213,36 +2245,6 @@
     <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1acba05ab413c0cb43a09a52fe3ab88b9a" kind="function"><name>isValidInputPin</name></member>
     <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1aae814cc3fa2dd34f0b2a9b1c314f4160" kind="function"><name>isValidOutputPin</name></member>
     <member refid="classEspSoftwareSerial_1_1IGpioCapabilities_1a18249beffd3aba23b33ac794b3ad3ce7" kind="function"><name>hasPullUp</name></member>
-  </compound>
-  <compound refid="classevolib_1_1IMU" kind="class"><name>evolib::IMU</name>
-    <member refid="classevolib_1_1IMU_1a2605f78415ad8abdbe616719848ab154" kind="variable"><name>_port</name></member>
-    <member refid="classevolib_1_1IMU_1ad0312534cae35f6f2e37923492756df1" kind="variable"><name>_address</name></member>
-    <member refid="classevolib_1_1IMU_1afe2a9f033a05791898f04f56321bcafc" kind="variable"><name>_sensor</name></member>
-    <member refid="classevolib_1_1IMU_1a872145fdefe8500a11ffe3465342cff5" kind="variable"><name>_last</name></member>
-    <member refid="classevolib_1_1IMU_1aecccdfcba9f898c1097f574faca12644" kind="variable"><name>_turned</name></member>
-    <member refid="classevolib_1_1IMU_1afea6d91145303cae58d10603b8e044ee" kind="variable"><name>_offset</name></member>
-    <member refid="classevolib_1_1IMU_1accd7f1657463d64a84b414c0377c923e" kind="variable"><name>_measuredUs</name></member>
-    <member refid="classevolib_1_1IMU_1a73bd9e45f1c71297a3764ef52b43eb43" kind="variable"><name>_restarted</name></member>
-    <member refid="classevolib_1_1IMU_1a15f91238c808a7a256796b457354269b" kind="variable"><name>_task</name></member>
-    <member refid="classevolib_1_1IMU_1a23bead197061624e7755178237ce53d7" kind="variable"><name>_mux</name></member>
-    <member refid="classevolib_1_1IMU_1aa73a26c3b9c8cc1bfc5fc055e80dbf8b" kind="function"><name>IMU</name></member>
-    <member refid="classevolib_1_1IMU_1ae226d1187a9b52a04cd0a00aedf923ce" kind="function"><name>~IMU</name></member>
-    <member refid="classevolib_1_1IMU_1ac43c46fba0130561e71fdce524301dba" kind="function"><name>IMU</name></member>
-    <member refid="classevolib_1_1IMU_1ab46f761b091caeb59cabbf057c96ffd9" kind="function"><name>operator=</name></member>
-    <member refid="classevolib_1_1IMU_1ae3118ad7068120d64596ee63dbabcabb" kind="function"><name>begin</name></member>
-    <member refid="classevolib_1_1IMU_1a251c16331ec395ef76cf31a380215ece" kind="function"><name>ready</name></member>
-    <member refid="classevolib_1_1IMU_1aeea9c85011c8f07244ecd68b97bd7d43" kind="function"><name>stationary</name></member>
-    <member refid="classevolib_1_1IMU_1ae2773104dd147f2882f04fece59f9f61" kind="function"><name>heading</name></member>
-    <member refid="classevolib_1_1IMU_1aa0532d07c39e586dcec27093a8a587bd" kind="function"><name>reset_heading</name></member>
-    <member refid="classevolib_1_1IMU_1a3354a5582f2299c01a0ede7e701109cd" kind="function"><name>tilt</name></member>
-    <member refid="classevolib_1_1IMU_1a697d020fca7bc6869e905d09e7f30cd4" kind="function"><name>angular_velocity</name></member>
-    <member refid="classevolib_1_1IMU_1a3943877e9ce2e0b5b1492580882fbdfb" kind="function"><name>acceleration</name></member>
-    <member refid="classevolib_1_1IMU_1aeee4afd67b71ff87e3f9c6cd71ffc5b7" kind="function"><name>startHeading</name></member>
-    <member refid="classevolib_1_1IMU_1af7c10e9e3c4d36b0e630263c33a43bda" kind="function"><name>latestHeading</name></member>
-    <member refid="classevolib_1_1IMU_1a41068907d69c300310b714c8aaeed935" kind="function"><name>read</name></member>
-    <member refid="classevolib_1_1IMU_1aca0ee05f378060ea69dd3ff739f7dc50" kind="function"><name>vector</name></member>
-    <member refid="classevolib_1_1IMU_1a0e23ec54e1f483896bc243d6857d9954" kind="function"><name>measure</name></member>
-    <member refid="classevolib_1_1IMU_1a27d745c69c16f74019721708ee3def7f" kind="function"><name>run</name></member>
   </compound>
   <compound refid="classInterruptEncoder" kind="class"><name>InterruptEncoder</name>
     <member refid="classInterruptEncoder_1a0e327e1a25e9e652c457a7c4aad33c22" kind="variable"><name>attached</name></member>
@@ -2822,9 +2824,9 @@
     <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1a53402a2264e1865da1b2ce115beb70a4" kind="function"><name>set_value</name></member>
     <member refid="structghostl_1_1task__completion__source_3_01void_01_4_1aaa615f2bf5f47f9503f578b87b49f8b6" kind="function"><name>token</name></member>
   </compound>
-  <compound refid="structevolib_1_1IMU_1_1Tilt" kind="struct"><name>evolib::IMU::Tilt</name>
-    <member refid="structevolib_1_1IMU_1_1Tilt_1a75cf510f4f0c2bede2d90500113df63d" kind="variable"><name>pitch</name></member>
-    <member refid="structevolib_1_1IMU_1_1Tilt_1a41d11ce31aeb1471719bdc33251887ef" kind="variable"><name>roll</name></member>
+  <compound refid="structEvoIMU_1_1Tilt" kind="struct"><name>EvoIMU::Tilt</name>
+    <member refid="structEvoIMU_1_1Tilt_1a3b9edd512afb09c064fb34908143b02f" kind="variable"><name>pitch</name></member>
+    <member refid="structEvoIMU_1_1Tilt_1a1da3bcc5101450c2b495f906adc287d5" kind="variable"><name>roll</name></member>
   </compound>
   <compound refid="classevolib_1_1TouchSensor" kind="class"><name>evolib::TouchSensor</name>
     <member refid="classevolib_1_1TouchSensor_1abc3ab0a3a7cfea86d55db4dce367501b" kind="variable"><name>_sensor</name></member>
@@ -3445,11 +3447,11 @@
     <member refid="structghostl_1_1when__any_3_01void_01_4_1a6ede22b9f9751b8b925072aba16cbdd2" kind="function"><name>operator=</name></member>
     <member refid="structghostl_1_1when__any_3_01void_01_4_1a8f671b864fd931a3b05f194240ffc655" kind="function"><name>operator()</name></member>
   </compound>
-  <compound refid="namespace_0d33" kind="namespace"><name>@33</name>
+  <compound refid="namespace_0d34" kind="namespace"><name>@34</name>
   </compound>
-  <compound refid="namespace_0d37" kind="namespace"><name>@37</name>
+  <compound refid="namespace_0d38" kind="namespace"><name>@38</name>
   </compound>
-  <compound refid="namespace_0d46" kind="namespace"><name>@46</name>
+  <compound refid="namespace_0d47" kind="namespace"><name>@47</name>
   </compound>
   <compound refid="namespacedelegate" kind="namespace"><name>delegate</name>
   </compound>
@@ -3512,6 +3514,9 @@
     <member refid="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602a02129bb861061d1a052c592e2dc6b383" kind="enumvalue"><name>X</name></member>
     <member refid="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602a57cec4137b614c87cb4e24a3d003a3e0" kind="enumvalue"><name>Y</name></member>
     <member refid="EvoParameters_8h_1af05762d77f9fc000a5ff44ae42188602a21c2e59531c8710156d34a3c30ac81d5" kind="enumvalue"><name>Z</name></member>
+    <member refid="EvoSensors_8h_1aefc2b148b541eb6a0ae77b2a77d3dbcb" kind="typedef"><name>ColorSensor</name></member>
+    <member refid="EvoSensors_8h_1a457c6c2e8a7e61f4e4daa496dd28c00d" kind="typedef"><name>DistanceSensor</name></member>
+    <member refid="EvoSensors_8h_1aa9b6373aca532f9decc705685b4e648d" kind="typedef"><name>IMU</name></member>
     <member refid="EvoParameters_8h_1a5f2698336a503975440e133349cdc8fb" kind="function"><name>wait</name></member>
   </compound>
   <compound refid="namespaceghostl" kind="namespace"><name>ghostl</name>
@@ -3813,6 +3818,8 @@
     <member refid="InterruptEncoder_8h_1a07e9ab28d03047ce121bc74717b51c14" kind="define"><name>US_DEBOUNCE</name></member>
   </compound>
   <compound refid="EvoBoardDisplay_8h" kind="file"><name>EvoBoardDisplay.h</name>
+  </compound>
+  <compound refid="EvoBoardId_8h" kind="file"><name>EvoBoardId.h</name>
   </compound>
   <compound refid="EvoBQ25887_8h" kind="file"><name>EvoBQ25887.h</name>
     <member refid="EvoBQ25887_8h_1aa98563686a521ea921ebe2f8a4ef82e1" kind="define"><name>BQ25887_I2C_ADDRESS</name></member>
@@ -7440,6 +7447,7 @@
     <member refid="EvoLineLeader_8h_1af8e09fb01368fdc0ce20b5d1753b4fc7" kind="define"><name>PIN_CFG_REGISTER</name></member>
     <member refid="EvoLineLeader_8h_1aeda7a52f58416e5dfb729bce0d61fe8e" kind="define"><name>GPIO_CFG_REGISTER</name></member>
     <member refid="EvoLineLeader_8h_1ab3929312ccf12d07d3c52bb4d8395f92" kind="define"><name>GPO_DRIVE_CFG_REGISTER</name></member>
+    <member refid="EvoLineLeader_8h_1a3c601c6fefae3d72246e8082eec228d4" kind="typedef"><name>EvoLineSensor</name></member>
   </compound>
   <compound refid="EvoOLED_8h" kind="file"><name>EvoOLED.h</name>
   </compound>

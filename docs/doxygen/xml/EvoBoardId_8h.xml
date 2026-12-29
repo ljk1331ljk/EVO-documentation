@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="EvoBoardId_8h" kind="file" language="C++">
+    <compoundname>EvoBoardId.h</compoundname>
+    <innerclass refid="structEvoBoardId" prot="public">EvoBoardId</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>EVO_BOARD_ID_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVO_BOARD_ID_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9" refid="structEvoBoardId" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structEvoBoardId" kindref="compound">EvoBoardId</ref></highlight></codeline>
+<codeline lineno="10"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>model[64];<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>EvoX1E,<sp/>EvoX1P,<sp/>EvoX1EV2<sp/>or<sp/>the<sp/>name<sp/>of<sp/>a<sp/>later<sp/>board</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>revision[64];<sp/></highlight><highlight class="comment">//<sp/>such<sp/>as<sp/>4.0,<sp/>often<sp/>empty</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>source[64];<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>build,<sp/>hw<sp/>or<sp/>user</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="structEvoBoardId_1a1b4d5e118aa8dc54abe3055ec03d2811" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structEvoBoardId_1a1b4d5e118aa8dc54abe3055ec03d2811" kindref="member">read</ref>(<ref refid="structEvoBoardId" kindref="compound">EvoBoardId</ref><sp/>&amp;</highlight><highlight class="keywordtype">id</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="structEvoBoardId_1aad89a3933cec51d93c9b0d531d5c1367" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="structEvoBoardId_1aad89a3933cec51d93c9b0d531d5c1367" kindref="member">check</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*model,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>confirmed);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="src/helper/EvoBoardId.h"/>
+  </compounddef>
+</doxygen>

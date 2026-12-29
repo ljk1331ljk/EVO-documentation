@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structEvoIMU_1_1Tilt" kind="struct" language="C++" prot="public">
+    <compoundname>EvoIMU::Tilt</compoundname>
+    <includes refid="EvoIMU_8h" local="no">EvoIMU.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structEvoIMU_1_1Tilt_1a3b9edd512afb09c064fb34908143b02f" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoIMU::Tilt::pitch</definition>
+        <argsstring></argsstring>
+        <name>pitch</name>
+        <qualifiedname>EvoIMU::Tilt::pitch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/sensors/EvoIMU.h" line="27" column="15" bodyfile="src/sensors/EvoIMU.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structEvoIMU_1_1Tilt_1a1da3bcc5101450c2b495f906adc287d5" prot="public" static="no" mutable="no">
+        <type>float</type>
+        <definition>float EvoIMU::Tilt::roll</definition>
+        <argsstring></argsstring>
+        <name>roll</name>
+        <qualifiedname>EvoIMU::Tilt::roll</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/sensors/EvoIMU.h" line="27" column="21" bodyfile="src/sensors/EvoIMU.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Rotation around the two level axes in degrees. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="src/sensors/EvoIMU.h" line="25" column="5" bodyfile="src/sensors/EvoIMU.h" bodystart="26" bodyend="28"/>
+    <listofallmembers>
+      <member refid="structEvoIMU_1_1Tilt_1a3b9edd512afb09c064fb34908143b02f" prot="public" virt="non-virtual"><scope>EvoIMU::Tilt</scope><name>pitch</name></member>
+      <member refid="structEvoIMU_1_1Tilt_1a1da3bcc5101450c2b495f906adc287d5" prot="public" virt="non-virtual"><scope>EvoIMU::Tilt</scope><name>roll</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

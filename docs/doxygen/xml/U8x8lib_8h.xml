@@ -56,9 +56,9 @@
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
-        <childnode refid="17" relation="include">
+        <childnode refid="18" relation="include">
         </childnode>
-        <childnode refid="21" relation="include">
+        <childnode refid="22" relation="include">
         </childnode>
       </node>
       <node id="4">
@@ -66,18 +66,18 @@
         <link refid="EvoController_8h_source"/>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
         <childnode refid="23" relation="include">
         </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
       </node>
-      <node id="22">
+      <node id="23">
         <label>src/controllers/EvoX1E.h</label>
         <link refid="EvoX1E_8h_source"/>
         <childnode refid="8" relation="include">
         </childnode>
       </node>
-      <node id="23">
+      <node id="24">
         <label>src/controllers/EvoX1P.h</label>
         <link refid="EvoX1P_8h_source"/>
         <childnode refid="8" relation="include">
@@ -94,13 +94,13 @@
         </childnode>
         <childnode refid="11" relation="include">
         </childnode>
-        <childnode refid="18" relation="include">
+        <childnode refid="19" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
-        <childnode refid="17" relation="include">
+        <childnode refid="18" relation="include">
         </childnode>
-        <childnode refid="21" relation="include">
+        <childnode refid="22" relation="include">
         </childnode>
       </node>
       <node id="9">
@@ -126,17 +126,17 @@
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
-        <childnode refid="17" relation="include">
+        <childnode refid="18" relation="include">
         </childnode>
       </node>
-      <node id="18">
+      <node id="19">
         <label>src/helper/EvoSensorPort.h</label>
         <link refid="EvoSensorPort_8h_source"/>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="19" relation="include">
-        </childnode>
         <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
         </childnode>
       </node>
       <node id="2">
@@ -144,7 +144,7 @@
         <link refid="U8g2lib_8h_source"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="24" relation="include">
+        <childnode refid="25" relation="include">
         </childnode>
       </node>
       <node id="1">
@@ -160,24 +160,24 @@
         </childnode>
         <childnode refid="13" relation="include">
         </childnode>
-        <childnode refid="15" relation="include">
+        <childnode refid="14" relation="include">
         </childnode>
-        <childnode refid="16" relation="include">
+        <childnode refid="17" relation="include">
         </childnode>
       </node>
-      <node id="17">
+      <node id="18">
         <label>src/motors/EvoServo.h</label>
         <link refid="EvoServo_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
       </node>
-      <node id="21">
+      <node id="22">
         <label>src/pybricks/EvoHub.h</label>
         <link refid="EvoHub_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
       </node>
-      <node id="14">
+      <node id="16">
         <label>src/pybricks/EvoSensors.h</label>
         <link refid="EvoSensors_8h"/>
         <childnode refid="6" relation="include">
@@ -191,35 +191,45 @@
         <childnode refid="15" relation="include">
         </childnode>
       </node>
-      <node id="15">
+      <node id="14">
         <label>src/robotics/EvoMotorPair.h</label>
         <link refid="EvoMotorPair_8h_source"/>
         <childnode refid="6" relation="include">
         </childnode>
       </node>
-      <node id="16">
+      <node id="17">
         <label>src/robotics/EvoTrace.h</label>
         <link refid="EvoTrace_8h_source"/>
         <childnode refid="6" relation="include">
         </childnode>
       </node>
-      <node id="19">
+      <node id="20">
         <label>src/sensors/EV3ColorSensor.h</label>
         <link refid="EV3ColorSensor_8h_source"/>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="14" relation="include">
+        <childnode refid="16" relation="include">
         </childnode>
       </node>
-      <node id="20">
+      <node id="21">
         <label>src/sensors/EV3TouchSensor.h</label>
         <link refid="EV3TouchSensor_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>src/sensors/EvoIMU.h</label>
+        <link refid="EvoIMU_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
         <childnode refid="14" relation="include">
         </childnode>
       </node>
-      <node id="24">
+      <node id="25">
         <label>src/sensors/EvoOLED.h</label>
         <link refid="EvoOLED_8h"/>
         <childnode refid="6" relation="include">

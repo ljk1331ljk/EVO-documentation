@@ -4,13 +4,82 @@
     <compoundname>EvoIMU.h</compoundname>
     <includes refid="EvoI2CDevice_8h" local="yes">../helper/EvoI2CDevice.h</includes>
     <includes refid="Adafruit__BNO055_8h" local="yes">../helper/AdafruitSensors/Adafruit_BNO055.h</includes>
+    <includes refid="EvoParameters_8h" local="yes">../pybricks/EvoParameters.h</includes>
+    <includes refid="EvoMotion_8h" local="yes">../robotics/EvoMotion.h</includes>
     <includedby refid="Evo_8h" local="yes">src/Evo.h</includedby>
+    <includedby refid="EvoSensors_8h" local="yes">src/pybricks/EvoSensors.h</includedby>
     <includedby refid="EvoMotorPair_8h" local="yes">src/robotics/EvoMotorPair.h</includedby>
     <incdepgraph>
+      <node id="34">
+        <label>../EvoX1EV2.h</label>
+        <link refid="EvoX1EV2_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>BoardChoice.h</label>
+        <link refid="BoardChoice_8h_source"/>
+      </node>
       <node id="5">
         <label>../controllers/ControllerDefinition.h</label>
         <link refid="ControllerDefinition_8h_source"/>
         <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>EvoController.h</label>
+        <link refid="EvoController_8h_source"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>EvoX1E.h</label>
+        <link refid="EvoX1E_8h_source"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>EvoX1P.h</label>
+        <link refid="EvoX1P_8h_source"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>../controllers/SelectedController.h</label>
+        <link refid="SelectedController_8h_source"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
         </childnode>
       </node>
       <node id="6">
@@ -33,10 +102,42 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
+      <node id="40">
+        <label>../helper/AdafruitSensors/Adafruit_PWMServoDriver.h</label>
+        <link refid="Adafruit__PWMServoDriver_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
       <node id="16">
         <label>Adafruit_Sensor.h</label>
         <link refid="Adafruit__Sensor_8h_source"/>
         <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>../helper/ESP32Encoder/ESP32Encoder.h</label>
+        <link refid="ESP32Encoder_8h_source"/>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>../helper/EvoBoardDisplay.h</label>
+        <link refid="EvoBoardDisplay_8h_source"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
         </childnode>
       </node>
       <node id="2">
@@ -47,6 +148,64 @@
         <childnode refid="4" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>../helper/EvoPWMDriver.h</label>
+        <link refid="EvoPWMDriver_8h_source"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>helper/EvoX1EV2Protocol.h</label>
+        <link refid="EvoX1EV2Protocol_8h_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>helper/Tones.h</label>
+        <link refid="Tones_8h_source"/>
+      </node>
+      <node id="26">
+        <label>U8g2/U8g2lib.h</label>
+        <link refid="U8g2lib_8h_source"/>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>U8x8lib.h</label>
+        <link refid="U8x8lib_8h_source"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>clib/u8g2.h</label>
+        <link refid="u8g2_8h_source"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>clib/u8x8.h</label>
+        <link refid="u8x8_8h_source"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
         </childnode>
       </node>
       <node id="7">
@@ -93,6 +252,44 @@
         <childnode refid="10" relation="include">
         </childnode>
       </node>
+      <node id="19">
+        <label>../motors/EvoMotor.h</label>
+        <link refid="EvoMotor_8h"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>EvoMotorProfile.h</label>
+        <link refid="EvoMotorProfile_8h"/>
+      </node>
+      <node id="17">
+        <label>../pybricks/EvoParameters.h</label>
+        <link refid="EvoParameters_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>../robotics/EvoMotion.h</label>
+        <link refid="EvoMotion_8h"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
       <node id="1">
         <label>src/sensors/EvoIMU.h</label>
         <link refid="EvoIMU_8h"/>
@@ -100,15 +297,49 @@
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
       </node>
       <node id="3">
         <label>Arduino.h</label>
       </node>
+      <node id="35">
+        <label>SPI.h</label>
+      </node>
       <node id="4">
         <label>Wire.h</label>
       </node>
+      <node id="42">
+        <label>driver/gpio.h</label>
+      </node>
+      <node id="43">
+        <label>driver/pcnt.h</label>
+      </node>
+      <node id="37">
+        <label>freertos/FreeRTOS.h</label>
+      </node>
+      <node id="45">
+        <label>freertos/portable.h</label>
+      </node>
+      <node id="38">
+        <label>freertos/semphr.h</label>
+      </node>
+      <node id="44">
+        <label>freertos/task.h</label>
+      </node>
+      <node id="31">
+        <label>limits.h</label>
+      </node>
       <node id="12">
         <label>math.h</label>
+      </node>
+      <node id="29">
+        <label>stdarg.h</label>
+      </node>
+      <node id="30">
+        <label>stddef.h</label>
       </node>
       <node id="9">
         <label>stdint.h</label>
@@ -132,6 +363,12 @@
         </childnode>
       </node>
       <node id="4">
+        <label>src/pybricks/EvoSensors.h</label>
+        <link refid="EvoSensors_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
         <label>src/robotics/EvoMotorPair.h</label>
         <link refid="EvoMotorPair_8h_source"/>
         <childnode refid="2" relation="include">
@@ -144,11 +381,14 @@
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
       </node>
     </invincdepgraph>
     <innerclass refid="classEvoIMU" prot="public">EvoIMU</innerclass>
+    <innerclass refid="structEvoIMU_1_1Tilt" prot="public">EvoIMU::Tilt</innerclass>
     <briefdescription>
-<para>Class for interfacing with the TCS34725 color sensor using the EvoI2CDevice library. </para>
+<para>BNO055 orientation sensor. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
@@ -159,39 +399,70 @@
 <codeline lineno="7"><highlight class="normal"></highlight></codeline>
 <codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../helper/EvoI2CDevice.h&quot;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../helper/AdafruitSensors/Adafruit_BNO055.h&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="10"><highlight class="normal"></highlight></codeline>
-<codeline lineno="15" refid="classEvoIMU" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref></highlight></codeline>
-<codeline lineno="16"><highlight class="normal">{</highlight></codeline>
-<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref><sp/>bno;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
-<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>I2CChannel<sp/>_channel;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
-<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>I2CDevice<sp/>&amp;i2CDevice<sp/>=<sp/>I2CDevice::getInstance();<sp/></highlight></codeline>
-<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structsensors__event__t" kindref="compound">sensors_event_t</ref><sp/>event;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
-<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_referenceHeading<sp/>=<sp/>0;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
-<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_lastRelativeHeading<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_rotationCount<sp/>=<sp/>0;</highlight></codeline>
-<codeline lineno="25"><highlight class="normal"></highlight></codeline>
-<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="31" refid="classEvoIMU_1a51e69fc63cfbac0b0f41d5de1cef4363" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoIMU_1a51e69fc63cfbac0b0f41d5de1cef4363" kindref="member">EvoIMU</ref>(I2CChannel<sp/>channel)<sp/>:<sp/>bno(55,<sp/>0x29)</highlight></codeline>
-<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
-<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>_channel<sp/>=<sp/>channel;</highlight></codeline>
-<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="35"><highlight class="normal"></highlight></codeline>
-<codeline lineno="39" refid="classEvoIMU_1afeed70b2d57d5bb8a51321d7c0849940" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1afeed70b2d57d5bb8a51321d7c0849940" kindref="member">begin</ref>();</highlight></codeline>
-<codeline lineno="40"><highlight class="normal"></highlight></codeline>
-<codeline lineno="44" refid="classEvoIMU_1a4af97044a66d4461a1d35bb880bedcdf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a4af97044a66d4461a1d35bb880bedcdf" kindref="member">resetHeading</ref>();</highlight></codeline>
-<codeline lineno="45"><highlight class="normal"></highlight></codeline>
-<codeline lineno="51" refid="classEvoIMU_1ab4bf57c161ad7cd08002e421fcf64f56" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1ab4bf57c161ad7cd08002e421fcf64f56" kindref="member">getRelativeHeading</ref>();</highlight></codeline>
-<codeline lineno="52"><highlight class="normal"></highlight></codeline>
-<codeline lineno="59" refid="classEvoIMU_1aa7e673a65cf11d49f92e6a967a11e643" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1aa7e673a65cf11d49f92e6a967a11e643" kindref="member">getEuler</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*x,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*y,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*z);</highlight></codeline>
-<codeline lineno="60"><highlight class="normal"></highlight></codeline>
-<codeline lineno="65" refid="classEvoIMU_1a0a103a455da0312dc9637e6baa4c4f98" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a0a103a455da0312dc9637e6baa4c4f98" kindref="member">getEulerX</ref>();</highlight></codeline>
-<codeline lineno="66"><highlight class="normal"></highlight></codeline>
-<codeline lineno="71" refid="classEvoIMU_1a3767d1ed4d54688006a9c5e265fa0cc6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a3767d1ed4d54688006a9c5e265fa0cc6" kindref="member">getEulerY</ref>();</highlight></codeline>
-<codeline lineno="72"><highlight class="normal"></highlight></codeline>
-<codeline lineno="77" refid="classEvoIMU_1aebac966af1b6e4a433c7d39639954704" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1aebac966af1b6e4a433c7d39639954704" kindref="member">getEulerZ</ref>();</highlight></codeline>
-<codeline lineno="78"><highlight class="normal">};</highlight></codeline>
-<codeline lineno="79"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../pybricks/EvoParameters.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;../robotics/EvoMotion.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="classEvoIMU" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/>EvoHeading</highlight></codeline>
+<codeline lineno="22"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="25" refid="structEvoIMU_1_1Tilt" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structEvoIMU_1_1Tilt" kindref="compound">Tilt</ref></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>pitch,<sp/>roll;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="classEvoIMU_1a51e69fc63cfbac0b0f41d5de1cef4363" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoIMU_1a51e69fc63cfbac0b0f41d5de1cef4363" kindref="member">EvoIMU</ref>(I2CChannel<sp/>channel)<sp/>:<sp/>_channel(channel)<sp/>{}</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoIMU" kindref="compound">~EvoIMU</ref>();</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref><sp/>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref><sp/>&amp;operator=(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU" kindref="compound">EvoIMU</ref><sp/>&amp;)<sp/>=<sp/></highlight><highlight class="keyword">delete</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="classEvoIMU_1afeed70b2d57d5bb8a51321d7c0849940" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1afeed70b2d57d5bb8a51321d7c0849940" kindref="member">begin</ref>();</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="classEvoIMU_1a4532729eb17b6fbf53afe76c00bc454f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a4532729eb17b6fbf53afe76c00bc454f" kindref="member">ready</ref>();</highlight></codeline>
+<codeline lineno="48" refid="classEvoIMU_1a2b904d74490142ec48fde83e407a34ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a2b904d74490142ec48fde83e407a34ab" kindref="member">stationary</ref>();</highlight></codeline>
+<codeline lineno="50" refid="classEvoIMU_1a8d672a0a119c85bec20e2b4ec7e198b9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a8d672a0a119c85bec20e2b4ec7e198b9" kindref="member">heading</ref>();</highlight></codeline>
+<codeline lineno="52" refid="classEvoIMU_1a6edb0ff66c351956865acace7d464440" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a6edb0ff66c351956865acace7d464440" kindref="member">reset_heading</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>angle<sp/>=<sp/>0);</highlight></codeline>
+<codeline lineno="54" refid="classEvoIMU_1aa7ae3ad7421bffd3d6e8f4ece7ae7d3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structEvoIMU_1_1Tilt" kindref="compound">Tilt</ref><sp/><ref refid="classEvoIMU_1aa7ae3ad7421bffd3d6e8f4ece7ae7d3b" kindref="member">tilt</ref>();</highlight></codeline>
+<codeline lineno="56" refid="classEvoIMU_1ae7aa69a99c85eb88da1833f54319c607" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1ae7aa69a99c85eb88da1833f54319c607" kindref="member">angular_velocity</ref>(evolib::Axis<sp/>axis);</highlight></codeline>
+<codeline lineno="58" refid="classEvoIMU_1ac540d6abf48d26af9fcc4b4e4693a483" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1ac540d6abf48d26af9fcc4b4e4693a483" kindref="member">acceleration</ref>(evolib::Axis<sp/>axis);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="classEvoIMU_1a4af97044a66d4461a1d35bb880bedcdf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a4af97044a66d4461a1d35bb880bedcdf" kindref="member">resetHeading</ref>();</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="classEvoIMU_1ab4bf57c161ad7cd08002e421fcf64f56" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1ab4bf57c161ad7cd08002e421fcf64f56" kindref="member">getRelativeHeading</ref>();</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="classEvoIMU_1aa7e673a65cf11d49f92e6a967a11e643" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1aa7e673a65cf11d49f92e6a967a11e643" kindref="member">getEuler</ref>(</highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*x,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*y,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>*z);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="classEvoIMU_1a0a103a455da0312dc9637e6baa4c4f98" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a0a103a455da0312dc9637e6baa4c4f98" kindref="member">getEulerX</ref>();</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="classEvoIMU_1a3767d1ed4d54688006a9c5e265fa0cc6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a3767d1ed4d54688006a9c5e265fa0cc6" kindref="member">getEulerY</ref>();</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="classEvoIMU_1aebac966af1b6e4a433c7d39639954704" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1aebac966af1b6e4a433c7d39639954704" kindref="member">getEulerZ</ref>();</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="classEvoIMU_1a2e90814dae4fff0f2545678e06e90eb2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="classEvoIMU_1a2e90814dae4fff0f2545678e06e90eb2" kindref="member">startHeading</ref>()<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>latestHeading(</highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>&amp;degrees,<sp/>uint32_t<sp/>&amp;us)<sp/></highlight><highlight class="keyword">override</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/>I2CChannel<sp/>_channel;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>_address<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="classAdafruit__BNO055" kindref="compound">Adafruit_BNO055</ref><sp/>*_sensor<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_gyroOnly<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;<sp/></highlight><highlight class="comment">//<sp/>without<sp/>the<sp/>compass</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_last<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">double</highlight><highlight class="normal"><sp/>_turned<sp/>=<sp/>0,<sp/>_offset<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>_measuredUs<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_restarted<sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>TaskHandle_t<sp/>_task<sp/>=<sp/></highlight><highlight class="keyword">nullptr</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>portMUX_TYPE<sp/>_mux<sp/>=<sp/>portMUX_INITIALIZER_UNLOCKED;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_referenceHeading<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>_lastRelativeHeading<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_rotationCount<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>start(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>gyroOnly,<sp/>uint32_t<sp/>waitMs<sp/>=<sp/>0);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>read(uint8_t<sp/>reg,<sp/>uint8_t<sp/>*data,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>vector(uint8_t<sp/>reg,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>scale,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>(&amp;v)[3]);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>measure();</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>run(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*imu);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
     </programlisting>
     <location file="src/sensors/EvoIMU.h"/>
   </compounddef>

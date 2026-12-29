@@ -6,16 +6,39 @@
 
 .. rubric:: Initialisation & Setup
 
-.. doxygenfunction:: EvoIMU
+.. doxygenfunction:: EvoIMU(I2CChannel)
    :project: API
 
 .. doxygenfunction:: EvoIMU::begin
    :project: API
 
-.. doxygenfunction:: EvoIMU::resetHeading
+.. rubric:: Used like Pybricks ``hub.imu``
+
+.. doxygenfunction:: EvoIMU::ready
    :project: API
 
-.. rubric:: Control Functions
+.. doxygenfunction:: EvoIMU::stationary
+   :project: API
+
+.. doxygenfunction:: EvoIMU::heading
+   :project: API
+
+.. doxygenfunction:: EvoIMU::reset_heading
+   :project: API
+
+.. doxygenfunction:: EvoIMU::tilt
+   :project: API
+
+.. doxygenfunction:: EvoIMU::angular_velocity
+   :project: API
+
+.. doxygenfunction:: EvoIMU::acceleration
+   :project: API
+
+.. rubric:: Older functions
+
+.. doxygenfunction:: EvoIMU::resetHeading
+   :project: API
 
 .. doxygenfunction:: EvoIMU::getRelativeHeading
    :project: API
